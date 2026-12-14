@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark" data-ambient="calm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
+<title>كيفية استخدام Goodlist · Goodlist</title>
+<meta name="description" content="لكل خطوة صورة. لا تحتاج إلى أي خبرة. دليل خطوة بخطوة، مع صورة لكل خطوة.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/ar/guide/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/guide/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/guide/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/guide/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/guide/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/guide/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/guide/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/guide/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/guide/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/guide/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/guide/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/guide/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/guide/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/guide/">
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
+    }
+  </script>
+
+
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
+  </div>
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/ar/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="القائمة الرئيسية">
+        <button class="menu-toggle" type="button" aria-label="القائمة" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="/goodlist/ar/#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>لقطات الشاشة</a>
+          <a href="/goodlist/ar/#about"><span class="icon" aria-hidden="true">&#61831;</span>ماذا يفعل</a>
+          <a class="nav-explore" href="/goodlist/ar/#features"><span class="icon" aria-hidden="true">&#61740;</span>الميزات</a>
+          <a class="nav-pricing" href="/goodlist/ar/#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>السعر والخصوصية</a>
+          <a href="/goodlist/ar/#faq"><span class="icon" aria-hidden="true">&#61826;</span>أسئلة شائعة</a>
+          <a href="/goodlist/ar/guide/" aria-current="page"><span class="icon" aria-hidden="true">&#61731;</span>الدليل</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>استخدمه في المتصفح<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="التبديل إلى الوضع الفاتح" title="التبديل إلى الوضع الفاتح" data-to-light="التبديل إلى الوضع الفاتح" data-to-dark="التبديل إلى الوضع الداكن" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">احصل على Goodlist</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="page">
+  <nav class="doc-nav wrap" aria-label="صفحات المساعدة والشؤون القانونية">
+    <a href="/goodlist/ar/guide/" aria-current="page">الدليل</a>
+    <a href="/goodlist/ar/legal/privacy/">الخصوصية</a>
+    <a href="/goodlist/ar/legal/terms/">الشروط</a>
+    <a href="/goodlist/ar/legal/delete-account/">حذف الحساب</a>
+    <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+  </nav>
+  <header class="page-hero wrap">
+    <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="/goodlist/ar/">الرئيسية</a></li></ol></nav>
+    <h1>كيفية استخدام Goodlist</h1>
+    <p class="page-lede">لكل خطوة صورة. لا تحتاج إلى أي خبرة.</p>
+    <ul class="page-meta"><li><span class="icon" aria-hidden="true">&#61841;</span><span>الخطوات: <strong>20</strong> · الأجزاء: 2</span></li><li><span class="icon" aria-hidden="true">&#61887;</span><span>مقاطع فيديو قصيرة: <strong>33</strong></span></li></ul>
+    <div class="page-actions"><a class="button button-primary" href="https://www.youtube.com/watch?v=vKfUx3kBkrI"><span class="icon" aria-hidden="true">&#61887;</span> شاهد الجولة في 90 ثانية</a>
+      <a class="button button-alt" href="https://www.youtube.com/playlist?list=PLHeYqAGLIV80"><span class="icon" aria-hidden="true">&#61978;</span> كل الشروحات على YouTube</a></div>
+    <p class="hero-note">مقاطع الفيديو باللغة الإنجليزية، مع النص على الشاشة.</p>
+  </header>
+  <div class="doc-layout wrap">
+    <div class="doc-toc">
+      <details class="toc">
+        <summary><span class="icon" aria-hidden="true">&#61841;</span> في هذه الصفحة</summary>
+        <nav class="toc-nav" aria-label="في هذه الصفحة">
+          <ol>
+        <li><span class="toc-group">الجزء 1 — أنت فقط</span><ol>
+          <li><a href="#create-account"><span class="toc-num">1</span><span>أنشئ حسابك</span></a></li>
+          <li><a href="#log-in"><span class="toc-num">2</span><span>سجّل الدخول</span></a></li>
+          <li><a href="#first-task"><span class="toc-num">3</span><span>أضف أول مهمة</span></a></li>
+          <li><a href="#speak-a-task"><span class="toc-num">4</span><span>قلها بدلًا من كتابتها</span></a></li>
+          <li><a href="#drive-mode"><span class="toc-num">5</span><span>أضف المهام أثناء القيادة</span></a></li>
+          <li><a href="#your-list"><span class="toc-num">6</span><span>انظر إلى قائمتك</span></a></li>
+          <li><a href="#tick-off"><span class="toc-num">7</span><span>ضع علامة الإنجاز</span></a></li>
+          <li><a href="#change-task"><span class="toc-num">8</span><span>عدّل مهمة</span></a></li>
+          <li><a href="#calendar"><span class="toc-num">9</span><span>شاهد كل شيء في تقويم</span></a></li>
+          <li><a href="#meds"><span class="toc-num">10</span><span>تابع دواءً</span></a></li>
+          <li><a href="#shopping"><span class="toc-num">11</span><span>اكتبوا قائمة التسوق معًا</span></a></li>
+          <li><a href="#history"><span class="toc-num">12</span><span>اعثر على ما أنجزته</span></a></li>
+        </ol></li>
+        <li><span class="toc-group">الجزء 2 — أنت والآخرون</span><ol>
+          <li><a href="#group-page"><span class="toc-num">13</span><span>افتح صفحة المجموعة</span></a></li>
+          <li><a href="#make-group"><span class="toc-num">14</span><span>أنشئ مجموعتك</span></a></li>
+          <li><a href="#invite-code"><span class="toc-num">15</span><span>وزّع رمزك</span></a></li>
+          <li><a href="#join-code"><span class="toc-num">16</span><span>يكتب الشخص الآخر الرمز</span></a></li>
+          <li><a href="#join-role"><span class="toc-num">17</span><span>يختار الشخص الآخر دوره</span></a></li>
+          <li><a href="#two-tabs"><span class="toc-num">18</span><span>أصبحت قائمتك من جزأين</span></a></li>
+          <li><a href="#ask-someone"><span class="toc-num">19</span><span>اطلب من أحدهم فعل شيء</span></a></li>
+          <li><a href="#what-they-see"><span class="toc-num">20</span><span>ما يراه الآخرون</span></a></li>
+        </ol></li>
+        <li><a href="#nice-to-know"><span>من المفيد معرفته</span></a></li>
+        <li><span class="toc-group">Goodlist Premium</span><ol>
+          <li><a href="#premium-smart-lists"><span>القوائم الذكية</span></a></li>
+          <li><a href="#premium-remind-before"><span>ذكّرني مسبقًا</span></a></li>
+          <li><a href="#premium-my-stats"><span>إحصاءاتي</span></a></li>
+          <li><a href="#premium-themes"><span>مظاهر إضافية</span></a></li>
+          <li><a href="#premium-repeat-group"><span>أعمال متكررة للمجموعة</span></a></li>
+          <li><a href="#premium-widget-buttons"><span>تم وتم التناول على الأداة (Android)</span></a></li>
+          <li><a href="#premium-med-record"><span>سجل الأدوية</span></a></li>
+          <li><a href="#premium-reminders-import"><span>استيراد من التذكيرات (iPhone)</span></a></li>
+          <li><a href="#premium-custom-sounds"><span>أصوات منبّه من اختيارك (Android)</span></a></li>
+          <li><a href="#premium-shopping-lists"><span>قوائم تسوق أكثر</span></a></li>
+          <li><a href="#premium-aisle-sort"><span>الترتيب حسب الممر</span></a></li>
+          <li><a href="#premium-siri-tasks"><span>أضف المهام باستخدام Siri (iPhone)</span></a></li>
+          <li><a href="#premium-second-group"><span>مجموعة ثانية</span></a></li>
+          <li><a href="#premium-editable"><span>مجموعات قابلة للتعديل دائمًا</span></a></li>
+          <li><a href="#premium-grow-group"><span>مجموعات أكبر</span></a></li>
+          <li><a href="#premium-share-medicine"><span>مشاركة دواء</span></a></li>
+          <li><a href="#premium-store-run"><span>في الطريق إلى المتجر</span></a></li>
+          <li><a href="#premium-members-never-pay"><span>الأعضاء لا يدفعون أبدًا</span></a></li>
+        </ol></li>
+        <li><a href="#something-wrong"><span>إذا حدث خطأ ما</span></a></li>
+          </ol>
+        </nav>
+      </details>
+    </div>
+    <article class="reading prose">
+      <div class="guide-intro">
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>في كل صورة، يُريك <strong>المربع الأحمر المنقّط</strong> أين تنقر بالضبط، ويخبرك الرقم الأحمر بالترتيب. هذا كل ما في الأمر — ابحث عن المربع الأحمر وانقر عليه.</div></div>
+        <p><strong>الأزرار في الأسفل.</strong> انقر على أحدها فتتغير الصفحة — هذا كل ما تفعله، ولن تُفسد أي شيء بالنقر عليها. تظهر أزرار الأدوية والمجموعة والتسوق عندما تبدأ باستخدامها: أضف دواءً، أو انضم إلى مجموعة، أو ابدأ قائمة تسوق. يتسع الشريط لاثنين منها في الوقت نفسه. وحتى ذلك الحين، افتحها من الإعدادات.</p>
+        <ul>
+            <li><strong>المهام</strong> — قائمة الأشياء التي عليك فعلها. هذه هي الصفحة الرئيسية.</li>
+            <li><strong>التقويم</strong> — كل ما له يوم محدد، مرتّبًا حسب الشهر.</li>
+            <li><strong>الأدوية</strong> — الأدوية التي تتناولها، ومتى.</li>
+            <li><strong>المجموعة</strong> — الأشخاص الذين تشاركهم. تكون فارغة في البداية، ولا بأس بذلك.</li>
+            <li><strong>التسوق</strong> — قائمة تسوق يمكنك مشاركتها مع من يسكنون معك.</li>
+            <li><strong>الإعدادات</strong> — اسمك، والألوان، واللغة، وتسجيل الخروج، والمكان الجديد للسجل.</li>
+          </ul>
+      </div>
+      <section class="clause" id="create-account">
+        <p class="part-heading">الجزء 1 — أنت فقط</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">1</span><span>أنشئ حسابك</span></h2>
+          <a class="permalink" href="#create-account" aria-label="رابط إلى هذا القسم: أنشئ حسابك"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">لا تحتاج إلى أي شخص آخر لاستخدام Goodlist. فهو يعمل تمامًا وأنت بمفردك.</p>
+        <p>افتح Goodlist. تعرض الشاشة الأولى ما يفعله. اضغط «التسجيل بالبريد الإلكتروني»، ثم:</p>
+        <ul>
+            <li>اكتب <strong>اسمك</strong> في المربع الأول. يمكنك تخطي هذا.</li>
+            <li>اكتب <strong>بريدك الإلكتروني</strong> في المربع الثاني.</li>
+            <li>اختر <strong>كلمة مرور</strong> واكتبها. اضغط على رمز العين للتحقق مما كتبت. يجب أن تتكون من 6 أحرف أو أرقام على الأقل.</li>
+            <li>انقر على <strong>إنشاء الحساب</strong>.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/01-create-account.png" alt="انقر على الزر الأخضر بعد ملء المربعات." width="1266" height="2532" loading="eager" decoding="async">
+          <figcaption>انقر على الزر الأخضر بعد ملء المربعات.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>إذا ظهرت عبارة <strong>تحقق من بريدك الإلكتروني</strong> — فاذهب إلى بريدك، وافتح رسالة Goodlist، وانقر على الرابط الموجود فيها. ثم عُد إلى التطبيق.</div></div>
+        <p><strong>لا تريد إنشاء كلمة مرور؟</strong> انقر بدلًا من ذلك على <strong>المتابعة باستخدام Google</strong> أو <strong>المتابعة باستخدام Facebook</strong>، ووافق في الصفحة التي تُفتح. يُؤخذ اسمك من هناك — ويمكنك تغييره لاحقًا من الإعدادات.</p>
+      </section>
+      <section class="clause" id="log-in">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">2</span><span>سجّل الدخول</span></h2>
+          <a class="permalink" href="#log-in" aria-label="رابط إلى هذا القسم: سجّل الدخول"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>لديك حساب بالفعل؟ اكتب بريدك الإلكتروني وكلمة المرور، ثم انقر على <strong>تسجيل الدخول</strong>. تحتاج إلى ذلك مرة واحدة فقط — بعدها يتذكرك التطبيق. انقر على <strong>العين</strong> في مربع كلمة المرور لرؤية ما كتبته. إذا انضممت باستخدام Google أو Facebook، فانقر على ذلك الزر مجددًا.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/02-log-in.png" alt="الشاشة التي تراها عند عودتك." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>الشاشة التي تراها عند عودتك.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>نسيت كلمة المرور؟</strong> انقر على هل نسيت كلمة المرور؟ أسفل الزر مباشرة. سيرسل إليك Goodlist رابطًا لإنشاء كلمة مرور جديدة.</div></div>
+      </section>
+      <section class="clause" id="first-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">3</span><span>أضف أول مهمة</span></h2>
+          <a class="permalink" href="#first-task" aria-label="رابط إلى هذا القسم: أضف أول مهمة"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>تظهر في أعلى الصفحة عبارة <strong>الوضع الفردي</strong>. وتعني ببساطة أنك تستخدمه بمفردك. القائمة فارغة لأنك لم تضع فيها شيئًا بعد.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/03-solo-empty.png" alt="قائمة فارغة. لا يوجد خطأ." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>قائمة فارغة. لا يوجد خطأ.</figcaption>
+        </figure>
+        <p>في الأسفل مربع أبيض طويل مكتوب فيه أريد أن...</p>
+        <ul>
+            <li>انقر على ذلك المربع. ستظهر لوحة المفاتيح.</li>
+            <li>اكتب ما تريد فعله. أي شيء.</li>
+            <li>انقر على <strong>السهم الأخضر الدائري</strong> بجانب المربع.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/04-first-task.png" alt="اكتب، ثم انقر على السهم." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>اكتب، ثم انقر على السهم.</figcaption>
+        </figure>
+        <p>هذا كل شيء. يفرغ المربع من تلقاء نفسه لتكتب المهمة التالية فورًا. أضف قدر ما تشاء.</p>
+      </section>
+      <section class="clause" id="speak-a-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">4</span><span>قلها بدلًا من كتابتها</span></h2>
+          <a class="permalink" href="#speak-a-task" aria-label="رابط إلى هذا القسم: قلها بدلًا من كتابتها"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EYqIwY6il4c"><span class="icon" aria-hidden="true">&#61886;</span><span>قلها بدل كتابتها · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>بجانب مربع الكتابة يوجد <strong>ميكروفون</strong>. انقر عليه وقل المهمة بصوت عالٍ بدلًا من كتابتها.</p>
+          <ul>
+            <li>انقر على <strong>الميكروفون</strong>. في المرة الأولى، يسألك هاتفك إن كان Goodlist يستطيع استخدامه — انقر على <strong>سماح</strong>.</li>
+            <li>قل ما تريد فعله بلغتك. <strong>«شراء الحليب.»</strong></li>
+            <li>تعرض لك لوحة الكلمات التي سمعها، لتتحقق منها.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/18-voice.png" alt="انقر على الميكروفون، ثم تحدث." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>انقر على الميكروفون، ثم تحدث.</figcaption>
+        </figure>
+          <p>ويفهم أيضًا بعض الأوامر إذا قلتها بالإنجليزية:</p>
+          <ul>
+            <li><strong>“Add call the vet on Friday”</strong> — ينشئ مهمة مستحقة في ذلك اليوم.</li>
+            <li><strong>“Remind me to take out the bins at 8pm”</strong> — ينشئ مهمة مع منبّه مفعّل، فيرنّ هاتفك في ذلك الوقت.</li>
+            <li><strong>“Finish the laundry”</strong> — يضع علامة «تم» عليها نيابة عنك.</li>
+            <li><strong>“Undo”</strong> — يعيد آخر ما وضعت عليه علامة.</li>
+            <li><strong>“Delete the milk one”</strong> — يسألك أولًا، ثم يحذفها.</li>
+            <li><strong>“Open history”</strong> — ينتقل إلى صفحة أخرى.</li>
+            <li><strong>“Ask Alex to pick up the kids”</strong> — بعد أن تصبح لديك مجموعة (الجزء 2).</li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>قلت شيئًا ليس في تلك القائمة، أو بلغة أخرى؟ ستذهب الكلمات ببساطة إلى مربع الكتابة، لتقرأها وتصحح أي خطأ ثم تنقر على السهم. <strong>لا يُحفظ شيء حتى تكون راضيًا عنه</strong>.</div></div>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>لا يُسجَّل أي شيء.</strong> هاتفك نفسه هو من يحوّل صوتك إلى كلمات. لا يتلقى Goodlist إلا الكلمات — وليس الصوت أبدًا — ولا يعمل الميكروفون إلا أثناء فتح تلك اللوحة.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="drive-mode">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">5</span><span>أضف المهام أثناء القيادة</span></h2>
+          <a class="permalink" href="#drive-mode" aria-label="رابط إلى هذا القسم: أضف المهام أثناء القيادة"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=2mD0mdKilmo"><span class="icon" aria-hidden="true">&#61886;</span><span>وضع القيادة: أضف المهام دون يديك · 30 ث · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>أبقِ عينيك على الطريق.</strong> الحذف وكل ما يحتاج إلى اختيار ينتظر حتى تركن سيارتك.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p><strong>وضع القيادة</strong> يضيف مهمة دون أن تلمس الهاتف. جهّزه قبل القيادة، والهاتف في حامل.</p>
+          <ul>
+            <li>انقر على <strong>السيارة</strong> أعلى قائمة مهامك (أو الإعدادات ← بدون استخدام اليدين ← وضع القيادة)، ثم <strong>بدء الاستماع</strong>.</li>
+            <li>قل <strong>«Hey Goodlist»</strong> ثم مهمتك: <strong>«Hey Goodlist، اشترِ حليبًا غدًا الساعة 5».</strong></li>
+            <li>يخبرك صوت قصير بإضافة المهمة، فلا حاجة للنظر. يمكنك التراجع من الشاشة.</li>
+            <li>للإنهاء، انقر على <strong>إيقاف وضع القيادة</strong> أو قل <strong>«Hey Goodlist، توقف».</strong></li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>مع خرائط Google (Android):</strong> انتقل إلى الخريطة وسيطفو فوقها زر Goodlist صغير مستدير. انقر عليه وقل مهمتك، فتعود الخريطة فورًا. في المرة الأولى يطلب Goodlist السماح بـ «الظهور فوق التطبيقات الأخرى».</div></div>
+        </details>
+      </section>
+      <section class="clause" id="your-list">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">6</span><span>انظر إلى قائمتك</span></h2>
+          <a class="permalink" href="#your-list" aria-label="رابط إلى هذا القسم: انظر إلى قائمتك"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=lenblACPa7M"><span class="icon" aria-hidden="true">&#61886;</span><span>قائمتك · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>كل مهمة على بطاقتها البيضاء الصغيرة.</p>
+          <ul>
+            <li><strong>الدائرة الفارغة</strong> على اليمين تعني أنها لم تُنجز بعد.</li>
+            <li>الكتابة الرمادية الصغيرة في الأسفل تخبرك بأشياء إضافية، مثل تاريخ الاستحقاق.</li>
+            <li>المهمة المشطوبة هي مهمة أنجزتها بالفعل.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/05-my-list.png" alt="أربع مهام. المهمة السفلى منجزة." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>أربع مهام. المهمة السفلى منجزة.</figcaption>
+        </figure>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>لنقل مهمة إلى الأعلى أو الأسفل:</strong> اضغط عليها بإصبعك مطولًا، ثم اسحبها إلى حيث تريد. ارفع إصبعك. ضع المهام المهمة في الأعلى.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="tick-off">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">7</span><span>ضع علامة الإنجاز</span></h2>
+          <a class="permalink" href="#tick-off" aria-label="رابط إلى هذا القسم: ضع علامة الإنجاز"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>هناك طريقتان لإنجاز مهمة، وكلتاهما تفعلان الشيء نفسه تمامًا:</p>
+        <ul>
+            <li><strong>انقر على الدائرة</strong> على يمين المهمة، أو</li>
+            <li><strong>اسحب المهمة إلى اليمين أو اليسار</strong> بإصبعك. ستظهر خلفها علامة ✓ تم خضراء.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/06-swipe-done.png" alt="السحب إلى اليسار يُظهر ✓ تم." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>السحب إلى اليسار يُظهر ✓ تم.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>وضعت علامة على المهمة الخطأ؟</strong> انقر على الدائرة مجددًا. ستعود فورًا.</div></div>
+      </section>
+      <section class="clause" id="change-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">8</span><span>عدّل مهمة</span></h2>
+          <a class="permalink" href="#change-task" aria-label="رابط إلى هذا القسم: عدّل مهمة"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=bck0wnSmDZE"><span class="icon" aria-hidden="true">&#61886;</span><span>منبّهات ترنّ حتى تردّ عليها · 30 ث · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=tCacOAAd0rM"><span class="icon" aria-hidden="true">&#61886;</span><span>مهام متكررة · 30 ث · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=5LzRav1OW4U"><span class="icon" aria-hidden="true">&#61886;</span><span>المنبّهات كما تريد · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>انقر على <strong>كلمات</strong> المهمة — لا على الدائرة — لفتحها. هنا يمكنك إضافة ملاحظة، وتاريخ استحقاق، وتفعيل منبّه، ثم النقر على حفظ.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/07-task-details.png" alt="الملاحظات وتواريخ الاستحقاق اختيارية." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>الملاحظات وتواريخ الاستحقاق اختيارية.</figcaption>
+        </figure>
+          <p>لا يظهر <strong>منبّه</strong> إلا بعد أن يكون للمهمة تاريخ استحقاق — فيرنّ هاتفك في ذلك الوقت بالضبط، إضافةً إلى ظهور المهمة في التقويم. يبقى متوقفًا ما لم تفعّله.</p>
+          <p>يظل المنبّه يرنّ حتى تستجيب له: انقر على <strong>إيقاف المنبّه</strong> أو <strong>غفوة</strong> أو <strong>وضع علامة «تم»</strong>. عندما يكون Goodlist مفتوحًا يرنّ على الشاشة؛ وعندما يكون مغلقًا يرنّ مجددًا كل 5 دقائق حتى تستجيب — كإشعار واحد، لا كومة من الإشعارات. وهو مغلق، يمكنه تجهيز رنين لساعتين تقريبًا؛ وفتحه يجهّز المزيد، حتى 12 ساعة. تذكيرات الأدوية ترنّ بالطريقة نفسها، مع <strong>تم التناول</strong> بدلًا من وضع علامة «تم».</p>
+          <p>تنتظر الغفوة 10 دقائق افتراضيًا. لتغييرها، افتح <strong>الإعدادات</strong> واختر <strong>غفوة</strong>: 5 أو 10 أو 15 أو 30 دقيقة، لمنبّهات المهام وتذكيرات الأدوية على حد سواء. ويُطبّق ذلك على الغفوة التالية.</p>
+          <p>ترنّ تذكيرات الأدوية ومنبّهات المهام بأصوات مختلفة، لتعرف ما حان وقته دون أن تنظر. لتغيير أيٍّ منها، افتح <strong>الإعدادات</strong> واختر <strong>أصوات المنبّه</strong>: صفير أو رنين أو جرس أو تصاعدي. عند اختيار صوت تُسمَع بضع ثوانٍ منه. إلى أن تغيّرها، ترنّ الأدوية بالصفير والمهام بالرنين. مع Premium، اختر «من هاتفك…» ليرنّ المنبّه بأي صوت منبّه على هاتفك، أو أضف صوتك الخاص.</p>
+          <p>تحتاج إلى الهدوء لبعض الوقت؟ في <strong>الإعدادات</strong>، فعّل <strong>الوضع الصامت</strong> واختر المدة: حتى توقفه، أو لمدة ساعة أو 8 ساعات، أو حتى صباح الغد، أو حتى وقت تختاره. أثناء تفعيله، تظل المنبّهات وتذكيرات الأدوية على هذا الهاتف تظهر كإشعار، لكن بلا صوت، ولا ترنّ لاحقًا. تعرض صفحات المهام والأدوية والتقويم تنبيهًا بأن الوضع الصامت مفعّل، مع زر لإيقافه.</p>
+          <p>يظهر <strong>تكرار</strong> أيضًا بعد أن يكون للمهمة تاريخ استحقاق. اختر <strong>كل يوم</strong> أو <strong>كل أسبوع</strong> أو <strong>كل أسبوعين</strong> أو <strong>كل شهر</strong> في التاريخ نفسه أو اليوم نفسه من الأسبوع (مثل يوم الأحد الثاني)، أو <strong>اختيار أيام الأسبوع</strong> ثم انقر على الأيام التي تريدها، أو <strong>اختيار يوم من كل شهر</strong> — تاريخ مثل اليوم 15، أو يوم مثل الجمعة الأخيرة. تظهر المرات القليلة التالية في التقويم؛ وفي قائمتك ترى مهمة اليوم، أو التالية فقط. مع Premium، يمكن أن يتكرر أيضًا طلب أرسلته: كل مرة يذهب إلى الشخص نفسه في المجموعة.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>تعديل مهمة متكررة.</strong> التعديلات التي تجريها على واحدة لا تغيّر إلا تلك، و<strong>حذف هذه فقط</strong> يزيل ذلك اليوم وحده. لتغيير كل ما سيأتي، انقر على <strong>تعديل السلسلة</strong>. ولإنهائها، انقر هناك على <strong>إيقاف التكرار</strong> — تبقى مهمة اليوم وكل ما أنجزته.</div></div>
+          <p><strong>وضع علامة «مكتملة»</strong> مثل النقر على الدائرة تمامًا. <strong>حذف المهمة</strong> ينقلها إلى المهام المكتملة، حيث يمكنك استعادتها.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>لا شيء يضيع بالخطأ</strong> — إذا خرجت وفيها تغييرات لم تحفظها، يسألك التطبيق أولًا. للخروج دون تغيير أي شيء، انقر على «إلغاء» أو على السهم في أعلى اليمين.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="calendar">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">9</span><span>شاهد كل شيء في تقويم</span></h2>
+          <a class="permalink" href="#calendar" aria-label="رابط إلى هذا القسم: شاهد كل شيء في تقويم"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=veitdAOklX0"><span class="icon" aria-hidden="true">&#61886;</span><span>تقويمك · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>انقر على <strong>التقويم</strong> في الأسفل. كل مهمة أعطيتها يومًا تظهر في ذلك اليوم.</p>
+          <ul>
+            <li><strong>النقطة</strong> تحت التاريخ تعني أن شيئًا ما مستحق في ذلك اليوم.</li>
+            <li><strong>النقطة الحمراء</strong> تعني أن في ذلك اليوم شيئًا لم يُنجز بعد، وقد مضى اليوم بالفعل.</li>
+            <li>اليوم المحاط <strong>بحلقة</strong> هو اليوم الحالي.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/19-calendar.png" alt="انقر على أي يوم لترى ما فيه." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>انقر على أي يوم لترى ما فيه.</figcaption>
+        </figure>
+          <p>انقر على يوم فتظهر مهامه في الأسفل، مع مربع لإضافة مهمة أخرى في اليوم نفسه.</p>
+          <p><strong>لنقل مهمة إلى يوم آخر:</strong> انقر على زر التقويم الصغير في المهمة، ثم انقر على اليوم الذي تريده. نقرتان، وقد انتقلت.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>المهام التي لم تعطها يومًا تُجمع في الأسفل تحت <strong>بلا تاريخ</strong>. انقر على زر التقويم في إحداها لوضعها في يوم.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="meds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">10</span><span>تابع دواءً</span></h2>
+          <a class="permalink" href="#meds" aria-label="رابط إلى هذا القسم: تابع دواءً"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=x2apQ6px6k4"><span class="icon" aria-hidden="true">&#61886;</span><span>اعرف هل أخذت أمي دواءها · 30 ث · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=NRNzlcMiP74"><span class="icon" aria-hidden="true">&#61886;</span><span>تذكيرات الأدوية · 30 ث · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div>Goodlist أداة تذكير وسجل، وليس نصيحة طبية. لا يتحقق من الجرعات أو التداخلات الدوائية، وقد لا يصل التذكير — مثلًا إذا كانت الإشعارات متوقفة أو الهاتف مغلقًا. اتبع دائمًا إرشادات طبيبك أو الصيدلي.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>انقر على <strong>الأدوية</strong> في الأسفل. قبل أول دواء لا يوجد زر للأدوية بعد: اذهب إلى <strong>الإعدادات</strong> ثم <strong>فتح الأدوية</strong>. أضف دواءً، وكم مرة تتناوله، وفي أي وقت — يذكّرك Goodlist عند كل جرعة ويحتفظ بسجل، ومن بعدها يظهر زر الأدوية في الأسفل.</p>
+          <ul>
+            <li>انقر على زر <strong>+</strong> واملأ الاسم والجرعة وأوقات تناوله.</li>
+            <li>في أول مرة تفعّل فيها تذكيرًا، يسألك هاتفك إن كان Goodlist يستطيع إرسال الإشعارات — انقر على <strong>سماح</strong>، وإلا فلن يصل التذكير.</li>
+            <li>عندما يحين موعد جرعة، انقر على <strong>تم التناول</strong> أو <strong>تخطٍّ</strong> مباشرة من القائمة.</li>
+            <li>يظل التذكير يرنّ حتى تنقر على <strong>تم التناول</strong> أو <strong>غفوة</strong> أو <strong>إيقاف المنبّه</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/20-meds.png" alt="جرعات اليوم، مع «تم التناول» و«تخطٍّ» في متناول يدك." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>جرعات اليوم، مع «تم التناول» و«تخطٍّ» في متناول يدك.</figcaption>
+        </figure>
+          <p>يعرض كل دواء عدد الجرعات التي تناولتها هذا الأسبوع، ويضع التقويم على كل يوم مضى علامة: تم التناول أو فاتت أو تم التخطي.</p>
+          <p><strong>دع عائلتك ترى إن تناولته.</strong> عند إضافة دواء أو تعديله، انقر على <strong>شارك مع العائلة</strong>: ينشئ Goodlist مجموعة عائلية، ويشارك الدواء معها، ويفتح الدعوة لترسلها إليهم. بعد انضمامهم، يرون كل جرعة لليوم بحالتها: تم التناول أو تم التخطي أو فائتة، دون أن يستطيعوا تغيير أي شيء. وإذا لم تُسجَّل جرعة خلال ساعة من موعدها، يصلهم تنبيه على هواتفهم، ما لم يوقفوا <strong>نبّهني إلى الجرعات الفائتة</strong> في تبويب الأدوية. هل أنت في مجموعة بالفعل؟ اخترها من <strong>من يمكنه رؤيته</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>المتابعة والتذكيرات مجانية.</strong> مشاركة دواء، ليراه أفراد عائلتك وتصلهم التنبيهات، تتطلب Premium: تجربة مجانية لمدة 30 يومًا، دون بطاقة، في أول مرة تشارك فيها دواءً أو تملك مجموعة ثانية. ويضيف Premium أيضًا «سجل الأدوية» أسفل تبويب الأدوية: كل جرعة في آخر 30 أو 90 يومًا بصيغة PDF لمشاركتها أو طباعتها للطبيب أو لمقدّم الرعاية.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="shopping">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">11</span><span>اكتبوا قائمة التسوق معًا</span></h2>
+          <a class="permalink" href="#shopping" aria-label="رابط إلى هذا القسم: اكتبوا قائمة التسوق معًا"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=PO3_JwrLc_8"><span class="icon" aria-hidden="true">&#61886;</span><span>قائمة تسوق مشتركة · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>انقر على <strong>التسوق</strong> في الأسفل. قبل قائمتك الأولى لا يوجد زر التسوق بعد: اذهب إلى <strong>الإعدادات</strong>، ثم <strong>فتح قوائم التسوق</strong>، وانقر على <strong>ابدأ قائمة تسوق</strong>. إن كنت في مجموعة، تُشارك القائمة معها فورًا، فيستطيع كل من في البيت الإضافة إليها.</p>
+          <ul>
+            <li>اكتب ما تحتاجه في المربع بالأسفل، أو انقر على الميكروفون وقُله. يمكنك إضافة عدة أغراض معًا: <strong>حليب، بيض، خبز</strong>. ضع رقمًا قبل الغرض للكمية: <strong>2 حليب</strong>.</li>
+            <li>في المتجر، انقر على الغرض لتأشيره. ينتقل إلى <strong>في السلة</strong>. انقر على <strong>تفريغ</strong> عندما تنتهي؛ ويعيد <strong>تراجع</strong> كل شيء.</li>
+            <li>ما تشتريه كثيرًا يظهر فوق المربع مباشرة. انقر عليه لإضافته مجددًا.</li>
+            <li>اسحب الغرض جانبًا لحذفه، أو انقر على <strong>⋯</strong> لتغيير الكمية أو إضافة ملاحظة أو حذفه.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/21-shopping.png" alt="قائمة واحدة للبيت كله، يؤشَّر عليها في المتجر." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>قائمة واحدة للبيت كله، يؤشَّر عليها في المتجر.</figcaption>
+        </figure>
+          <p><strong>الجميع يرون القائمة نفسها.</strong> عندما يضيف أحد في مجموعتك شيئًا أو يؤشّر عليه، يتغيّر على هاتفك أيضًا. انقر على اسم القائمة للتبديل بين القوائم، وعلى القلم لإعادة تسميتها أو مشاركتها مع مجموعة أخرى أو الاحتفاظ بها لنفسك.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>قائمة تسوق واحدة مجانية، مشتركة أو لا.</strong> يضيف Premium قوائم أكثر (قائمة لكل متجر)، والترتيب حسب الممر، و<strong>في الطريق إلى المتجر</strong>، الذي يُعلم مجموعتك بأنك في الطريق ليضيفوا ما يحتاجونه. يشمل Premium مالك القائمة كل من تُشارك معهم.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="history">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">12</span><span>اعثر على ما أنجزته</span></h2>
+          <a class="permalink" href="#history" aria-label="رابط إلى هذا القسم: اعثر على ما أنجزته"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=kIBuJt1ZNTo"><span class="icon" aria-hidden="true">&#61886;</span><span>اعثر على ما أنجزته · 30 ث · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>حذف الكل</strong> يفرغ السجل كله دفعة واحدة. يسألك أولًا، لأنه لا يمكن التراجع عن ذلك.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>انقر على <strong>الإعدادات</strong> في الأسفل، ثم <strong>المهام المكتملة</strong>. كل ما أنجزته أو حذفته موجود هنا، الأحدث أولًا، مع اليوم والوقت الذي أنجزته فيه.</p>
+          <ul>
+            <li>↺ يعيد المهمة إلى قائمتك.</li>
+            <li>🗑 يزيلها إلى الأبد.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/08-history.png" alt="المهام المكتملة، الأحدث في الأعلى." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>المهام المكتملة، الأحدث في الأعلى.</figcaption>
+        </figure>
+        </details>
+      </section>
+      <section class="clause" id="group-page">
+        <p class="part-heading">الجزء 2 — أنت والآخرون</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">13</span><span>افتح صفحة المجموعة</span></h2>
+          <a class="permalink" href="#group-page" aria-label="رابط إلى هذا القسم: افتح صفحة المجموعة"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">كل ما سبق يعمل كما هو. هذا الجزء يضيف فقط. المجموعة عدد قليل من الأشخاص — عائلتك أو فريق صغير — يستطيعون أن يطلب بعضهم من بعض القيام بأشياء.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>قائمتك الخاصة تبقى خاصة.</strong> لا يستطيع أحد آخر في المجموعة رؤيتها أبدًا. كل ما يراه الآخرون هو ما تطلبه منهم تحديدًا.</div></div>
+        <p>انقر على <strong>الوضع الفردي</strong> أعلى قائمة مهامك (أو على <strong>المجموعة</strong> في الأسفل بعد انضمامك إلى مجموعة). تحتاج إلى زر واحد فقط من الزرين:</p>
+        <ul>
+            <li><strong>إنشاء مجموعة</strong> — أنت الأول. اختر هذا إن كنت أنت من يُعدّها.</li>
+            <li><strong>الانضمام إلى مجموعة</strong> — أنشأ أحدهم مجموعة بالفعل وأعطاك رمزًا.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/09-group-solo.png" alt="قبل أن تكون لديك مجموعة." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>قبل أن تكون لديك مجموعة.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="make-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">14</span><span>أنشئ مجموعتك</span></h2>
+          <a class="permalink" href="#make-group" aria-label="رابط إلى هذا القسم: أنشئ مجموعتك"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=8YSCJkmb6EA"><span class="icon" aria-hidden="true">&#61886;</span><span>أنشئ مجموعتك · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <ul>
+            <li><strong>أعطها اسمًا.</strong> أي اسم تتعرّف عليه.</li>
+            <li><strong>عائلة أم فريق؟</strong> اختر واحدًا. لا يغيّر ذلك إلا الكلمات في القائمة التالية.</li>
+            <li><strong>دورك.</strong> العائلة تتيح أب، أم، وليّ أمر، طفل، آخر. والفريق يتيح قائد وعضو.</li>
+            <li>انقر على <strong>إنشاء</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/10-create-group.png" alt="أربعة أشياء، من الأعلى إلى الأسفل." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>أربعة أشياء، من الأعلى إلى الأسفل.</figcaption>
+        </figure>
+          <p>أصبحت المجموعة موجودة، وأنت الآن العضو الوحيد فيها.</p>
+        </details>
+      </section>
+      <section class="clause" id="invite-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">15</span><span>وزّع رمزك</span></h2>
+          <a class="permalink" href="#invite-code" aria-label="رابط إلى هذا القسم: وزّع رمزك"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>لدى مجموعتك الآن <strong>رمز</strong> — ثمانية أحرف وأرقام. به ينضم الآخرون، ولا يستطيع أحد الدخول دونه.</p>
+        <p>انقر على <strong>مشاركة</strong> لإرساله برسالة أو بريد إلكتروني. تتضمن الرسالة رابطًا يفتح Goodlist في المكان الصحيح: التطبيق على الهاتف (أو صفحته على Google Play أو App Store إن لم يكن مثبّتًا بعد)، أو الويب على الكمبيوتر. وقراءة الرمز بصوت عالٍ تفي بالغرض أيضًا.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/11-invite-code.png" alt="رمز الدعوة لمجموعتك." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>رمز الدعوة لمجموعتك.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>لا يحتوي الرمز أبدًا على صفر أو حرف O أو واحد أو حرف I. هذا مقصود، حتى لا يخلط أحد بينها.</div></div>
+      </section>
+      <section class="clause" id="join-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">16</span><span>يكتب الشخص الآخر الرمز</span></h2>
+          <a class="permalink" href="#join-code" aria-label="رابط إلى هذا القسم: يكتب الشخص الآخر الرمز"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">الخطوتان التاليتان تحدثان على هاتف الشخص الآخر، لا على هاتفك.</p>
+        <p>إن فتح رابطك، يُملأ الرمز تلقائيًا بعد أن ينشئ حسابه. وإلا، يثبّت Goodlist، وينشئ حسابه الخاص، ثم ينقر على <strong>المجموعة</strong>، ثم <strong>الانضمام إلى مجموعة</strong>. يكتب الرمز الذي أعطيته إياه وينقر على متابعة.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/12-join-code.png" alt="على هاتفه، لا على هاتفك." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>على هاتفه، لا على هاتفك.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="join-role">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">17</span><span>يختار الشخص الآخر دوره</span></h2>
+          <a class="permalink" href="#join-role" aria-label="رابط إلى هذا القسم: يختار الشخص الآخر دوره"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>يعرض له التطبيق اسم المجموعة حتى يعرف أنها الصحيحة. يختار دوره وينقر على <strong>انضمام</strong>.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/13-join-role.png" alt="كل شخص يختار دوره بنفسه." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>كل شخص يختار دوره بنفسه.</figcaption>
+        </figure>
+        <p>أنتما الآن في مجموعة واحدة، وسيرى كل منكما اسم الآخر في صفحة المجموعة.</p>
+      </section>
+      <section class="clause" id="two-tabs">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">18</span><span>أصبحت قائمتك من جزأين</span></h2>
+          <a class="permalink" href="#two-tabs" aria-label="رابط إلى هذا القسم: أصبحت قائمتك من جزأين"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>عُد إلى <strong>المهام</strong>. هناك الآن كلمتان في الأعلى.</p>
+        <ul>
+            <li><strong>شخصية</strong> — قائمتك الخاصة، تمامًا كما كانت. ما زالت خاصة، وما زالت لك وحدك.</li>
+            <li><strong>مطلوبة</strong> — الأشياء التي طلبتها أنت ومجموعتك بعضكم من بعض.</li>
+          </ul>
+        <p>تغيّر الاسم في أعلى الصفحة أيضًا: بدلًا من الوضع الفردي، صار يعرض اسم مجموعتك.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/14-requested-tab.png" alt="مربع الكتابة نفسه، بعبارة جديدة." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>مربع الكتابة نفسه، بعبارة جديدة.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="ask-someone">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">19</span><span>اطلب من أحدهم فعل شيء</span></h2>
+          <a class="permalink" href="#ask-someone" aria-label="رابط إلى هذا القسم: اطلب من أحدهم فعل شيء"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=s_j8GbrABfA"><span class="icon" aria-hidden="true">&#61886;</span><span>أرسل إلى عائلتك قائمة مهام · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>انقر على <strong>مطلوبة</strong>، واكتب ما تريد أن يفعلوه، ثم انقر على السهم الأخضر.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/15-request-sent.png" alt="«إلى Alex» تعني أنك طلبت من Alex." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>«إلى Alex» تعني أنك طلبت من Alex.</figcaption>
+        </figure>
+          <p>انقر عليها لإضافة ملاحظة أو تاريخ استحقاق، كما في السابق. غيّرت رأيك؟ افتحها وانقر على <strong>إلغاء الطلب</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>في مجموعتك أكثر من شخص آخر؟</strong> يظهر صف من الأسماء فوق مربع الكتابة. انقر على اسم أولًا، ثم اكتب — هكذا يعرف التطبيق من تقصد.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="what-they-see">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">20</span><span>ما يراه الآخرون</span></h2>
+          <a class="permalink" href="#what-they-see" aria-label="رابط إلى هذا القسم: ما يراه الآخرون"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>على هاتف الشخص الآخر، تبدو المهمة نفسها هكذا:</p>
+        <ul>
+            <li>يظهر <strong>رقم أحمر</strong> على زر المهام — عدد الطلبات الجديدة لديه. يختفي بمجرد أن ينظر إليها.</li>
+            <li>تظهر على المهمة كلمة <strong>من</strong> واسمك، ليعرف من طلبها.</li>
+            <li>يضع علامة على الدائرة عندما ينجزها.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/16-their-inbox.png" alt="رقم 2 أحمر، وممن جاء." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>رقم 2 أحمر، وممن جاء.</figcaption>
+        </figure>
+        <p>بمجرد أن يضع العلامة، تخرج المهمة من قائمة «مطلوبة» لديك وتنتقل إلى سجل كل منكما. لا تحتاج إلى تحديث أي شيء.</p>
+      </section>
+      <section class="clause" id="nice-to-know">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>من المفيد معرفته</span></h2>
+          <a class="permalink" href="#nice-to-know" aria-label="رابط إلى هذا القسم: من المفيد معرفته"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c8MUmjd2uz0"><span class="icon" aria-hidden="true">&#61886;</span><span>يعمل دون اتصال · 30 ث · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=WZykmM9_vFA"><span class="icon" aria-hidden="true">&#61886;</span><span>المظاهر واللغات · 30 ث · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=vXxS_p-aVgk"><span class="icon" aria-hidden="true">&#61886;</span><span>أداة الشاشة الرئيسية · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>لا شيء من هذا ضروري. إنه هنا متى أردته.</p>
+          <ul>
+            <li><strong>الاسم المعروض</strong> هو ما يراه الآخرون في مجموعتك. غيّره من الإعدادات وانقر على حفظ.</li>
+            <li><strong>المظهر</strong> يغيّر ألوان التطبيق كله وأشكاله وخطه — وهناك اثنان وثلاثون، لكل منها تميمة صغيرة متحركة، وثلاثة منها مع Premium. اضغط عليه في الإعدادات لتراها كلها جنبًا إلى جنب، واختر ما يعجبك النظر إليه.</li>
+            <li><strong>اللغة</strong> تتبع لغة هاتفك ما لم تختر واحدة من الاثنتي عشرة. العربية تُكتب من اليمين إلى اليسار، لذا يُعاد تشغيل التطبيق مرة واحدة عند اختيارها لقلب كل الشاشات.</li>
+            <li><strong>مفتاح الخصوصية</strong> يحدد ما إذا كان بلدك يُحتسب ضمن أرقام «أين يُستخدم Goodlist». يستخدم المنطقة الزمنية لهاتفك، ولا يستخدم موقعك الفعلي أبدًا.</li>
+            <li><strong>Premium</strong> يعرض خطتك. انقر عليه لتغيير الخطة: يمكن الانتقال من الشهرية إلى السنوية أو «مدى الحياة»، ومن السنوية إلى «مدى الحياة». خطة «مدى الحياة» لا تتجدد ولا تنتهي أبدًا، لكن إن كنت تدفع شهريًا أو سنويًا، فألغِ ذلك من Google Play أو App Store، حيث اشتركت، حتى يتوقف التجديد. إذا حصلت على Premium هدية، فسيظهر هنا مثل أي خطة أخرى، والهدية المحددة المدة تنتهي من تلقاء نفسها. ويضيف Premium أيضًا القوائم الذكية في شاشة المهام، وتنبيهًا قبل المنبّهات (ذكّرني مسبقًا)، وإحصاءاتي، وثلاثة مظاهر إضافية — وكل ما كان مجانيًا يبقى مجانيًا. ويضيف أيضًا مهام المجموعة المتكررة، وزرّي «تم» و«تم التناول» على الأداة، وسجل الأدوية، وأصوات منبّه من هاتفك.</li>
+            <li><strong>أداة على الشاشة الرئيسية</strong> (أندرويد). اضغط مطولًا على مكان فارغ في الشاشة الرئيسية، ثم اضغط على الأدوات، وابحث عن Goodlist واسحب الأداة إلى الشاشة. تعرض ما هو مستحق اليوم وأدوية اليوم. اضغط على مهمة لفتحها. مع Premium، في كل سطر أيضًا زر «تم» أو «تم التناول» يعمل دون فتح Goodlist.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/17-settings.png" alt="الإعدادات: اسمك، والألوان، والخصوصية." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>الإعدادات: اسمك، والألوان، والخصوصية.</figcaption>
+        </figure>
+          <ul>
+            <li><strong>إصدار جديد؟</strong> على iPhone، عندما يتوفر إصدار أحدث من Goodlist في App Store، تعرض رسالة زر <strong>تحديث</strong>، ويظهر في الإعدادات ← المساعدة <strong>يتوفر تحديث</strong>. كلاهما يفتح App Store. على Android، يعرض Google Play التحديث داخل التطبيق، ثم <strong>إعادة التشغيل</strong> عندما يصبح جاهزًا.</li>
+            <li><strong>هل يعجبك Goodlist؟</strong> تحتوي الإعدادات على رابط <strong>قيّم Goodlist</strong> الذي ينقلك إلى صفحته على Google Play أو App Store. تقييمك هناك يساعد الآخرين على العثور عليه.</li>
+            <li><strong>أخبر صديقًا، أو استخدم الكمبيوتر.</strong> على هاتفك، تحتوي الإعدادات على <strong>أخبر صديقًا</strong>، الذي يرسل لشخص ما رابطًا إلى Goodlist، و<strong>استخدم Goodlist على الويب</strong>، الذي يفتح التطبيق نفسه في المتصفح — سجّل الدخول هناك على كمبيوتر لترى قوائمك.</li>
+            <li><strong>لا يوجد إنترنت؟ تابع.</strong> أضف المهام وضع عليها العلامات كالمعتاد. تخبرك رسالة صغيرة بأنك غير متصل، ويُحفظ كل شيء بمجرد عودة الإشارة.</li>
+            <li><strong>مجموعتان، لا أكثر.</strong> مجموعة للعائلة وفريق للعمل، وهذا هو الحد.</li>
+            <li><strong>من يستطيع حذف ماذا.</strong> وحده من أنشأ المهمة يستطيع حذفها. إذا طلب منك أحدهم شيئًا، يمكنك إنجازه أو إلغاء إنجازه، لكن لا يمكنك التخلص منه — فهو يخصّه.</li>
+            <li><strong>من المسؤول عن المجموعة.</strong> من أنشأها. يستطيع هذا الشخص إعادة تسميتها، أو إزالة أحد، أو تسليم المسؤولية عبر «جعله المالك». أما الآخرون فيستطيعون المغادرة فحسب.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-smart-lists">
+        <p class="part-heading">Goodlist Premium</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: القوائم الذكية</span></h2>
+          <a class="permalink" href="#premium-smart-lists" aria-label="رابط إلى هذا القسم: Premium: القوائم الذكية"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=gxI-4A3CMH0"><span class="icon" aria-hidden="true">&#61886;</span><span>القوائم الذكية · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>ترتّب القوائم الذكية مهامك نيابةً عنك، لترى نوعًا واحدًا في كل مرة.</p>
+          <ul>
+            <li>في شاشة المهام، اضغط على قائمة في الصف فوق مهامك: متأخرة، الأيام السبعة القادمة، بمنبّه أو بلا تاريخ.</li>
+            <li>اضغط على الكل لترى كل المهام من جديد.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-remind-before">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: ذكّرني مسبقًا</span></h2>
+          <a class="permalink" href="#premium-remind-before" aria-label="رابط إلى هذا القسم: Premium: ذكّرني مسبقًا"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=oNOWbQutzXg"><span class="icon" aria-hidden="true">&#61886;</span><span>تنبيه قبل المنبّه · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>تنبيه لطيف قبل أن يرنّ منبّه المهمة، لتجد وقتًا للاستعداد.</p>
+          <ul>
+            <li>افتح الإعدادات وابحث عن ذكّرني مسبقًا في قسم المنبّهات.</li>
+            <li>اختر قبل 10 دقائق أو قبل ساعة أو قبل يوم. يعمل مع كل مهمة لها منبّه. اختر متوقف لإيقافه.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-my-stats">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: إحصاءاتي</span></h2>
+          <a class="permalink" href="#premium-my-stats" aria-label="رابط إلى هذا القسم: Premium: إحصاءاتي"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=HftUM09YhJI"><span class="icon" aria-hidden="true">&#61886;</span><span>إحصاءاتي · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>تعرض إحصاءاتي كيف تسير أمورك: المهام المنجزة كل أسبوع، وسلسلة أيامك، وكم مرة تنهي في الموعد، وأفضل يوم لك.</p>
+          <ul>
+            <li>افتح الإعدادات واضغط على إحصاءاتي في قسم المساعدة. وفي المهام المكتملة رابط إليها أيضًا.</li>
+            <li>لا تُحسب إلا المهام التي أنهيتها بنفسك، وتُحسب الأرقام على هاتفك.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-themes">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: مظاهر إضافية</span></h2>
+          <a class="permalink" href="#premium-themes" aria-label="رابط إلى هذا القسم: Premium: مظاهر إضافية"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=RZdurhUlnTE"><span class="icon" aria-hidden="true">&#61886;</span><span>ثلاثة مظاهر إضافية · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>يأتي Premium بثلاثة مظاهر إضافية: محيط منتصف الليل وحمضيات الغروب وكوارتز وردي.</p>
+          <ul>
+            <li>افتح الإعدادات واضغط على المظهر.</li>
+            <li>اضغط على أحد الثلاثة لاستخدامه. يمكنك التبديل إلى أي مظهر آخر متى شئت.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-repeat-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: أعمال متكررة للمجموعة</span></h2>
+          <a class="permalink" href="#premium-repeat-group" aria-label="رابط إلى هذا القسم: Premium: أعمال متكررة للمجموعة"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=mlezZje6VvE"><span class="icon" aria-hidden="true">&#61886;</span><span>مهام متكررة لمجموعتك · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>اطلب من شخص في مجموعتك أن يفعل شيئًا مرارًا، مثل «إخراج القمامة كل ثلاثاء»، بطلب واحد فقط.</p>
+          <ul>
+            <li>أنشئ طلبًا كالمعتاد: اختر الشخص وحدّد تاريخًا.</li>
+            <li>اضغط على تكرار واختر كم مرة. يذهب كل طلب إلى الشخص نفسه في المجموعة نفسها. لا يحتاج Premium إلا من يطلب.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-widget-buttons">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: تم وتم التناول على الأداة (Android)</span></h2>
+          <a class="permalink" href="#premium-widget-buttons" aria-label="رابط إلى هذا القسم: Premium: تم وتم التناول على الأداة (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=sPf7oBnRywk"><span class="icon" aria-hidden="true">&#61886;</span><span>«تم» و«تم التناول» على الأداة · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>يحصل كل صف في أداة Goodlist على شاشتك الرئيسية على زر خاص به، لتضع علامة دون فتح التطبيق.</p>
+          <ul>
+            <li>أضف الأداة أولًا: اضغط مطولًا على مكان فارغ في الشاشة الرئيسية، واضغط على الأدوات، وابحث عن Goodlist واسحبها إلى الشاشة.</li>
+            <li>اضغط على تم بجانب مهمة، أو تم التناول بجانب دواء. يُحفظ فورًا.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-med-record">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: سجل الأدوية</span></h2>
+          <a class="permalink" href="#premium-med-record" aria-label="رابط إلى هذا القسم: Premium: سجل الأدوية"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=T0fzJuynn8Y"><span class="icon" aria-hidden="true">&#61886;</span><span>سجل أدوية للطبيب · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>سجل واضح لكل جرعة، تم تناولها أو تخطيها أو فاتت، لمشاركته مع طبيب أو مقدّم رعاية.</p>
+          <ul>
+            <li>افتح تبويب الأدوية، ومرّر إلى الأسفل، واضغط على سجل الأدوية.</li>
+            <li>اختر آخر 30 يومًا أو آخر 90 يومًا، ثم اضغط على مشاركة بصيغة PDF أو طباعة. يُنشأ السجل على هاتفك، ولا يُرسل شيء حتى تختار إلى أين.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-reminders-import">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: استيراد من التذكيرات (iPhone)</span></h2>
+          <a class="permalink" href="#premium-reminders-import" aria-label="رابط إلى هذا القسم: Premium: استيراد من التذكيرات (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>انسخ إلى Goodlist، كمهام خاصة بك، التذكيرات التي لم تُنجزها بعد في تطبيق التذكيرات من Apple.</p>
+        <ul>
+            <li>افتح الإعدادات وابحث عن استيراد من التذكيرات.</li>
+            <li>اختر القوائم التي تريد نقلها. ستختار التذكيرات في الخطوة التالية.</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-custom-sounds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: أصوات منبّه من اختيارك (Android)</span></h2>
+          <a class="permalink" href="#premium-custom-sounds" aria-label="رابط إلى هذا القسم: Premium: أصوات منبّه من اختيارك (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c6MRKw97zgc"><span class="icon" aria-hidden="true">&#61886;</span><span>أصوات منبّه خاصة بك · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>استخدم أي صوت على هاتفك للمنبّهات وتذكيرات الأدوية.</p>
+          <ul>
+            <li>افتح الإعدادات وابحث عن أصوات المنبّه.</li>
+            <li>اضغط على من هاتفك… واختر صوتًا. يمكن أن يكون للأدوية والمهام صوت خاص بكل منها.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-shopping-lists">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: قوائم تسوق أكثر</span></h2>
+          <a class="permalink" href="#premium-shopping-lists" aria-label="رابط إلى هذا القسم: Premium: قوائم تسوق أكثر"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=o2uowFu9EWo"><span class="icon" aria-hidden="true">&#61886;</span><span>قائمة تسوق لكل متجر · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>احتفظ بقائمة منفصلة لكل متجر — السوبرماركت والصيدلية ومتجر الأدوات — كل منها مشتركة مع مجموعة أو لك وحدك.</p>
+          <ul>
+            <li>انقر على اسم القائمة أعلى صفحة التسوق، ثم قائمة جديدة.</li>
+            <li>قائمتك الأولى مجانية دائمًا. إذا انتهى Premium، تبقى القوائم الأخرى للقراءة، ويمكنك حذفها.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-aisle-sort">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: الترتيب حسب الممر</span></h2>
+          <a class="permalink" href="#premium-aisle-sort" aria-label="رابط إلى هذا القسم: Premium: الترتيب حسب الممر"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=6lo0055Tsyc"><span class="icon" aria-hidden="true">&#61886;</span><span>الترتيب حسب الممر · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>تتجمع الأغراض حسب الممر — الخضار والفواكه، الألبان، المجمدات وغيرها — بترتيب تجولك في المتجر.</p>
+          <ul>
+            <li>انقر على حسب الممر تحت اسم القائمة لتشغيله أو إيقافه.</li>
+            <li>غرض في الممر الخطأ؟ انقر على ⋯ واختر الممر الصحيح. تتذكر القائمة ذلك لكل من يستخدمها.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-siri-tasks">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: أضف المهام باستخدام Siri (iPhone)</span></h2>
+          <a class="permalink" href="#premium-siri-tasks" aria-label="رابط إلى هذا القسم: Premium: أضف المهام باستخدام Siri (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>أضف مهمة دون فتح Goodlist: اطلبها من Siri، وستُضاف إلى مهامك.</p>
+        <ul>
+            <li>قل لـ Siri: «أضف مهمة في Goodlist». سيسألك Siri بعدها عن المهمة. قلها بكلمة أو جملة، وستُضاف إلى مهامك.</li>
+            <li>افتح الإعدادات وابحث عن Siri لترى كل العبارات، أو لتصنع عبارتك الخاصة في تطبيق الاختصارات.</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-second-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: مجموعة ثانية</span></h2>
+          <a class="permalink" href="#premium-second-group" aria-label="رابط إلى هذا القسم: Premium: مجموعة ثانية"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=Bee04IwUK5M"><span class="icon" aria-hidden="true">&#61886;</span><span>مجموعة ثانية · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>امتلك مجموعتين، مثلًا واحدة للعائلة وأخرى لفريق.</p>
+          <ul>
+            <li>افتح تبويب المجموعة واضغط على إنشاء مجموعة.</li>
+            <li>سمّها، ثم شارك رمز الدعوة الخاص بها مع من تريد ضمّهم.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-editable">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: مجموعات قابلة للتعديل دائمًا</span></h2>
+          <a class="permalink" href="#premium-editable" aria-label="رابط إلى هذا القسم: Premium: مجموعات قابلة للتعديل دائمًا"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=YuJ2acJKneo"><span class="icon" aria-hidden="true">&#61886;</span><span>مجموعات تبقى قابلة للتعديل · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>مع Premium تبقى كل مجموعة تملكها قابلة للتعديل بالكامل: يستطيع الأعضاء أن يطلبوا من بعضهم، ويمكنك إعادة تسميتها وإضافة أعضاء جدد.</p>
+          <ul>
+            <li>مجموعتك الأولى قابلة للتعديل دائمًا، مع Premium أو من دونه.</li>
+            <li>إذا انتهى Premium وأنت تملك مجموعة ثانية، تصبح تلك المجموعة للقراءة فقط: يرى الجميع كل شيء، لكن لا يمكن تغيير شيء حتى تشترك من جديد.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-grow-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: مجموعات أكبر</span></h2>
+          <a class="permalink" href="#premium-grow-group" aria-label="رابط إلى هذا القسم: Premium: مجموعات أكبر"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=IxU0oqX94D4"><span class="icon" aria-hidden="true">&#61886;</span><span>مجموعات أكبر · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>في الخطة المجانية تضم المجموعة 5 أعضاء. مع Premium يمكن أن تكبر مجموعتك حتى 20.</p>
+          <ul>
+            <li>ادعُ المزيد كالمعتاد: في تبويب المجموعة، شارك رمز الدعوة الخاص بمجموعتك.</li>
+            <li>لا يحتاج Premium إلا مالك المجموعة.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-share-medicine">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: مشاركة دواء</span></h2>
+          <a class="permalink" href="#premium-share-medicine" aria-label="رابط إلى هذا القسم: Premium: مشاركة دواء"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EzZG_tQ0jeU"><span class="icon" aria-hidden="true">&#61886;</span><span>شارك دواءً مع العائلة · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>دع عائلتك ترى إن كنت تناولت دواءك. يرون كل جرعة اليوم بحالة تم التناول أو تم التخطي أو فائتة، ويصلهم تنبيه إذا لم تُسجَّل جرعة خلال ساعة من موعدها.</p>
+          <ul>
+            <li>عند إضافة دواء أو تعديله، اضغط على شارك مع العائلة. ينشئ Goodlist مجموعة عائلية ويفتح الدعوة لترسلها.</li>
+            <li>أنت في مجموعة بالفعل؟ اخترها من من يمكنه رؤيته بدلًا من ذلك. يرون الدواء لكن لا يمكنهم تغيير شيء.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-store-run">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: في الطريق إلى المتجر</span></h2>
+          <a class="permalink" href="#premium-store-run" aria-label="رابط إلى هذا القسم: Premium: في الطريق إلى المتجر"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=66Fm36MXAmQ"><span class="icon" aria-hidden="true">&#61886;</span><span>«في الطريق إلى المتجر» · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>أخبر مجموعتك بأنك في الطريق، ليضيفوا ما يحتاجونه قبل وصولك.</p>
+          <ul>
+            <li>في قائمة مشتركة، انقر على في الطريق إلى المتجر. يصل إشعار إلى كل من في المجموعة.</li>
+            <li>يُرسل مرة واحدة لكل قائمة كل 30 دقيقة، ويمكن لأي شخص إيقاف هذه التنبيهات من إعدادات القائمة.</li>
+            <li>إذا كان لدى مالك القائمة Premium، يستطيع كل من تُشارك معهم استخدامه.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-members-never-pay">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: الأعضاء لا يدفعون أبدًا</span></h2>
+          <a class="permalink" href="#premium-members-never-pay" aria-label="رابط إلى هذا القسم: Premium: الأعضاء لا يدفعون أبدًا"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=UttKdTveep0"><span class="icon" aria-hidden="true">&#61886;</span><span>الأعضاء لا يدفعون أبدًا · 30 ث · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> اقرأ الخطوات بالتفصيل</summary>
+          <p>Premium لكل مالك وليس لكل شخص: لا يحتاجه إلا من يملك المجموعة.</p>
+          <ul>
+            <li>ينضم من تدعوهم مجانًا. لا شيء عليهم شراؤه.</li>
+            <li>المجموعة الأكبر والمجموعة الثانية والمجموعة القابلة للتعديل كلها من Premium المالك.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="something-wrong">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>إذا حدث خطأ ما</span></h2>
+          <a class="permalink" href="#something-wrong" aria-label="رابط إلى هذا القسم: إذا حدث خطأ ما"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>تظهر رسالة بأن رمز الدعوة غير صالح.</strong> تحقق من كل حرف واكتبه مجددًا ببطء. لا يحتوي الرمز أبدًا على صفر أو حرف O. إن لم ينجح الأمر، فاطلب نسخة جديدة.</p>
+        <p><strong>تظهر رسالة بأن المجموعة ممتلئة.</strong> يمكن أن تضم المجموعة 5 أعضاء في الخطة المجانية، أو حتى 20 عندما يكون لدى مالكها Premium. اطلب من المالك إفساح المجال أو الترقية، ثم جرّب الرمز نفسه مجددًا.</p>
+        <p><strong>نقرت على دائرة عن طريق الخطأ.</strong> انقر عليها مجددًا فتعود. إن كنت قد غادرت الصفحة، فاذهب إلى الإعدادات ← المهام المكتملة وانقر على ↺.</p>
+        <p><strong>لا ترى مهام صديقك.</strong> هذا صحيح — ليس من المفترض أن تراها. لا ترى إلا ما طلبه منك أحدهم تحديدًا.</p>
+        <p><strong>تبويب «مطلوبة» غير موجود.</strong> لا يظهر إلا بعد انضمامك إلى مجموعة. اذهب إلى المجموعة وأنشئ مجموعة أو انضم إلى واحدة.</p>
+        <p><strong>لا يوجد زر الميكروفون.</strong> ليست كل الهواتف وكل متصفحات الويب قادرة على الاستماع. عندما لا يستطيع جهازك ذلك، يُخفي Goodlist الزر بدلًا من عرض زر لن يعمل — ويستمر كل شيء آخر كالمعتاد، ويمكنك الكتابة دائمًا.</p>
+        <p><strong>لم يظهر منبّه أو تذكير دواء.</strong> تحقق أولًا من أن الوضع الصامت متوقف (الإعدادات). ثم افتح التقويم: إن كان هناك ما يمنع المنبّهات، فسيظهر مربع في الأعلى يوضح ذلك، مع زر لإصلاحه (السماح بالمنبّهات، أو السماح بالمنبّهات الدقيقة، أو فتح الإعدادات). يحتاج Goodlist إلى إذن إرسال الإشعارات — وعلى Android، يجب تفعيل «المنبّهات والتذكيرات» حتى يرنّ في الدقيقة المحددة لا متأخرًا ببضع دقائق. وقد يتأخر التذكير أيضًا إذا كان الهاتف مغلقًا أو في سبات عميق في ذلك الوقت.</p>
+        <p><strong>لا تستطيع حذف حسابك.</strong> إذا كنت تملك مجموعة ما زال فيها آخرون، يمنعك Goodlist — وإلا لسلبتهم مجموعتهم. سلّمها عبر «جعله المالك»، أو أزل الأعضاء الآخرين أولًا.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>لا يكاد يوجد في Goodlist شيء نهائي. كل ما تضع عليه علامة يمكن إلغاؤه، وكل ما تحذفه يمكن استعادته من المهام المكتملة.</div></div>
+      </section>
+    </article>
+  </div>
+  <section id="download" tabindex="-1" class="closing page-closing" aria-labelledby="closing-heading"><div class="wrap">
+    <h2 id="closing-heading">هل تريد تجربة Goodlist؟</h2>
+    <div class="install">
+      <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=ar&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dguide_page">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-lead">احصل عليه من</span> <span class="store-name">Google Play</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-lead">حمّله من</span> <span class="store-name">App Store</span></span>
+      </a>
+    </div>
+    <p class="closing-note">توقفت عند خطوة؟ راسلنا على <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a> وسنساعدك.</p>
+  </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/ar/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="المساعدة والشؤون القانونية">
+        <a href="/goodlist/ar/guide/" aria-current="page">الدليل</a>
+        <a href="/goodlist/ar/legal/privacy/">الخصوصية</a>
+        <a href="/goodlist/ar/legal/terms/">الشروط</a>
+        <a href="/goodlist/ar/legal/delete-account/">حذف الحساب</a>
+        <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="اللغات">
+      <a href="/goodlist/guide/" lang="en" hreflang="en">English</a>
+      <a href="/goodlist/zh-hans/guide/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/hi/guide/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/es/guide/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/fr/guide/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/guide/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/ru/guide/" lang="ru" hreflang="ru">Русский</a>
+      <a href="/goodlist/id/guide/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/guide/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/guide/" lang="ja" hreflang="ja">日本語</a>
+      <a href="/goodlist/fil/guide/" lang="fil" hreflang="fil">Filipino</a>
+    </nav>
+    <p>Goodlist — أسئلة؟ <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
+</body>
+</html>

@@ -1,32 +1,41 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark" data-ambient="calm">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
 <title>Goodlist: To-Do, Alarms &amp; Meds</title>
 <meta name="description" content="Personal tasks, alarms that ring until answered, and medicine reminders.">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
-<link rel="canonical" href="https://jericrealubit.github.io/goodlist/">
-<link rel="alternate" hreflang="en" href="https://jericrealubit.github.io/goodlist/">
-<link rel="alternate" hreflang="zh-Hans" href="https://jericrealubit.github.io/goodlist/zh-hans/">
-<link rel="alternate" hreflang="hi" href="https://jericrealubit.github.io/goodlist/hi/">
-<link rel="alternate" hreflang="es" href="https://jericrealubit.github.io/goodlist/es/">
-<link rel="alternate" hreflang="ar" href="https://jericrealubit.github.io/goodlist/ar/">
-<link rel="alternate" hreflang="fr" href="https://jericrealubit.github.io/goodlist/fr/">
-<link rel="alternate" hreflang="pt-BR" href="https://jericrealubit.github.io/goodlist/pt-br/">
-<link rel="alternate" hreflang="ru" href="https://jericrealubit.github.io/goodlist/ru/">
-<link rel="alternate" hreflang="id" href="https://jericrealubit.github.io/goodlist/id/">
-<link rel="alternate" hreflang="de" href="https://jericrealubit.github.io/goodlist/de/">
-<link rel="alternate" hreflang="ja" href="https://jericrealubit.github.io/goodlist/ja/">
-<link rel="alternate" hreflang="fil" href="https://jericrealubit.github.io/goodlist/fil/">
-<link rel="alternate" hreflang="x-default" href="https://jericrealubit.github.io/goodlist/">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Goodlist">
 <meta property="og:title" content="Goodlist: To-Do, Alarms &amp; Meds">
 <meta property="og:description" content="Personal tasks, alarms that ring until answered, and medicine reminders.">
-<meta property="og:url" content="https://jericrealubit.github.io/goodlist/">
-<meta property="og:image" content="https://jericrealubit.github.io/goodlist/assets/og-image.png">
+<meta property="og:url" content="https://goodlist.au/">
+<meta property="og:image" content="https://goodlist.au/assets/og-image.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta property="og:locale" content="en_US">
@@ -42,395 +51,192 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="tl_PH">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Goodlist","alternateName":"Goodlist: To-Do, Alarms & Meds","description":"Personal tasks, alarms that ring until answered, and medicine reminders.","url":"https://jericrealubit.github.io/goodlist/","inLanguage":"en","operatingSystem":"Android","applicationCategory":"ProductivityApplication","downloadUrl":"https://play.google.com/store/apps/details?id=com.goodlist.app&hl=en_US","image":"https://jericrealubit.github.io/goodlist/assets/og-image.png","screenshot":["https://jericrealubit.github.io/goodlist/play-store/screenshots/01-todo-list.png","https://jericrealubit.github.io/goodlist/play-store/screenshots/02-alarms.png","https://jericrealubit.github.io/goodlist/play-store/screenshots/03-medicines.png","https://jericrealubit.github.io/goodlist/play-store/screenshots/04-voice.png","https://jericrealubit.github.io/goodlist/play-store/screenshots/05-calendar.png","https://jericrealubit.github.io/goodlist/play-store/screenshots/06-repeating-tasks.png","https://jericrealubit.github.io/goodlist/play-store/screenshots/07-groups.png","https://jericrealubit.github.io/goodlist/play-store/screenshots/08-themes.png"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Goodlist free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your own tasks, alarms, medicine reminders and one group of up to 5 people are free, with no ads. Premium is optional: it adds smart lists, My stats, a printable medicine record and more for you, and a second group, sharing a medicine and groups of up to 20 for your group. Every new account gets 30 days of Premium, no card needed."}},{"@type":"Question","name":"Is there an iPhone app?","acceptedAnswer":{"@type":"Answer","text":"Not yet. Family and teammates on an iPhone or a computer can use Goodlist at app.goodlist.au with the same account: they can join your group, and see and send tasks. Alarms and medicine reminders need the Android app, because a browser can't schedule them."}},{"@type":"Question","name":"What if an alarm doesn’t ring?","acceptedAnswer":{"@type":"Answer","text":"Check that Silent mode is off in Settings. Then open the Calendar: if a phone setting would stop alarms, a box at the top says so, with a button to fix it. Goodlist needs permission to send notifications, and Android’s “Alarms & reminders” turned on. Some phones also stop apps in the background to save battery; if yours does, let Goodlist run without battery restrictions."}},{"@type":"Question","name":"How do I share tasks with my family?","acceptedAnswer":{"@type":"Answer","text":"Create a group, Family or Team, in the Group tab, then tap Share on its card to send the invite. Once they’ve joined, you can send each other Requested tasks, each with the name of the person who asked. Your personal tasks stay private."}},{"@type":"Question","name":"What happens to my data?","acceptedAnswer":{"@type":"Answer","text":"Goodlist doesn’t show ads, doesn’t track you for advertising, and doesn’t sell your data. You can delete your account and all of your data at any time, right from Settings. The privacy policy has the details."}}]}</script>
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #fbfbfa;
-    --surface: #ffffff;
-    --sunk: #f1f3f6;
-    --text: #14181f;
-    --muted: #5b6472;
-    --border: #e2e5ea;
-    --brand: #072655;
-    --brand-ink: #072655;
-    --accent: #2e9e4f;
-    --danger: #b23a2c;
-    --danger-bg: #fdf3f1;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0b0f17;
-      --surface: #111826;
-      --sunk: #0e1420;
-      --text: #e7e9ed;
-      --muted: #9aa3b2;
-      --border: #262b36;
-      --brand: #5c8ae6;
-      --brand-ink: #e7e9ed;
-      --accent: #4cb86b;
-      --danger: #e4685d;
-      --danger-bg: #21150f;
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Goodlist","alternateName":"Goodlist: To-Do, Alarms & Meds","description":"Personal tasks, alarms that ring until answered, and medicine reminders.","url":"https://goodlist.au/","inLanguage":"en","operatingSystem":"Android, iOS","applicationCategory":"ProductivityApplication","downloadUrl":"https://play.google.com/store/apps/details?id=com.goodlist.app&hl=en_US","image":"https://goodlist.au/assets/og-image.png","screenshot":["https://goodlist.au/play-store/screenshots/01-todo-list.png","https://goodlist.au/play-store/screenshots/02-alarms.png","https://goodlist.au/play-store/screenshots/03-medicines.png","https://goodlist.au/play-store/screenshots/04-voice.png","https://goodlist.au/play-store/screenshots/05-calendar.png","https://goodlist.au/play-store/screenshots/06-repeating-tasks.png","https://goodlist.au/play-store/screenshots/07-groups.png","https://goodlist.au/play-store/screenshots/08-themes.png"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Goodlist free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your own tasks, alarms, medicine reminders and one group of up to 5 people are free, with no ads. Premium is optional: it adds smart lists, My stats, a printable medicine record and more for you, and a second group, sharing a medicine and groups of up to 20 for your group. Every new account gets 30 days of Premium, no card needed."}},{"@type":"Question","name":"Is there an iPhone app?","acceptedAnswer":{"@type":"Answer","text":"Yes. Get Goodlist from the App Store and sign in with the same account: your tasks, medicines and groups are all there, and alarms and medicine reminders ring on the iPhone too. On a computer, use Goodlist at app.goodlist.au."}},{"@type":"Question","name":"What if an alarm doesn’t ring?","acceptedAnswer":{"@type":"Answer","text":"Check that Silent mode is off in Settings. Then open the Calendar: if a phone setting would stop alarms, a box at the top says so, with a button to fix it. Goodlist needs permission to send notifications, and Android’s “Alarms & reminders” turned on. Some phones also stop apps in the background to save battery; if yours does, let Goodlist run without battery restrictions."}},{"@type":"Question","name":"How do I share tasks with my family?","acceptedAnswer":{"@type":"Answer","text":"Create a group, Family or Team, in the Group tab, then tap Share on its card to send the invite. Once they’ve joined, you can send each other Requested tasks, each with the name of the person who asked. Your personal tasks stay private."}},{"@type":"Question","name":"What happens to my data?","acceptedAnswer":{"@type":"Answer","text":"Goodlist doesn’t show ads, doesn’t track you for advertising, and doesn’t sell your data. You can delete your account and all of your data at any time, right from Settings. The privacy policy has the details."}}]}</script>
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
     }
-  }
+  </script>
 
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: var(--brand); }
-  a:focus-visible, summary:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-    border-radius: 3px;
-  }
-
-  header.top {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    background: color-mix(in srgb, var(--bg) 92%, transparent);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--border);
-  }
-  .top-inner {
-    max-width: 940px;
-    margin: 0 auto;
-    padding: 12px 20px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-inline-end: auto;
-    text-decoration: none;
-    color: inherit;
-  }
-  .mark {
-    width: 30px;
-    height: 30px;
-    border-radius: 8px;
-    background: #072655;
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
-  }
-  .mark svg { width: 17px; height: 17px; }
-  .brand b { font-size: 15px; letter-spacing: -0.01em; }
-  nav.docs { display: flex; gap: 4px; flex-wrap: wrap; }
-  nav.docs a {
-    font-size: 14px;
-    font-weight: 600;
-    text-decoration: none;
-    color: var(--muted);
-    padding: 6px 12px;
-    border-radius: 999px;
-  }
-  nav.docs a:hover { color: var(--text); background: var(--sunk); }
-  nav.docs a[aria-current="page"] { color: var(--brand-ink); background: var(--sunk); }
-
-  main { max-width: 940px; margin: 0 auto; padding: 40px 20px 80px; }
-
-  .hero { margin-bottom: 36px; }
-  .hero h1 {
-    font-size: clamp(28px, 5vw, 36px);
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    margin: 0 0 8px;
-  }
-  .hero p { margin: 0 0 14px; color: var(--muted); max-width: 60ch; }
-  .stamp {
-    display: inline-block;
-    font-size: 13px;
-    color: var(--muted);
-    background: var(--sunk);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 4px 12px;
-  }
-  .stamp b { color: var(--text); }
-
-  .layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 44px; align-items: start; }
-
-  .toc { position: sticky; top: 76px; display: flex; flex-direction: column; }
-  .toc-label {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 10px;
-  }
-  .toc a {
-    font-size: 13.5px;
-    line-height: 1.4;
-    color: var(--muted);
-    text-decoration: none;
-    padding: 5px 0 5px 12px;
-    border-left: 2px solid var(--border);
-  }
-  .toc a:hover { color: var(--text); border-left-color: var(--accent); }
-  /* After the .toc rules above, not before them: at equal specificity the
-     later declaration wins, so hoisting this to the .layout block left the
-     sidebar visible on phones. */
-  @media (max-width: 760px) {
-    .layout { grid-template-columns: 1fr; gap: 0; }
-    .toc { display: none; }
-  }
-
-  article { max-width: 68ch; }
-  section { scroll-margin-top: 84px; }
-  section + section { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--border); }
-  h2 { font-size: 20px; letter-spacing: -0.01em; margin: 0 0 10px; }
-  h2 .num { color: var(--muted); font-weight: 500; margin-right: 8px; }
-  p { margin: 12px 0; }
-  p.lead { color: var(--muted); font-size: 15px; }
-  ul { margin: 12px 0; padding-inline-start: 22px; }
-  li { margin: 6px 0; }
-  strong { font-weight: 650; }
-
-  .callout {
-    margin: 16px 0;
-    padding: 14px 16px;
-    font-size: 15px;
-    background: var(--sunk);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--brand);
-    border-radius: 10px;
-  }
-  .callout.warn { background: var(--danger-bg); border-left-color: var(--danger); }
-
-  .cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 28px; }
-  .card {
-    display: block;
-    padding: 20px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    text-decoration: none;
-    color: inherit;
-  }
-  .card:hover { border-color: var(--accent); }
-  .card b { display: block; font-size: 16px; margin-bottom: 6px; }
-  .card span { color: var(--muted); font-size: 14px; }
-
-  footer {
-    max-width: 940px;
-    margin: 0 auto;
-    padding: 24px 20px 60px;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 14px;
-  }
-
-  .landing .hero { margin-bottom: 28px; }
-  .landing .hero h1 { max-width: 22ch; }
-  .hero-lede { font-size: 18px; line-height: 1.5; max-width: 52ch; }
-  .landing .hero p.hero-lede { color: var(--text); }
-  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin: 22px 0 12px; }
-  .play-badge { display: inline-block; line-height: 0; border-radius: 10px; }
-  .play-badge img { height: 60px; width: auto; }
-  .play-button, .app-store-button {
-    display: inline-block;
-    padding: 12px 22px;
-    border-radius: 12px;
-    background: #000;
-    color: #fff;
-    font-weight: 650;
-    text-decoration: none;
-  }
-  .play-button:hover, .app-store-button:hover { background: #222; }
-  .web-link { font-weight: 600; }
-  .landing .hero p.note { font-size: 14px; max-width: 62ch; }
-
-  .shots {
-    display: flex;
-    gap: 14px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    list-style: none;
-    margin: 0;
-    padding: 4px 2px 16px;
-  }
-  .shots li { flex: 0 0 auto; margin: 0; scroll-snap-align: start; }
-  .shots img {
-    display: block;
-    width: 200px;
-    height: auto;
-    border-radius: 16px;
-    border: 1px solid var(--border);
-    background: var(--sunk);
-  }
-  @media (min-width: 760px) { .shots img { width: 216px; } }
-
-  .landing section > p, .landing section > details { max-width: 70ch; }
-  .features { columns: 2 300px; column-gap: 36px; }
-  .features li { break-inside: avoid; }
-  details.faq { border-bottom: 1px solid var(--border); padding: 12px 0; }
-  details.faq summary { cursor: pointer; font-weight: 650; }
-  details.faq p { margin: 8px 0 4px; color: var(--muted); }
-
-  .langs ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
-  .langs li { margin: 0; }
-  .langs a {
-    display: inline-block;
-    padding: 6px 14px;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    font-size: 14px;
-    text-decoration: none;
-  }
-  .langs a:hover { border-color: var(--accent); }
-  .langs a[aria-current="page"] { background: var(--sunk); color: var(--text); }
-  footer p { margin: 6px 0 0; font-size: 12px; }
-</style>
+<link rel="preload" href="/goodlist/assets/showcase/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
 </head>
 <body>
-<header class="top">
-  <div class="top-inner">
-    <a class="brand" href="/goodlist/">
-      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" fill="#fff" fill-opacity=".14"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <b>Goodlist</b>
-    </a>
-    <nav class="docs" aria-label="Main">
-        <a href="/goodlist/guide/">Guide</a>
-        <a href="/goodlist/legal/privacy/">Privacy</a>
-        <a href="/goodlist/legal/terms/">Terms</a>
-        <a href="/goodlist/legal/delete-account/">Delete account</a>
-    </nav>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
   </div>
-</header>
-<main class="landing">
-  <div class="hero">
-    <h1>Goodlist: To-Do, Alarms &amp; Meds</h1>
-    <p class="hero-lede">Personal tasks, alarms that ring until answered, and medicine reminders.</p>
-    <div class="cta">
-      <a class="play-button" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=en_US&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Den_landing">Get it on Google Play</a>
-      <a class="web-link" href="https://app.goodlist.au">Use it in your browser</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="Main">
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>Screenshots</a>
+          <a href="#about"><span class="icon" aria-hidden="true">&#61831;</span>What it does</a>
+          <a class="nav-explore" href="#features"><span class="icon" aria-hidden="true">&#61740;</span>Features</a>
+          <a class="nav-pricing" href="#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>Price and privacy</a>
+          <a href="#faq"><span class="icon" aria-hidden="true">&#61826;</span>Questions</a>
+          <a href="/goodlist/guide/"><span class="icon" aria-hidden="true">&#61731;</span>User guide</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>Use it in your browser<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode" data-to-light="Switch to light mode" data-to-dark="Switch to dark mode" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">Get Goodlist</a>
+      </div>
     </div>
-    <p class="note">For Android phones. On an iPhone or a computer, use the web app at app.goodlist.au with the same account. Alarms and reminders need the Android app.</p>
-  </div>
+  </header>
+  <main id="main" class="page">
+  <section class="page-hero page-split wrap" aria-labelledby="headline">
+    <div id="download" tabindex="-1">
+      <h1 id="headline">Goodlist: To-Do, Alarms &amp; Meds</h1>
+      <p class="page-lede">Personal tasks, alarms that ring until answered, and medicine reminders.</p>
+      <div class="page-install">
+        <div class="install">
+        <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=en_US&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Den_landing">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-lead">Get it on</span> <span class="store-name">Google Play</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-lead">Download on the</span> <span class="store-name">App Store</span></span>
+      </a>
+      </div>
+        <a class="web-link" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span> Use it in your browser</a>
+        <p class="platform-note">For Android phones and iPhone. On a computer, use the web app at app.goodlist.au with the same account. Alarms and reminders ring in the phone apps.</p>
+      </div>
+    </div>
+    <div class="shot-stage">
+      <div class="orbit" aria-hidden="true"></div>
+      <img class="shot-card" src="/goodlist/play-store/screenshots/01-todo-list.png" alt="Your to-dos, kept simple. Add a task in seconds. Swipe right when it’s done." width="1080" height="1920" fetchpriority="high" decoding="async">
+      <img class="shot-card" src="/goodlist/play-store/screenshots/02-alarms.png" alt="Alarms that ring until you answer. Stop it, snooze it, or mark the task done." width="1080" height="1920" decoding="async">
+    </div>
+  </section>
 
-  <section aria-labelledby="screenshots">
+  <section class="page-section wrap" aria-labelledby="screenshots">
     <h2 id="screenshots">Screenshots</h2>
-    <ul class="shots">
-      <li><img src="/goodlist/play-store/screenshots/01-todo-list.png" alt="Your to-dos, kept simple. Add a task in seconds. Swipe right when it’s done." width="1080" height="1920" decoding="async"></li>
-      <li><img src="/goodlist/play-store/screenshots/02-alarms.png" alt="Alarms that ring until you answer. Stop it, snooze it, or mark the task done." width="1080" height="1920" decoding="async"></li>
-      <li><img src="/goodlist/play-store/screenshots/03-medicines.png" alt="Reminders that keep ringing. A reminder at every dose. One tap logs it as taken." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/screenshots/04-voice.png" alt="Just say it. “Buy milk tomorrow” becomes a task, due tomorrow." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/screenshots/05-calendar.png" alt="See what’s due, when. A dot on every busy day. Move a task in two taps." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/screenshots/06-repeating-tasks.png" alt="Set it once, it repeats. Every day, week or month — or the days you choose." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/screenshots/07-groups.png" alt="Share tasks with family or team. Invite them with a code. Every request shows who asked." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/screenshots/08-themes.png" alt="Make it yours. 32 themes, each with its own animated mascot." width="1080" height="1920" loading="lazy" decoding="async"></li>
+    <ul class="shot-rail" role="list" tabindex="0" aria-labelledby="screenshots">
+      <li><img class="shot-card" src="/goodlist/play-store/screenshots/01-todo-list.png" alt="Your to-dos, kept simple. Add a task in seconds. Swipe right when it’s done." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/screenshots/02-alarms.png" alt="Alarms that ring until you answer. Stop it, snooze it, or mark the task done." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/screenshots/03-medicines.png" alt="Reminders that keep ringing. A reminder at every dose. One tap logs it as taken." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/screenshots/04-voice.png" alt="Just say it. “Buy milk tomorrow” becomes a task, due tomorrow." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/screenshots/05-calendar.png" alt="See what’s due, when. A dot on every busy day. Move a task in two taps." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/screenshots/06-repeating-tasks.png" alt="Set it once, it repeats. Every day, week or month — or the days you choose." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/screenshots/07-groups.png" alt="Share tasks with family or team. Invite them with a code. Every request shows who asked." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/screenshots/08-themes.png" alt="Make it yours. 32 themes, each with its own animated mascot." width="1080" height="1920" loading="lazy" decoding="async"></li>
     </ul>
   </section>
 
-  <section aria-labelledby="about">
+  <section class="page-section wrap prose" aria-labelledby="about">
     <h2 id="about">What it does</h2>
     <p>Goodlist is a personal to-do list with alarms that ring until you answer them, and medicine reminders that do the same. It starts simple, grows with you, and speaks 12 languages.</p>
-    <p>Sign up and start adding tasks in seconds — no group, no setup. Every task you create is private to you by default.</p>
+    <p>Add private tasks as soon as you sign up. New accounts get 30 days of Premium with no card and no automatic charge. Compare plans at goodlist.au/#pricing</p>
     <p>Type a task, or tap the microphone and just say it: &quot;Buy milk tomorrow&quot; becomes a task, due tomorrow. You see the words it heard before anything is saved, and nothing is ever recorded — your phone turns speech into text, and Goodlist only receives the text.</p>
     <p>Give a task a day and it turns up on the calendar. Turn on its alarm and your phone rings at the exact time — and keeps ringing until you tap Stop, Snooze or Done. Say &quot;remind me to call the vet at 5pm&quot; and the alarm is already on.</p>
     <p>Add a medicine and Goodlist reminds you at every dose, until you answer it. Give it different times on different days if you need to — say 4:10 on weekdays and 9:00 at weekends. Mark each dose taken or skipped with one tap, and see the week's adherence at a glance. It's a reminder and a record, not medical advice.</p>
     <p>Tell a pill from a chore without looking: medicine reminders and task alarms ring with different sounds. Pick each one in Settings — Beeps, Chime, Bell or Rising — and hear a preview first.</p>
     <p>Goodlist speaks your language: English, Español, Português, Français, Deutsch, Русский, العربية, हिन्दी, Bahasa Indonesia, Filipino, 日本語 and 简体中文. It follows your phone, or you can pick one in Settings. Arabic lays out every screen right to left.</p>
-    <p>When you're ready, create or join a group — Family or Team — with an invite code, and send each other Requested tasks with your name on them, so it's always clear who asked for what. Family on an iPhone or a computer can join at goodlist.expo.app. Your personal tasks stay exactly as they were.</p>
+    <p>When you're ready, create or join a group — Family or Team — with an invite code, and send each other Requested tasks with your name on them, so it's always clear who asked for what. Family members can join from an iPhone or at app.goodlist.au. Your personal tasks stay exactly as they were.</p>
   </section>
 
-  <section aria-labelledby="features">
-    <h2 id="features">FEATURES</h2>
-    <ul class="features">
-      <li>Personal tasks with notes, due dates and a calendar view</li>
-      <li>Drive mode: say “Hey Goodlist” and a task, hands-free, with a floating button over Google Maps</li>
-      <li>A shopping list for the whole house, live as anyone adds to it (one list is free)</li>
-      <li>Move a task to another day with two taps</li>
-      <li>Repeating tasks — every day, week, two weeks, month, or the days you choose</li>
-      <li>An optional alarm on any task, right at its due time</li>
-      <li>Alarms ring until you answer them, and again every 5 minutes if you don't</li>
-      <li>Choose how long Snooze waits: 5, 10, 15 or 30 minutes</li>
-      <li>Different sounds for medicines and tasks</li>
-      <li>The calendar warns you if a phone setting would stop an alarm ringing</li>
-      <li>Silent mode — mute alarms for an hour, eight hours, until morning, or a time you pick</li>
-      <li>A reminder at every medicine dose, with Taken and Snooze on the notification</li>
-      <li>A log of every dose, and your week's adherence</li>
-      <li>Share a medicine with your group so they can see its schedule too</li>
-      <li>32 themes — light, dark or vivid — each with its own animated mascot (3 with Premium)</li>
-      <li>Works offline, and syncs when you're back online</li>
-      <li>A history of everything you've completed</li>
-      <li>Live updates across your devices</li>
-      <li>Delete your account and all of your data at any time, right from Settings</li>
-      <li>Also on the web at goodlist.expo.app, with the same account (alarms and medicine reminders are phone-only — a browser can't schedule them)</li>
+  <section class="page-section wrap" aria-labelledby="features">
+    <h2 id="features">Features</h2>
+    <div class="panel">
+    <ul class="tick-list">
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Personal tasks with notes, due dates and a calendar view</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Drive mode: say “Hey Goodlist” and a task, hands-free, with a floating button over Google Maps</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>A shopping list for the whole house, live as anyone adds to it (one list is free)</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Move a task to another day with two taps</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Repeating tasks — every day, week, two weeks, month, or the days you choose</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>An optional alarm on any task, right at its due time</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Alarms ring until you answer them, and again every 5 minutes if you don't</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Choose how long Snooze waits: 5, 10, 15 or 30 minutes</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Different sounds for medicines and tasks</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>The calendar warns you if a phone setting would stop an alarm ringing</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Silent mode — mute alarms for an hour, eight hours, until morning, or a time you pick</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>A reminder at every medicine dose, with Taken and Snooze on the notification</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>A log of every dose, and your week's adherence</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Share a medicine schedule with your group (Premium)</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>32 themes — light, dark or vivid — each with its own animated mascot (3 with Premium)</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Works offline, and syncs when you're back online</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>A history of everything you've completed</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Live updates across your devices</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Delete your account and all of your data at any time, right from Settings</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Also on the web at app.goodlist.au, with the same account (alarms and medicine reminders are phone-only — a browser can't schedule them)</span></li>
     </ul>
-  </section>
-
-  <section aria-labelledby="pricing">
-    <h2 id="pricing">Price and privacy</h2>
-    <p>Goodlist is free. Every new account gets 30 days of Premium, no card needed. Premium — monthly, yearly or a one-time Lifetime purchase — adds smart lists, My stats, remind-me-before, a printable medicine record, alarm sounds from your phone and Done buttons on the widget; for groups, a second group, sharing a medicine and up to 20 members. A tip supports the app but unlocks nothing.</p>
-    <p>Goodlist doesn't show ads, doesn't track you for advertising, and doesn't sell your data. See our Privacy Policy for the specifics.</p>
-  </section>
-
-  <section aria-labelledby="faq">
-    <h2 id="faq">Questions</h2>
-    <details class="faq">
-      <summary>Is Goodlist free?</summary>
-      <p>Yes. Your own tasks, alarms, medicine reminders and one group of up to 5 people are free, with no ads. Premium is optional: it adds smart lists, My stats, a printable medicine record and more for you, and a second group, sharing a medicine and groups of up to 20 for your group. Every new account gets 30 days of Premium, no card needed.</p>
-    </details>
-    <details class="faq">
-      <summary>Is there an iPhone app?</summary>
-      <p>Not yet. Family and teammates on an iPhone or a computer can use Goodlist at app.goodlist.au with the same account: they can join your group, and see and send tasks. Alarms and medicine reminders need the Android app, because a browser can't schedule them.</p>
-    </details>
-    <details class="faq">
-      <summary>What if an alarm doesn’t ring?</summary>
-      <p>Check that Silent mode is off in Settings. Then open the Calendar: if a phone setting would stop alarms, a box at the top says so, with a button to fix it. Goodlist needs permission to send notifications, and Android’s “Alarms &amp; reminders” turned on. Some phones also stop apps in the background to save battery; if yours does, let Goodlist run without battery restrictions.</p>
-    </details>
-    <details class="faq">
-      <summary>How do I share tasks with my family?</summary>
-      <p>Create a group, Family or Team, in the Group tab, then tap Share on its card to send the invite. Once they’ve joined, you can send each other Requested tasks, each with the name of the person who asked. Your personal tasks stay private.</p>
-    </details>
-    <details class="faq">
-      <summary>What happens to my data?</summary>
-      <p>Goodlist doesn’t show ads, doesn’t track you for advertising, and doesn’t sell your data. You can delete your account and all of your data at any time, right from Settings. The privacy policy has the details.</p>
-    </details>
-  </section>
-
-  <section aria-labelledby="help">
-    <h2 id="help">Help and legal</h2>
-    <div class="cards">
-      <a class="card" href="/goodlist/guide/"><b>How to use Goodlist</b><span>A plain-language walkthrough with a picture for every step, from your first task to sharing with a family or team.</span></a>
-      <a class="card" href="/goodlist/legal/"><b>Legal &amp; privacy</b><span>The privacy policy, terms of service, and how to delete your account: the same text shown inside the app.</span></a>
     </div>
   </section>
 
-  <section class="langs" aria-labelledby="languages">
-    <h2 id="languages">Languages</h2>
-    <ul>
-      <li><a href="/goodlist/" hreflang="en" lang="en" aria-current="page">English</a></li>
-      <li><a href="/goodlist/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
-      <li><a href="/goodlist/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
-      <li><a href="/goodlist/es/" hreflang="es" lang="es">Español</a></li>
-      <li><a href="/goodlist/ar/" hreflang="ar" lang="ar">العربية</a></li>
-      <li><a href="/goodlist/fr/" hreflang="fr" lang="fr">Français</a></li>
-      <li><a href="/goodlist/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
-      <li><a href="/goodlist/ru/" hreflang="ru" lang="ru">Русский</a></li>
-      <li><a href="/goodlist/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
-      <li><a href="/goodlist/de/" hreflang="de" lang="de">Deutsch</a></li>
-      <li><a href="/goodlist/ja/" hreflang="ja" lang="ja">日本語</a></li>
-      <li><a href="/goodlist/fil/" hreflang="fil" lang="fil">Filipino</a></li>
+  <section class="page-section wrap prose" aria-labelledby="pricing">
+    <h2 id="pricing">Price and privacy</h2>
+    <p>FREE AND PREMIUM</p>
+    <p>Tasks, alarms, medicine reminders and one group of up to 5 people stay free. Optional paid plans add smart lists, My stats, advance reminders, printable medicine records, custom alarm sounds, widget actions, a second group, medicine sharing and groups of up to 20.</p>
+    <p>Monthly and yearly plans renew automatically until cancelled. Lifetime is a one-time purchase. To see current Google Play prices before buying, open Settings and tap the Premium card under Support Goodlist. Tips support Goodlist and unlock no extra features.</p>
+    <p>Goodlist doesn't show ads, doesn't track you for advertising, and doesn't sell your data. See our Privacy Policy for the specifics.</p>
+  </section>
+
+  <section class="page-section wrap" aria-labelledby="faq">
+    <h2 id="faq">Questions</h2>
+    <div class="questions">
+      <details><summary>Is Goodlist free?</summary><p>Yes. Your own tasks, alarms, medicine reminders and one group of up to 5 people are free, with no ads. Premium is optional: it adds smart lists, My stats, a printable medicine record and more for you, and a second group, sharing a medicine and groups of up to 20 for your group. Every new account gets 30 days of Premium, no card needed.</p></details>
+      <details><summary>Is there an iPhone app?</summary><p>Yes. Get Goodlist from the App Store and sign in with the same account: your tasks, medicines and groups are all there, and alarms and medicine reminders ring on the iPhone too. On a computer, use Goodlist at app.goodlist.au.</p></details>
+      <details><summary>What if an alarm doesn’t ring?</summary><p>Check that Silent mode is off in Settings. Then open the Calendar: if a phone setting would stop alarms, a box at the top says so, with a button to fix it. Goodlist needs permission to send notifications, and Android’s “Alarms &amp; reminders” turned on. Some phones also stop apps in the background to save battery; if yours does, let Goodlist run without battery restrictions.</p></details>
+      <details><summary>How do I share tasks with my family?</summary><p>Create a group, Family or Team, in the Group tab, then tap Share on its card to send the invite. Once they’ve joined, you can send each other Requested tasks, each with the name of the person who asked. Your personal tasks stay private.</p></details>
+      <details><summary>What happens to my data?</summary><p>Goodlist doesn’t show ads, doesn’t track you for advertising, and doesn’t sell your data. You can delete your account and all of your data at any time, right from Settings. The privacy policy has the details.</p></details>
+    </div>
+  </section>
+
+  <section class="page-section wrap" aria-labelledby="help">
+    <h2 id="help">Help and legal</h2>
+    <ul class="doc-cards" role="list">
+      <li><a class="doc-card" href="/goodlist/guide/"><span class="doc-card-icon"><span class="icon" aria-hidden="true">&#61731;</span></span><strong>How to use Goodlist</strong><span>A plain-language walkthrough with a picture for every step, from your first task to sharing with a family or team.</span></a></li>
+      <li><a class="doc-card" href="/goodlist/legal/"><span class="doc-card-icon"><span class="icon" aria-hidden="true">&#61910;</span></span><strong>Legal &amp; privacy</strong><span>The privacy policy, terms of service, and how to delete your account: the same text shown inside the app.</span></a></li>
     </ul>
   </section>
-</main>
-<footer>
-  Goodlist — questions? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a>
-  <p lang="en">Google Play is a trademark of Google LLC.</p>
-</footer>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="Help and legal">
+        <a href="/goodlist/guide/">User guide</a>
+        <a href="/goodlist/legal/privacy/">Privacy</a>
+        <a href="/goodlist/legal/terms/">Terms</a>
+        <a href="/goodlist/legal/delete-account/">Delete account</a>
+        <a href="https://goodlist.au/press/">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="Languages">
+      <a href="/goodlist/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/hi/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/es/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/ar/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/ru/" lang="ru" hreflang="ru">Русский</a>
+      <a href="/goodlist/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/" lang="ja" hreflang="ja">日本語</a>
+      <a href="/goodlist/fil/" lang="fil" hreflang="fil">Filipino</a>
+    </nav>
+    <p>Goodlist — questions? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
 </body>
 </html>

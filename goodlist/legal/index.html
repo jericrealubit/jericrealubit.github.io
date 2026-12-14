@@ -1,230 +1,152 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark" data-ambient="calm">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
 <title>Legal &amp; privacy · Goodlist</title>
-<meta name="description" content="Goodlist privacy policy, terms of service, and account deletion.">
+<meta name="description" content="The privacy policy, terms of service, and how to delete your account: the same text shown inside the app.">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #fbfbfa;
-    --surface: #ffffff;
-    --sunk: #f1f3f6;
-    --text: #14181f;
-    --muted: #5b6472;
-    --border: #e2e5ea;
-    --brand: #072655;
-    --brand-ink: #072655;
-    --accent: #2e9e4f;
-    --danger: #b23a2c;
-    --danger-bg: #fdf3f1;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0b0f17;
-      --surface: #111826;
-      --sunk: #0e1420;
-      --text: #e7e9ed;
-      --muted: #9aa3b2;
-      --border: #262b36;
-      --brand: #5c8ae6;
-      --brand-ink: #e7e9ed;
-      --accent: #4cb86b;
-      --danger: #e4685d;
-      --danger-bg: #21150f;
-    }
-  }
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/legal/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/legal/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/legal/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/legal/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/legal/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/legal/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/legal/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/legal/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/legal/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/legal/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/legal/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/legal/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/legal/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/legal/">
 
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: var(--brand); }
-  a:focus-visible, summary:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-    border-radius: 3px;
-  }
-
-  header.top {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    background: color-mix(in srgb, var(--bg) 92%, transparent);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--border);
-  }
-  .top-inner {
-    max-width: 940px;
-    margin: 0 auto;
-    padding: 12px 20px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-inline-end: auto;
-    text-decoration: none;
-    color: inherit;
-  }
-  .mark {
-    width: 30px;
-    height: 30px;
-    border-radius: 8px;
-    background: #072655;
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
-  }
-  .mark svg { width: 17px; height: 17px; }
-  .brand b { font-size: 15px; letter-spacing: -0.01em; }
-  nav.docs { display: flex; gap: 4px; flex-wrap: wrap; }
-  nav.docs a {
-    font-size: 14px;
-    font-weight: 600;
-    text-decoration: none;
-    color: var(--muted);
-    padding: 6px 12px;
-    border-radius: 999px;
-  }
-  nav.docs a:hover { color: var(--text); background: var(--sunk); }
-  nav.docs a[aria-current="page"] { color: var(--brand-ink); background: var(--sunk); }
-
-  main { max-width: 940px; margin: 0 auto; padding: 40px 20px 80px; }
-
-  .hero { margin-bottom: 36px; }
-  .hero h1 {
-    font-size: clamp(28px, 5vw, 36px);
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    margin: 0 0 8px;
-  }
-  .hero p { margin: 0 0 14px; color: var(--muted); max-width: 60ch; }
-  .stamp {
-    display: inline-block;
-    font-size: 13px;
-    color: var(--muted);
-    background: var(--sunk);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 4px 12px;
-  }
-  .stamp b { color: var(--text); }
-
-  .layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 44px; align-items: start; }
-
-  .toc { position: sticky; top: 76px; display: flex; flex-direction: column; }
-  .toc-label {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 10px;
-  }
-  .toc a {
-    font-size: 13.5px;
-    line-height: 1.4;
-    color: var(--muted);
-    text-decoration: none;
-    padding: 5px 0 5px 12px;
-    border-left: 2px solid var(--border);
-  }
-  .toc a:hover { color: var(--text); border-left-color: var(--accent); }
-  /* After the .toc rules above, not before them: at equal specificity the
-     later declaration wins, so hoisting this to the .layout block left the
-     sidebar visible on phones. */
-  @media (max-width: 760px) {
-    .layout { grid-template-columns: 1fr; gap: 0; }
-    .toc { display: none; }
-  }
-
-  article { max-width: 68ch; }
-  section { scroll-margin-top: 84px; }
-  section + section { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--border); }
-  h2 { font-size: 20px; letter-spacing: -0.01em; margin: 0 0 10px; }
-  h2 .num { color: var(--muted); font-weight: 500; margin-right: 8px; }
-  p { margin: 12px 0; }
-  p.lead { color: var(--muted); font-size: 15px; }
-  ul { margin: 12px 0; padding-inline-start: 22px; }
-  li { margin: 6px 0; }
-  strong { font-weight: 650; }
-
-  .callout {
-    margin: 16px 0;
-    padding: 14px 16px;
-    font-size: 15px;
-    background: var(--sunk);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--brand);
-    border-radius: 10px;
-  }
-  .callout.warn { background: var(--danger-bg); border-left-color: var(--danger); }
-
-  .cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 28px; }
-  .card {
-    display: block;
-    padding: 20px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    text-decoration: none;
-    color: inherit;
-  }
-  .card:hover { border-color: var(--accent); }
-  .card b { display: block; font-size: 16px; margin-bottom: 6px; }
-  .card span { color: var(--muted); font-size: 14px; }
-
-  footer {
-    max-width: 940px;
-    margin: 0 auto;
-    padding: 24px 20px 60px;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 14px;
-  }
-</style>
+<link rel="preload" href="/goodlist/assets/showcase/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
 </head>
 <body>
-<header class="top">
-  <div class="top-inner">
-    <a class="brand" href="/goodlist/">
-      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" fill="#fff" fill-opacity=".14"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <b>Goodlist</b>
-    </a>
-    <nav class="docs" aria-label="Main">
-        <a href="/goodlist/guide/">Guide</a>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
+  </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/" aria-label="Goodlist home" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="Main">
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="https://goodlist.au/#smart-onboarding"><span class="icon" aria-hidden="true">&#61766;</span>Getting started</a>
+          <a class="nav-explore" href="https://goodlist.au/#explore"><span class="icon" aria-hidden="true">&#61821;</span>Explore features</a>
+          <a href="https://goodlist.au/#free"><span class="icon" aria-hidden="true">&#61740;</span>Free features</a>
+          <a class="nav-pricing" href="https://goodlist.au/#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>Premium &amp; pricing</a>
+          <a href="https://goodlist.au/#questions"><span class="icon" aria-hidden="true">&#61826;</span>FAQs</a>
+          <a href="/goodlist/guide/"><span class="icon" aria-hidden="true">&#61731;</span>User guide</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>Web app<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode" data-to-light="Switch to light mode" data-to-dark="Switch to dark mode" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="https://goodlist.au/#download">Get Goodlist</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="page">
+  <nav class="doc-nav wrap" aria-label="Help and legal pages">
+    <a href="/goodlist/guide/">User guide</a>
+    <a href="/goodlist/legal/privacy/">Privacy</a>
+    <a href="/goodlist/legal/terms/">Terms</a>
+    <a href="/goodlist/legal/delete-account/">Delete account</a>
+    <a href="https://goodlist.au/press/">Press &amp; media</a>
+  </nav>
+  <header class="page-hero wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/goodlist/">Home</a></li></ol></nav>
+    <h1>Legal &amp; privacy</h1>
+    <p class="page-lede">Goodlist is a task app for your own to-dos and for sharing tasks with a small family or team group. These pages are the same text shown inside the app.</p>
+    <ul class="page-meta"><li><span class="icon" aria-hidden="true">&#61735;</span><span>Privacy policy updated <strong>December 11, 2026</strong></span></li></ul>
+  </header>
+  <div class="wrap">
+    <ul class="doc-cards" role="list">
+    <li><a class="doc-card" href="/goodlist/legal/privacy/">
+      <span class="doc-card-icon"><span class="icon" aria-hidden="true">&#61910;</span></span>
+      <strong>Privacy Policy</strong>
+      <span>What Goodlist collects, why, who can see it, and how to get it deleted.</span>
+      <span class="doc-card-meta">Effective December 11, 2026</span>
+    </a></li>
+    <li><a class="doc-card" href="/goodlist/legal/terms/">
+      <span class="doc-card-icon"><span class="icon" aria-hidden="true">&#61804;</span></span>
+      <strong>Terms of Service</strong>
+      <span>The terms that govern using Goodlist.</span>
+      <span class="doc-card-meta">Effective December 11, 2026</span>
+    </a></li>
+    <li><a class="doc-card" href="/goodlist/legal/delete-account/">
+      <span class="doc-card-icon"><span class="icon" aria-hidden="true">&#61942;</span></span>
+      <strong>Delete your Goodlist account</strong>
+      <span>How to permanently delete your Goodlist account and all of your data, in the app or by request.</span>
+      <span class="doc-card-meta">Effective December 11, 2026</span>
+    </a></li>
+  </ul>
+  </div>
+  <section class="page-section wrap" aria-labelledby="help-heading">
+    <div class="panel two-col">
+      <div>
+        <h2 id="help-heading">Looking for help with the app?</h2>
+        <p>The user guide walks through every screen, from your first task to sharing with a group.</p>
+      </div>
+      <div class="page-actions">
+        <a class="button button-alt" href="/goodlist/guide/"><span class="icon" aria-hidden="true">&#61731;</span> Open the user guide</a>
+        <a class="button button-alt" href="https://goodlist.au/#questions"><span class="icon" aria-hidden="true">&#61826;</span> Common questions</a>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/" aria-label="Goodlist home" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="Help and legal">
+        <a href="/goodlist/guide/">User guide</a>
         <a href="/goodlist/legal/privacy/">Privacy</a>
         <a href="/goodlist/legal/terms/">Terms</a>
         <a href="/goodlist/legal/delete-account/">Delete account</a>
+        <a href="https://goodlist.au/press/">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="Languages">
+      <a href="/goodlist/zh-hans/legal/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/hi/legal/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/es/legal/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/ar/legal/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/legal/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/legal/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/ru/legal/" lang="ru" hreflang="ru">Русский</a>
+      <a href="/goodlist/id/legal/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/legal/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/legal/" lang="ja" hreflang="ja">日本語</a>
+      <a href="/goodlist/fil/legal/" lang="fil" hreflang="fil">Filipino</a>
     </nav>
-  </div>
-</header>
-<main>
-  <div class="hero">
-    <h1>Legal &amp; privacy</h1>
-    <p>Goodlist is a task app for your own to-dos and for sharing tasks with a small family or team group. These pages are the same text shown inside the app.</p>
-    <span class="stamp">Privacy policy updated <b>December 6, 2026</b></span>
-  </div>
-  <div class="cards">
-    <a class="card" href="/goodlist/legal/privacy/"><b>Privacy Policy</b><span>What Goodlist collects, why, who can see it, and how to get it deleted.</span></a>
-    <a class="card" href="/goodlist/legal/terms/"><b>Terms of Service</b><span>The terms that govern using Goodlist.</span></a>
-    <a class="card" href="/goodlist/legal/delete-account/"><b>Delete your Goodlist account</b><span>How to permanently delete your Goodlist account and all of your data, in the app or by request.</span></a>
-  </div>
-</main>
-<footer>
-  Goodlist — questions? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a>
-</footer>
+    <p>Questions? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
 </body>
 </html>

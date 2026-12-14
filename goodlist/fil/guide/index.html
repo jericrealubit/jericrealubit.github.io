@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="fil" data-theme="dark" data-ambient="calm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
+<title>Paano gamitin ang Goodlist · Goodlist</title>
+<meta name="description" content="May larawan ang bawat hakbang. Hindi kailangan ng karanasan. Isang step-by-step na gabay, may larawan sa bawat hakbang.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/fil/guide/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/guide/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/guide/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/guide/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/guide/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/guide/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/guide/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/guide/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/guide/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/guide/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/guide/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/guide/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/guide/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/guide/">
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
+    }
+  </script>
+
+<link rel="preload" href="/goodlist/assets/showcase/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
+  </div>
+  <a class="skip" href="#main">Lumaktaw sa nilalaman</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/fil/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="Pangunahing menu">
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="/goodlist/fil/#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>Mga screenshot</a>
+          <a href="/goodlist/fil/#about"><span class="icon" aria-hidden="true">&#61831;</span>Ano ang kaya nito</a>
+          <a class="nav-explore" href="/goodlist/fil/#features"><span class="icon" aria-hidden="true">&#61740;</span>Mga feature</a>
+          <a class="nav-pricing" href="/goodlist/fil/#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>Presyo at privacy</a>
+          <a href="/goodlist/fil/#faq"><span class="icon" aria-hidden="true">&#61826;</span>Mga madalas itanong</a>
+          <a href="/goodlist/fil/guide/" aria-current="page"><span class="icon" aria-hidden="true">&#61731;</span>Gabay</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>Gamitin sa browser<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Lumipat sa light mode" title="Lumipat sa light mode" data-to-light="Lumipat sa light mode" data-to-dark="Lumipat sa dark mode" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">Kunin ang Goodlist</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="page">
+  <nav class="doc-nav wrap" aria-label="Mga page ng tulong at legal">
+    <a href="/goodlist/fil/guide/" aria-current="page">Gabay</a>
+    <a href="/goodlist/fil/legal/privacy/">Privacy</a>
+    <a href="/goodlist/fil/legal/terms/">Mga Tuntunin</a>
+    <a href="/goodlist/fil/legal/delete-account/">Burahin ang account</a>
+    <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+  </nav>
+  <header class="page-hero wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/goodlist/fil/">Home</a></li></ol></nav>
+    <h1>Paano gamitin ang Goodlist</h1>
+    <p class="page-lede">May larawan ang bawat hakbang. Hindi kailangan ng karanasan.</p>
+    <ul class="page-meta"><li><span class="icon" aria-hidden="true">&#61841;</span><span><strong>20</strong> hakbang sa 2 bahagi</span></li><li><span class="icon" aria-hidden="true">&#61887;</span><span><strong>33</strong> maiikling video</span></li></ul>
+    <div class="page-actions"><a class="button button-primary" href="https://www.youtube.com/watch?v=vKfUx3kBkrI"><span class="icon" aria-hidden="true">&#61887;</span> Panoorin ang 90-segundong tour</a>
+      <a class="button button-alt" href="https://www.youtube.com/playlist?list=PLHeYqAGLIV80"><span class="icon" aria-hidden="true">&#61978;</span> Lahat ng tutorial sa YouTube</a></div>
+    <p class="hero-note">Nasa English ang mga video, may nakasulat sa screen.</p>
+  </header>
+  <div class="doc-layout wrap">
+    <div class="doc-toc">
+      <details class="toc">
+        <summary><span class="icon" aria-hidden="true">&#61841;</span> Sa page na ito</summary>
+        <nav class="toc-nav" aria-label="Sa page na ito">
+          <ol>
+        <li><span class="toc-group">Bahagi 1 — Ikaw lang</span><ol>
+          <li><a href="#create-account"><span class="toc-num">1</span><span>Gawin ang account mo</span></a></li>
+          <li><a href="#log-in"><span class="toc-num">2</span><span>Mag-log in</span></a></li>
+          <li><a href="#first-task"><span class="toc-num">3</span><span>Idagdag ang una mong gawain</span></a></li>
+          <li><a href="#speak-a-task"><span class="toc-num">4</span><span>Sabihin sa halip na i-type</span></a></li>
+          <li><a href="#drive-mode"><span class="toc-num">5</span><span>Magdagdag ng gawain habang nagmamaneho</span></a></li>
+          <li><a href="#your-list"><span class="toc-num">6</span><span>Tingnan ang listahan mo</span></a></li>
+          <li><a href="#tick-off"><span class="toc-num">7</span><span>Markahang tapos ang isang bagay</span></a></li>
+          <li><a href="#change-task"><span class="toc-num">8</span><span>Baguhin ang isang gawain</span></a></li>
+          <li><a href="#calendar"><span class="toc-num">9</span><span>Makita ang lahat sa kalendaryo</span></a></li>
+          <li><a href="#meds"><span class="toc-num">10</span><span>Subaybayan ang isang gamot</span></a></li>
+          <li><a href="#shopping"><span class="toc-num">11</span><span>Gumawa ng shopping list nang magkasama</span></a></li>
+          <li><a href="#history"><span class="toc-num">12</span><span>Hanapin ang mga natapos mo</span></a></li>
+        </ol></li>
+        <li><span class="toc-group">Bahagi 2 — Ikaw at ang ibang tao</span><ol>
+          <li><a href="#group-page"><span class="toc-num">13</span><span>Buksan ang page ng Grupo</span></a></li>
+          <li><a href="#make-group"><span class="toc-num">14</span><span>Gawin ang grupo mo</span></a></li>
+          <li><a href="#invite-code"><span class="toc-num">15</span><span>Ibigay ang code mo</span></a></li>
+          <li><a href="#join-code"><span class="toc-num">16</span><span>Ita-type nila ang code</span></a></li>
+          <li><a href="#join-role"><span class="toc-num">17</span><span>Pipiliin nila kung sino sila</span></a></li>
+          <li><a href="#two-tabs"><span class="toc-num">18</span><span>Dalawa na ang bahagi ng listahan mo</span></a></li>
+          <li><a href="#ask-someone"><span class="toc-num">19</span><span>Humiling sa isang tao na gawin ang isang bagay</span></a></li>
+          <li><a href="#what-they-see"><span class="toc-num">20</span><span>Ang nakikita nila</span></a></li>
+        </ol></li>
+        <li><a href="#nice-to-know"><span>Mabuting malaman</span></a></li>
+        <li><span class="toc-group">Goodlist Premium</span><ol>
+          <li><a href="#premium-smart-lists"><span>Mga smart list</span></a></li>
+          <li><a href="#premium-remind-before"><span>Paalalahanan ako bago</span></a></li>
+          <li><a href="#premium-my-stats"><span>Aking stats</span></a></li>
+          <li><a href="#premium-themes"><span>Dagdag na theme</span></a></li>
+          <li><a href="#premium-repeat-group"><span>Paulit-ulit na gawain para sa grupo</span></a></li>
+          <li><a href="#premium-widget-buttons"><span>Tapos at Nainom sa widget (Android)</span></a></li>
+          <li><a href="#premium-med-record"><span>Talaan ng gamot</span></a></li>
+          <li><a href="#premium-reminders-import"><span>Mag-import mula sa Reminders (iPhone)</span></a></li>
+          <li><a href="#premium-custom-sounds"><span>Sarili mong tunog ng alarm (Android)</span></a></li>
+          <li><a href="#premium-shopping-lists"><span>Mas maraming shopping list</span></a></li>
+          <li><a href="#premium-aisle-sort"><span>Ayusin ayon sa aisle</span></a></li>
+          <li><a href="#premium-siri-tasks"><span>Magdagdag ng gawain gamit ang Siri (iPhone)</span></a></li>
+          <li><a href="#premium-second-group"><span>Pangalawang grupo</span></a></li>
+          <li><a href="#premium-editable"><span>Mga grupong laging nae-edit</span></a></li>
+          <li><a href="#premium-grow-group"><span>Mas malalaking grupo</span></a></li>
+          <li><a href="#premium-share-medicine"><span>Magbahagi ng gamot</span></a></li>
+          <li><a href="#premium-store-run"><span>Papunta sa tindahan</span></a></li>
+          <li><a href="#premium-members-never-pay"><span>Hindi nagbabayad ang mga miyembro</span></a></li>
+        </ol></li>
+        <li><a href="#something-wrong"><span>Kung may mali</span></a></li>
+          </ol>
+        </nav>
+      </details>
+    </div>
+    <article class="reading prose">
+      <div class="guide-intro">
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Sa bawat larawan, ipinapakita ng <strong>pulang may tuldok-tuldok na kahon</strong> kung saan mismo ita-tap, at sinasabi ng pulang numero ang pagkakasunod-sunod. Iyon na ang buong sikreto — hanapin ang pulang kahon, i-tap ito.</div></div>
+        <p><strong>Ang mga button sa ibaba.</strong> I-tap ang isa at magbabago ang page — iyon lang ang ginagawa nila, at wala kang masisira sa pag-tap sa kanila. Lalabas doon ang Gamot, Grupo at Pamimili kapag ginamit mo na sila: magdagdag ng gamot, sumali sa isang grupo o magsimula ng shopping list. Kasya ang dalawa sa tatlo nang sabay. Hanggang doon, buksan sila mula sa Mga Setting.</p>
+        <ul>
+            <li><strong>Mga Gawain</strong> — ang listahan mo ng mga dapat gawin. Ito ang pangunahing page.</li>
+            <li><strong>Kalendaryo</strong> — lahat ng may araw, nakaayos ayon sa buwan.</li>
+            <li><strong>Gamot</strong> — mga gamot na iinumin, at kung kailan.</li>
+            <li><strong>Grupo</strong> — ang mga taong kasama mong nagbabahagi. Walang laman sa umpisa, at ayos lang iyon.</li>
+            <li><strong>Pamimili</strong> — isang shopping list na maibabahagi mo sa mga kasama mo sa bahay.</li>
+            <li><strong>Mga Setting</strong> — ang pangalan mo, ang mga kulay, ang wika, pag-sign out, at kung nasaan na ngayon ang kasaysayan.</li>
+          </ul>
+      </div>
+      <section class="clause" id="create-account">
+        <p class="part-heading">Bahagi 1 — Ikaw lang</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">1</span><span>Gawin ang account mo</span></h2>
+          <a class="permalink" href="#create-account" aria-label="Link sa seksyong ito: Gawin ang account mo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Hindi mo kailangan ng ibang tao para gamitin ang Goodlist. Gumagana ito nang maayos kahit mag-isa ka.</p>
+        <p>Buksan ang Goodlist. Sinasabi ng unang screen kung ano ang ginagawa nito. I-tap ang Mag-sign up gamit ang email, saka:</p>
+        <ul>
+            <li>I-type ang <strong>pangalan</strong> mo sa unang kahon. Puwede mo itong laktawan.</li>
+            <li>I-type ang <strong>email</strong> mo sa pangalawang kahon.</li>
+            <li>Gumawa ng <strong>password</strong> at i-type ito. I-tap ang mata para makita ang na-type mo. Dapat may 6 na letra o numero o higit pa.</li>
+            <li>I-tap ang <strong>Gumawa ng account</strong>.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/01-create-account.png" alt="I-tap ang berdeng button kapag napunan na ang mga kahon." width="1266" height="2532" loading="eager" decoding="async">
+          <figcaption>I-tap ang berdeng button kapag napunan na ang mga kahon.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Kung sinasabi nitong <strong>Tingnan ang email mo</strong> — pumunta sa email mo, buksan ang mensahe mula sa Goodlist, at i-tap ang link sa loob. Saka bumalik sa app.</div></div>
+        <p><strong>Ayaw mong gumawa ng password?</strong> I-tap na lang ang <strong>Magpatuloy gamit ang Google</strong> o <strong>Magpatuloy gamit ang Facebook</strong>, at pumayag sa page na bubukas. Doon kukunin ang pangalan mo — puwede mo itong palitan mamaya sa Mga Setting.</p>
+      </section>
+      <section class="clause" id="log-in">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">2</span><span>Mag-log in</span></h2>
+          <a class="permalink" href="#log-in" aria-label="Link sa seksyong ito: Mag-log in"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>May account ka na? I-type ang email at password mo, saka i-tap ang <strong>Mag-log in</strong>. Isang beses mo lang ito gagawin — tatandaan ka na ng app pagkatapos. I-tap ang <strong>mata</strong> sa kahon ng password para makita ang tinype mo. Kung sumali ka gamit ang Google o Facebook, i-tap na lang ulit ang button na iyon.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/02-log-in.png" alt="Ang screen na makikita mo pagbalik mo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Ang screen na makikita mo pagbalik mo.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Nakalimutan ang password?</strong> I-tap ang Nakalimutan ang password? sa ilalim mismo ng button. Padadalhan ka ng Goodlist ng link sa email para gumawa ng bago.</div></div>
+      </section>
+      <section class="clause" id="first-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">3</span><span>Idagdag ang una mong gawain</span></h2>
+          <a class="permalink" href="#first-task" aria-label="Link sa seksyong ito: Idagdag ang una mong gawain"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Nakasulat sa itaas ng page ang <strong>Solo mode</strong>. Ang ibig sabihin lang nito ay mag-isa ka. Walang laman ang listahan dahil wala ka pang inilalagay.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/03-solo-empty.png" alt="Walang laman na listahan. Walang problema." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Walang laman na listahan. Walang problema.</figcaption>
+        </figure>
+        <p>Sa ibaba may mahabang puting kahon na nagsasabing Gusto kong...</p>
+        <ul>
+            <li>I-tap ang kahong iyon. Lalabas ang keyboard.</li>
+            <li>I-type ang gusto mong gawin. Kahit ano.</li>
+            <li>I-tap ang <strong>bilog na berdeng arrow</strong> sa tabi ng kahon.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/04-first-task.png" alt="Mag-type, saka i-tap ang arrow." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Mag-type, saka i-tap ang arrow.</figcaption>
+        </figure>
+        <p>Ganoon lang. Kusang nawawalan ng laman ang kahon para makapag-type ka agad ng susunod. Magdagdag hangga't gusto mo.</p>
+      </section>
+      <section class="clause" id="speak-a-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">4</span><span>Sabihin sa halip na i-type</span></h2>
+          <a class="permalink" href="#speak-a-task" aria-label="Link sa seksyong ito: Sabihin sa halip na i-type"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EYqIwY6il4c"><span class="icon" aria-hidden="true">&#61886;</span><span>Sabihin sa halip na i-type · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Sa tabi ng kahon ng pag-type ay may <strong>mikropono</strong>. I-tap ito at sabihin nang malakas ang gawain, sa halip na i-type.</p>
+          <ul>
+            <li>I-tap ang <strong>mikropono</strong>. Sa pinakaunang beses, itatanong ng phone mo kung puwede itong gamitin ng Goodlist — i-tap ang <strong>Payagan</strong>.</li>
+            <li>Sabihin ang gusto mong gawin, sa sarili mong wika. <strong>“Bumili ng gatas.”</strong></li>
+            <li>Ipapakita ng isang panel ang mga salitang narinig nito, para ma-check mo.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/18-voice.png" alt="I-tap ang mikropono, saka magsalita lang." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>I-tap ang mikropono, saka magsalita lang.</figcaption>
+        </figure>
+          <p>Naiintindihan din nito ang ilang utos, kapag sinabi sa English:</p>
+          <ul>
+            <li><strong>“Add call the vet on Friday”</strong> — gagawa ng gawaing nakatakda sa araw na iyon.</li>
+            <li><strong>“Remind me to take out the bins at 8pm”</strong> — gagawa ng gawaing naka-on na ang alarm, para tumunog ang phone mo sa oras na iyon.</li>
+            <li><strong>“Finish the laundry”</strong> — mamarkahan itong tapos para sa iyo.</li>
+            <li><strong>“Undo”</strong> — ibabalik ang huling minarkahan mo.</li>
+            <li><strong>“Delete the milk one”</strong> — magtatanong muna, saka buburahin.</li>
+            <li><strong>“Open history”</strong> — pupunta sa ibang page.</li>
+            <li><strong>“Ask Alex to pick up the kids”</strong> — kapag may grupo ka na (Bahagi 2).</li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>May sinabi kang wala sa listahang iyon, o sa ibang wika? Mapupunta lang ang mga salita sa kahon ng pag-type, para mabasa mo, maayos ang mali, at ma-tap ang arrow. <strong>Walang naisa-save hangga't hindi ka kuntento</strong>.</div></div>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Walang nire-record.</strong> Ang sarili mong phone ang nagko-convert ng boses mo sa mga salita. Mga salita lang ang natatanggap ng Goodlist — hindi kailanman ang tunog — at naka-on lang ang mikropono habang bukas ang panel na iyon.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="drive-mode">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">5</span><span>Magdagdag ng gawain habang nagmamaneho</span></h2>
+          <a class="permalink" href="#drive-mode" aria-label="Link sa seksyong ito: Magdagdag ng gawain habang nagmamaneho"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=2mD0mdKilmo"><span class="icon" aria-hidden="true">&#61886;</span><span>Drive mode: magdagdag nang walang kamay · 30 seg · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>Ituon ang mata sa daan.</strong> Ang pagbura at anumang kailangang pumili ay maghihintay hanggang naka-park ka na.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p><strong>Ang Drive mode</strong> ay nagdadagdag ng gawain nang hindi hinahawakan ang phone. I-set up ito bago magmaneho, nakalagay ang phone sa holder.</p>
+          <ul>
+            <li>I-tap ang <strong>kotse</strong> sa itaas ng mga gawain mo (o Settings → Hands-free → Drive mode), saka ang <strong>Simulang makinig</strong>.</li>
+            <li>Sabihin ang <strong>“Hey Goodlist”</strong> at ang gawain mo: <strong>“Hey Goodlist, bumili ng gatas bukas nang 5.”</strong></li>
+            <li>May maikling tunog kapag naidagdag na, kaya hindi mo kailangang tumingin. Puwede itong i-undo sa screen.</li>
+            <li>Para tapusin, i-tap ang <strong>Ihinto ang Drive mode</strong> o sabihin ang <strong>“Hey Goodlist, itigil.”</strong></li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Kasama ang Google Maps (Android):</strong> lumipat sa mapa at may maliit na bilog na button ng Goodlist na lumulutang sa ibabaw. I-tap ito, sabihin ang gawain, at babalik agad ang mapa. Sa unang beses, hihilingin ng Goodlist na payagan ang “Display over other apps”.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="your-list">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">6</span><span>Tingnan ang listahan mo</span></h2>
+          <a class="permalink" href="#your-list" aria-label="Link sa seksyong ito: Tingnan ang listahan mo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=lenblACPa7M"><span class="icon" aria-hidden="true">&#61886;</span><span>Ang listahan mo · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Bawat gawain ay nasa sarili nitong maliit na puting card.</p>
+          <ul>
+            <li>Ang <strong>walang lamang bilog</strong> sa kaliwa ay nangangahulugang hindi pa tapos.</li>
+            <li>Ang maliit na abong sulat sa ilalim ay nagsasabi ng dagdag na detalye, gaya ng takdang petsa.</li>
+            <li>Ang gawaing may guhit sa gitna ay tapos mo na.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/05-my-list.png" alt="Apat na gawain. Tapos na ang nasa pinakaibaba." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Apat na gawain. Tapos na ang nasa pinakaibaba.</figcaption>
+        </figure>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Para ilipat pataas o pababa ang isang gawain:</strong> pindutin ito, hawakan, at i-slide kung saan mo gusto. Bitawan. Ilagay sa itaas ang mahahalaga.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="tick-off">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">7</span><span>Markahang tapos ang isang bagay</span></h2>
+          <a class="permalink" href="#tick-off" aria-label="Link sa seksyong ito: Markahang tapos ang isang bagay"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>May dalawang paraan para tapusin ang gawain, at pareho lang ang ginagawa nila:</p>
+        <ul>
+            <li><strong>I-tap ang bilog</strong> sa kaliwa ng gawain, o</li>
+            <li><strong>i-slide pakaliwa o pakanan ang gawain</strong> gamit ang daliri mo. May lalabas na berdeng ✓ Tapos sa likod nito.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/06-swipe-done.png" alt="Kapag in-slide pakanan, lalabas ang ✓ Tapos." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Kapag in-slide pakanan, lalabas ang ✓ Tapos.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Mali ang namarkahan?</strong> I-tap ulit ang bilog. Babalik agad ito.</div></div>
+      </section>
+      <section class="clause" id="change-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">8</span><span>Baguhin ang isang gawain</span></h2>
+          <a class="permalink" href="#change-task" aria-label="Link sa seksyong ito: Baguhin ang isang gawain"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=bck0wnSmDZE"><span class="icon" aria-hidden="true">&#61886;</span><span>Mga alarm na tumutunog hanggang sumagot ka · 30 seg · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=tCacOAAd0rM"><span class="icon" aria-hidden="true">&#61886;</span><span>Mga gawaing umuulit · 30 seg · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=5LzRav1OW4U"><span class="icon" aria-hidden="true">&#61886;</span><span>Alarm na ayon sa iyo · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>I-tap ang <strong>mga salita</strong> ng gawain — hindi ang bilog — para buksan ito. Dito puwede kang magdagdag ng tala, ng takdang petsa, mag-on ng alarm, at i-tap ang I-save.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/07-task-details.png" alt="Opsyonal ang mga tala at takdang petsa." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Opsyonal ang mga tala at takdang petsa.</figcaption>
+        </figure>
+          <p>Lumalabas lang ang <strong>Alarm</strong> kapag may takdang petsa na ang gawain — patutunugin nito ang phone mo sa eksaktong oras na iyon, bukod pa sa paglabas ng gawain sa kalendaryo. Naka-off ito maliban kung i-on mo.</p>
+          <p>Patuloy na tutunog ang alarm hanggang sagutin mo: i-tap ang <strong>Ihinto ang alarm</strong>, <strong>Snooze</strong>, o <strong>Markahang tapos</strong>. Kapag bukas ang Goodlist, tumutunog ito sa screen; kapag sarado, tutunog ulit ito kada 5 minuto hanggang sagutin mo — bilang iisang notification, hindi tambak. Kapag sarado, naghahanda ito ng pagtunog nang maaga — mga 2½ oras sa iPhone, 12 sa Android; kapag binuksan mo ang Goodlist habang tumutunog, tutunog ito nang walang limitasyon hanggang pindutin mo ang Markahang tapos, Nainom na, I-snooze o Ihinto ang alarm. Ganoon din tumunog ang mga paalala ng gamot, may <strong>Nainom na</strong> sa halip na Markahang tapos.</p>
+          <p>Naghihintay ang Snooze nang 10 minuto bilang default. Para baguhin, buksan ang <strong>Mga Setting</strong> at piliin ang <strong>Snooze</strong>: 5, 10, 15 o 30 minuto, para sa mga alarm ng gawain at mga paalala ng gamot. Sa susunod na snooze ito ilalapat.</p>
+          <p>Magkaiba ang tunog ng mga paalala ng gamot at ng mga alarm ng gawain, para malaman mo kung alin ang oras na nang hindi tumitingin. Para baguhin, buksan ang <strong>Mga Setting</strong> at piliin ang <strong>Mga tunog ng alarm</strong>: Beep, Kalembang, Kampana o Pataas. Kapag pumili ka ng isa, ilang segundo nito ang tutugtog. Habang hindi mo pa binabago, Beep ang tunog ng gamot at Kalembang ang sa gawain. Sa Premium, piliin ang Mula sa phone mo… para tumunog gamit ang anumang tunog ng alarm sa phone mo, o magdagdag ng sarili mo.</p>
+          <p>Kailangan ng katahimikan saglit? Sa <strong>Mga Setting</strong>, i-on ang <strong>Silent mode</strong> at piliin kung gaano katagal: hanggang i-off mo, nang 1 o 8 oras, hanggang bukas ng umaga, o hanggang sa oras na pipiliin mo. Habang naka-on ito, lalabas pa rin bilang notification ang mga alarm at paalala ng gamot sa phone na ito, pero walang tunog, at hindi na sila tutunog mamaya. Magpapakita ang Mga Gawain, Gamot at Kalendaryo ng paalala na naka-on ang silent mode, may button para i-off ito.</p>
+          <p>Lumalabas din ang <strong>Ulitin</strong> kapag may takdang petsa na ang gawain. Piliin ang <strong>Araw-araw</strong>, <strong>Lingguhan</strong>, <strong>Kada 2 linggo</strong>, <strong>Buwan-buwan</strong> sa parehong petsa o parehong araw ng linggo (gaya ng ikalawang Linggo), <strong>Pumili ng mga araw ng linggo</strong> at i-tap ang mga araw na gusto mo, o <strong>Pumili ng isang araw bawat buwan</strong> — petsa gaya ng ika-15, o araw gaya ng huling Biyernes. Lalabas ang mga susunod sa kalendaryo; sa listahan mo, makikita mo ang para sa ngayon, o ang susunod lang. Sa Premium, puwede ring umulit ang request na ginawa mo: bawat isa ay mapupunta sa parehong tao sa grupo.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Pagbabago ng umuulit na gawain.</strong> Ang binago mo sa isa ay sa isang iyon lang, at ang <strong>I-delete ang isang ito</strong> ay nag-aalis lang ng araw na iyon. Para baguhin ang lahat ng paparating pa, i-tap ang <strong>I-edit ang serye</strong>. Para tapusin ito, i-tap doon ang <strong>Ihinto ang pag-ulit</strong> — mananatili ang para sa ngayon at ang anumang natapos mo na.</div></div>
+          <p>Ang <strong>Markahang tapos</strong> ay pareho lang ng pag-tap sa bilog. Ang <strong>I-delete ang gawain</strong> ay ililipat ito sa Mga natapos na gawain, kung saan mo ito maibabalik.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Walang mawawala nang hindi sinasadya</strong> — kapag aalis ka na may pagbabagong hindi pa naise-save, magtatanong muna ito. Para umalis nang walang binabago, i-tap ang Kanselahin o ang arrow sa kaliwang itaas.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="calendar">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">9</span><span>Makita ang lahat sa kalendaryo</span></h2>
+          <a class="permalink" href="#calendar" aria-label="Link sa seksyong ito: Makita ang lahat sa kalendaryo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=veitdAOklX0"><span class="icon" aria-hidden="true">&#61886;</span><span>Ang kalendaryo mo · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>I-tap ang <strong>Kalendaryo</strong> sa ibaba. Lalabas sa araw na iyon ang bawat gawaing binigyan mo ng araw.</p>
+          <ul>
+            <li>Ang <strong>tuldok</strong> sa ilalim ng petsa ay nangangahulugang may nakatakda sa araw na iyon.</li>
+            <li>Ang <strong>pulang tuldok</strong> ay nangangahulugang may hindi pa tapos sa araw na iyon, at lumipas na ang araw.</li>
+            <li>Ang araw na may <strong>bilog</strong> sa paligid ay ngayon.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/19-calendar.png" alt="I-tap ang kahit anong araw para makita ang laman nito." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>I-tap ang kahit anong araw para makita ang laman nito.</figcaption>
+        </figure>
+          <p>I-tap ang isang araw at lalabas sa ilalim ang mga gawain nito, may kahon para magdagdag pa ng isa sa parehong araw.</p>
+          <p><strong>Para ilipat ang gawain sa ibang araw:</strong> i-tap ang maliit na button ng kalendaryo sa gawain, saka i-tap ang araw na gusto mo. Dalawang tap, lipat na.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Ang mga gawaing hindi mo binigyan ng araw ay nakapangkat sa ibaba, sa ilalim ng <strong>walang petsa</strong>. I-tap ang button ng kalendaryo sa isa sa mga iyon para ilagay ito sa isang araw.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="meds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">10</span><span>Subaybayan ang isang gamot</span></h2>
+          <a class="permalink" href="#meds" aria-label="Link sa seksyong ito: Subaybayan ang isang gamot"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=x2apQ6px6k4"><span class="icon" aria-hidden="true">&#61886;</span><span>Alamin kung uminom si Nanay ng gamot · 30 seg · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=NRNzlcMiP74"><span class="icon" aria-hidden="true">&#61886;</span><span>Paalala sa gamot · 30 seg · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div>Paalala at tala ang Goodlist, hindi medikal na payo. Hindi nito sinusuri ang mga dose o interaksyon, at puwedeng hindi dumating ang paalala — halimbawa kung naka-off ang notifications o naka-off ang phone. Laging sundin ang doktor o parmasyutiko mo.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>I-tap ang <strong>Gamot</strong> sa ibaba. Bago ang una mong gamot, wala pang button na Gamot: pumunta sa <strong>Mga Setting</strong>, saka <strong>Buksan ang mga gamot</strong>. Magdagdag ng gamot, kung gaano kadalas mo ito iniinom, at anong oras — pinapaalalahanan ka ng Goodlist sa bawat dose at may record ito, at mula noon ay lalabas na ang button na Gamot sa ibaba.</p>
+          <ul>
+            <li>I-tap ang button na <strong>+</strong> at punan ang pangalan, ang dose, at ang mga oras ng pag-inom.</li>
+            <li>Sa unang beses na mag-on ka ng paalala, itatanong ng phone mo kung puwedeng magpadala ng notifications ang Goodlist — i-tap ang <strong>Payagan</strong>, kung hindi ay hindi makakarating ang paalala.</li>
+            <li>Kapag oras na ng isang dose, i-tap ang <strong>Nainom na</strong> o <strong>Laktawan</strong> mismo sa listahan.</li>
+            <li>Patuloy na tutunog ang paalala hanggang i-tap mo ang <strong>Nainom na</strong>, <strong>Snooze</strong> o <strong>Ihinto ang alarm</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/20-meds.png" alt="Ang mga dose ngayong araw, may Nainom na at Laktawan doon mismo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Ang mga dose ngayong araw, may Nainom na at Laktawan doon mismo.</figcaption>
+        </figure>
+          <p>Ipinapakita ng bawat gamot kung ilang dose ngayong linggo ang nainom mo, at minamarkahan ng kalendaryo ang bawat nakaraang araw kung nainom, nalampasan, o nilaktawan.</p>
+          <p><strong>Ipakita sa pamilya kung nainom mo.</strong> Kapag nagdadagdag o nag-e-edit ng gamot, i-tap ang <strong>Ibahagi sa pamilya</strong>: gagawa ang Goodlist ng grupo ng pamilya, ibabahagi rito ang gamot, at bubuksan ang imbitasyon para maipadala mo sa kanila. Kapag sumali na sila, makikita nila ang bawat dose ngayong araw bilang Nainom, Nilaktawan, o Nalampasan, pero wala silang mababago. Kapag hindi naitala ang dose sa loob ng isang oras, aabisuhan sila sa phone nila, maliban kung i-off nila ang <strong>Abisuhan ako sa nakaligtaang dose</strong> sa tab na Gamot. Nasa isang grupo ka na? Piliin ito sa <strong>Sino ang makakakita</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Libre ang pagsubaybay at mga paalala.</strong> Ang pagbabahagi ng gamot, para makita ito ng pamilya at maabisuhan sila, ay nangangailangan ng Premium: 30-araw na libreng trial, walang card, sa unang beses na magbahagi ka o magkaroon ng pangalawang grupo. Nagdadagdag din ang Premium ng Talaan ng gamot, sa ibaba ng tab ng gamot: bawat dosis sa nakaraang 30 o 90 araw bilang PDF na puwedeng ibahagi o i-print para sa doktor o tagapag-alaga.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="shopping">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">11</span><span>Gumawa ng shopping list nang magkasama</span></h2>
+          <a class="permalink" href="#shopping" aria-label="Link sa seksyong ito: Gumawa ng shopping list nang magkasama"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=PO3_JwrLc_8"><span class="icon" aria-hidden="true">&#61886;</span><span>Shopping list na sama-sama · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>I-tap ang <strong>Pamimili</strong> sa ibaba. Bago ang una mong listahan, wala pang button na Pamimili: pumunta sa <strong>Mga Setting</strong>, tapos sa <strong>Buksan ang mga shopping list</strong>, at i-tap ang <strong>Magsimula ng shopping list</strong>. Kung kasali ka sa isang grupo, agad itong ibabahagi sa grupo, para makapagdagdag ang lahat sa bahay.</p>
+          <ul>
+            <li>I-type ang kailangan mo sa kahon sa ibaba, o i-tap ang mikropono at sabihin ito. Puwede rin ang marami nang sabay: <strong>gatas, itlog, tinapay</strong>. Maglagay ng numero sa unahan para sa dami: <strong>2 gatas</strong>.</li>
+            <li>Sa tindahan, i-tap ang item para tsekan ito. Bababa ito sa <strong>Nasa cart</strong>. I-tap ang <strong>I-clear</strong> kapag tapos ka na; ibabalik ng <strong>I-undo</strong> ang lahat.</li>
+            <li>Ang madalas mong bilhin ay lalabas sa itaas mismo ng kahon. I-tap para idagdag ulit.</li>
+            <li>I-swipe ang item para burahin ito, o i-tap ang <strong>⋯</strong> para baguhin ang dami, magdagdag ng tala, o burahin.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/21-shopping.png" alt="Isang listahan para sa buong bahay, tsine-tsekan sa tindahan." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Isang listahan para sa buong bahay, tsine-tsekan sa tindahan.</figcaption>
+        </figure>
+          <p><strong>Iisang listahan ang nakikita ng lahat.</strong> Kapag may nagdagdag o nagtsek sa grupo mo, magbabago rin ito sa phone mo. I-tap ang pangalan ng listahan para lumipat ng listahan, at ang lapis para palitan ang pangalan, ibahagi sa ibang grupo, o itago para sa iyo lang.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Libre ang isang shopping list, ibinahagi man o hindi.</strong> Nagdadagdag ang Premium ng mas maraming listahan (isa sa bawat tindahan), pag-aayos ayon sa aisle, at <strong>Papunta sa tindahan</strong>, na nagsasabi sa grupo mo na papunta ka na para maidagdag nila ang kailangan nila. Sakop ng Premium ng may-ari ng listahan ang lahat ng pinagbahagian nito.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="history">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">12</span><span>Hanapin ang mga natapos mo</span></h2>
+          <a class="permalink" href="#history" aria-label="Link sa seksyong ito: Hanapin ang mga natapos mo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=kIBuJt1ZNTo"><span class="icon" aria-hidden="true">&#61886;</span><span>Hanapin ang natapos mo · 30 seg · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div>Inaalisan ng laman ng <strong>I-delete lahat</strong> ang buong kasaysayan nang minsanan. Magtatanong muna ito, dahil hindi na ito maa-undo.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>I-tap ang <strong>Mga Setting</strong> sa ibaba, saka ang <strong>Mga natapos na gawain</strong>. Nandito ang lahat ng natapos o binura mo, pinakabago muna, kasama ang araw at oras na ginawa mo.</p>
+          <ul>
+            <li>Ibinabalik ng ↺ ang gawain sa listahan mo.</li>
+            <li>Tuluyan itong inaalis ng 🗑.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/08-history.png" alt="Mga natapos na gawain, pinakabago sa itaas." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Mga natapos na gawain, pinakabago sa itaas.</figcaption>
+        </figure>
+        </details>
+      </section>
+      <section class="clause" id="group-page">
+        <p class="part-heading">Bahagi 2 — Ikaw at ang ibang tao</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">13</span><span>Buksan ang page ng Grupo</span></h2>
+          <a class="permalink" href="#group-page" aria-label="Link sa seksyong ito: Buksan ang page ng Grupo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Gumagana pa rin nang pareho ang lahat ng nasa itaas. Nagdadagdag lang ang bahaging ito. Ang grupo ay maliit na samahan ng mga tao — ang pamilya mo, o maliit na team — na puwedeng humiling ng gagawin sa isa't isa.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Pribado pa rin ang sarili mong listahan.</strong> Walang ibang tao sa grupo ang makakakita nito. Ang tanging nakikita ng iba ay ang mga bagay na partikular mong hinihiling sa kanila.</div></div>
+        <p>I-tap ang <strong>Solo mode</strong> sa itaas ng listahan mo ng gawain (o ang <strong>Grupo</strong> sa ibaba, kapag nasa grupo ka na). Isa lang sa dalawang button ang kailangan mo:</p>
+        <ul>
+            <li><strong>Gumawa ng grupo</strong> — ikaw ang una. Piliin ito kung ikaw ang nagse-set up.</li>
+            <li><strong>Sumali sa grupo</strong> — may gumawa na ng isa at binigyan ka ng code.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/09-group-solo.png" alt="Bago ka magkaroon ng grupo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Bago ka magkaroon ng grupo.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="make-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">14</span><span>Gawin ang grupo mo</span></h2>
+          <a class="permalink" href="#make-group" aria-label="Link sa seksyong ito: Gawin ang grupo mo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=8YSCJkmb6EA"><span class="icon" aria-hidden="true">&#61886;</span><span>Gumawa ng grupo · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <ul>
+            <li><strong>Bigyan ito ng pangalan.</strong> Kahit anong makikilala mo.</li>
+            <li><strong>Pamilya o Team?</strong> Pumili ng isa. Mga salita lang sa susunod na listahan ang binabago nito.</li>
+            <li><strong>Papel mo.</strong> Sa Pamilya, may Tatay, Nanay, Tagapag-alaga, Anak, Iba pa. Sa Team, may Lider at Miyembro.</li>
+            <li>I-tap ang <strong>Gumawa</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/10-create-group.png" alt="Apat na bagay, mula itaas pababa." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Apat na bagay, mula itaas pababa.</figcaption>
+        </figure>
+          <p>Mayroon nang grupo, at sa ngayon ikaw pa lang ang nasa loob nito.</p>
+        </details>
+      </section>
+      <section class="clause" id="invite-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">15</span><span>Ibigay ang code mo</span></h2>
+          <a class="permalink" href="#invite-code" aria-label="Link sa seksyong ito: Ibigay ang code mo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>May <strong>code</strong> na ang grupo mo — walong letra at numero. Ganito sumasali ang iba, at walang makakapasok kung wala ito.</p>
+        <p>I-tap ang <strong>Ibahagi</strong> para ipadala ito sa mensahe o email. May kasamang link ang mensahe na nagbubukas ng Goodlist sa tamang lugar: ang app sa phone nila (o ang page nito sa Google Play o App Store, kung wala pa sila nito), o ang web sa computer. Puwede ring basahin nang malakas ang code.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/11-invite-code.png" alt="Ang invite code ng grupo mo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Ang invite code ng grupo mo.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Hindi kailanman gumagamit ang code ng zero, letrang O, isa, o letrang I. Sinadya iyon, para walang malito.</div></div>
+      </section>
+      <section class="clause" id="join-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">16</span><span>Ita-type nila ang code</span></h2>
+          <a class="permalink" href="#join-code" aria-label="Link sa seksyong ito: Ita-type nila ang code"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Ang susunod na dalawang hakbang ay nangyayari sa phone ng ibang tao, hindi sa iyo.</p>
+        <p>Kapag binuksan nila ang link mo, kusang mapupunan ang code pagkagawa nila ng account. Kung hindi, ii-install nila ang Goodlist, gagawa ng sariling account, saka ita-tap ang <strong>Grupo</strong>, tapos ang <strong>Sumali sa grupo</strong>. Ita-type nila ang code na ibinigay mo at ita-tap ang Magpatuloy.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/12-join-code.png" alt="Sa phone nila, hindi sa iyo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Sa phone nila, hindi sa iyo.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="join-role">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">17</span><span>Pipiliin nila kung sino sila</span></h2>
+          <a class="permalink" href="#join-role" aria-label="Link sa seksyong ito: Pipiliin nila kung sino sila"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Ipapakita sa kanila ng app ang pangalan ng grupo para malaman nilang tama ito. Pipiliin nila ang sarili nilang papel at ita-tap ang <strong>Sumali</strong>.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/13-join-role.png" alt="Bawat isa ay pumipili ng sariling papel." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Bawat isa ay pumipili ng sariling papel.</figcaption>
+        </figure>
+        <p>Magkasama na kayo sa isang grupo, at makikita ninyong dalawa ang pangalan ng isa't isa sa page ng Grupo.</p>
+      </section>
+      <section class="clause" id="two-tabs">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">18</span><span>Dalawa na ang bahagi ng listahan mo</span></h2>
+          <a class="permalink" href="#two-tabs" aria-label="Link sa seksyong ito: Dalawa na ang bahagi ng listahan mo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Bumalik sa <strong>Mga Gawain</strong>. Dalawa na ang salita sa itaas.</p>
+        <ul>
+            <li><strong>Personal</strong> — ang sarili mong listahan, gaya ng dati. Pribado pa rin, iyo pa rin lang.</li>
+            <li><strong>Hiniling</strong> — mga bagay na hiniling ninyo ng grupo mo sa isa't isa.</li>
+          </ul>
+        <p>Nagbago rin ang pangalan sa pinakaitaas: sa halip na Solo mode, pangalan na ng grupo mo ang ipinapakita.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/14-requested-tab.png" alt="Parehong kahon ng pag-type, bagong salita." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Parehong kahon ng pag-type, bagong salita.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="ask-someone">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">19</span><span>Humiling sa isang tao na gawin ang isang bagay</span></h2>
+          <a class="permalink" href="#ask-someone" aria-label="Link sa seksyong ito: Humiling sa isang tao na gawin ang isang bagay"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=s_j8GbrABfA"><span class="icon" aria-hidden="true">&#61886;</span><span>Padalhan ang pamilya ng to-do list · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>I-tap ang <strong>Hiniling</strong>, i-type ang gusto mong ipagawa, at i-tap ang berdeng arrow.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/15-request-sent.png" alt="Ang “Para kay Alex” ay nangangahulugang si Alex ang hiningan mo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Ang “Para kay Alex” ay nangangahulugang si Alex ang hiningan mo.</figcaption>
+        </figure>
+          <p>I-tap ito para magdagdag ng tala o takdang petsa, gaya ng dati. Nagbago ang isip mo? Buksan ito at i-tap ang <strong>Kanselahin ang hiling</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Higit sa isa ang ibang tao sa grupo mo?</strong> May hanay ng mga pangalan na lalabas sa itaas ng kahon ng pag-type. I-tap muna ang isang pangalan, saka mag-type — ganoon malalaman ng app kung sino ang tinutukoy mo.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="what-they-see">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">20</span><span>Ang nakikita nila</span></h2>
+          <a class="permalink" href="#what-they-see" aria-label="Link sa seksyong ito: Ang nakikita nila"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Sa phone ng ibang tao, ganito ang hitsura ng parehong gawain:</p>
+        <ul>
+            <li>May lalabas na <strong>pulang numero</strong> sa button na Mga Gawain — kung ilang bagong hiling ang mayroon sila. Mawawala ito kapag tiningnan nila.</li>
+            <li>Nakasulat sa gawain ang <strong>Mula kay</strong> at ang pangalan mo, para malaman nila kung sino ang humiling.</li>
+            <li>Mamarkahan nila ang bilog kapag tapos na.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/16-their-inbox.png" alt="Isang pulang 2, at kung kanino ito galing." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Isang pulang 2, at kung kanino ito galing.</figcaption>
+        </figure>
+        <p>Sa sandaling markahan nila ito, aalis ito sa listahan mong Hiniling at mapupunta sa kasaysayan ninyong dalawa. Hindi mo kailangang mag-refresh.</p>
+      </section>
+      <section class="clause" id="nice-to-know">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Mabuting malaman</span></h2>
+          <a class="permalink" href="#nice-to-know" aria-label="Link sa seksyong ito: Mabuting malaman"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c8MUmjd2uz0"><span class="icon" aria-hidden="true">&#61886;</span><span>Gumagana kahit offline · 30 seg · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=WZykmM9_vFA"><span class="icon" aria-hidden="true">&#61886;</span><span>Mga tema at wika · 30 seg · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=vXxS_p-aVgk"><span class="icon" aria-hidden="true">&#61886;</span><span>Widget sa home screen · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Wala sa mga ito ang kailangan talaga. Nandito lang kapag gusto mo.</p>
+          <ul>
+            <li>Ang <strong>Display name</strong> ang nakikita ng ibang tao sa grupo mo. Palitan ito sa Mga Setting at i-tap ang I-save.</li>
+            <li>Binabago ng <strong>Theme</strong> ang kulay, hugis at font ng buong app — tatlumpu’t dalawa ang pagpipilian, bawat isa may maliit na animated na mascot, at tatlo rito ay kasama ng Premium. I-tap ito sa Mga Setting para makita silang lahat nang magkakatabi, at piliin ang gusto mong tingnan.</li>
+            <li>Sinusunod ng <strong>Wika</strong> ang phone mo maliban kung pumili ka ng isa sa labindalawa. Isinusulat ang Arabic mula kanan pakaliwa, kaya kapag pinili ito ay magre-restart nang isang beses ang app para baligtarin ang bawat screen.</li>
+            <li>Ang <strong>switch ng privacy</strong> ang nagpapasya kung kasama ang bansa mo sa mga numero ng “saan ginagamit ang Goodlist”. Time zone ng phone mo ang gamit nito, hindi kailanman ang aktwal mong lokasyon.</li>
+            <li>Ipinapakita ng <strong>Premium</strong> ang plan mo. I-tap ito para magpalit ng plan: puwedeng lumipat ang buwanan sa taunan o Lifetime, at ang taunan sa Lifetime. Hindi kailanman nagre-renew o natatapos ang Lifetime, pero kung nagbabayad ka buwanan o taunan, kanselahin iyon sa Google Play o App Store, kung saan ka nag-subscribe, para tumigil ang pag-renew. Kung regalo sa iyo ang Premium, lalabas ito rito gaya ng ibang plan, at kusang matatapos ang regalong may limitasyon sa oras. Nagdadagdag din ang Premium ng mga smart list sa Tasks, paunang paalala bago ang alarm (Paalalahanan ako bago), Aking stats at tatlong dagdag na tema — libre pa rin ang lahat ng dating libre. Nagdadagdag din ito ng umuulit na gawain ng grupo, mga button na Tapos at Nainom sa widget, talaan ng gamot at mga tunog ng alarm mula sa phone mo.</li>
+            <li><strong>Widget sa home screen</strong> (Android). Pindutin nang matagal ang bakanteng bahagi ng home screen, i-tap ang Widgets, hanapin ang Goodlist, at i-drag ang widget nito sa screen. Ipinapakita nito ang mga takdang gawain ngayon at ang mga gamot ngayong araw. I-tap ang isang gawain para buksan ito. Sa Premium, may button din na Tapos o Nainom ang bawat hilera na gumagana nang hindi binubuksan ang Goodlist.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/17-settings.png" alt="Mga Setting: pangalan mo, mga kulay, privacy." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Mga Setting: pangalan mo, mga kulay, privacy.</figcaption>
+        </figure>
+          <ul>
+            <li><strong>May bagong bersyon?</strong> Sa iPhone, kapag may mas bagong Goodlist sa App Store, may mensaheng nag-aalok ng <strong>I-update</strong>, at makikita sa Mga Setting → Tulong ang <strong>May update</strong>. Parehong binubuksan ang App Store. Sa Android, inaalok ng Google Play ang update sa loob ng app, tapos <strong>I-restart</strong> kapag handa na.</li>
+            <li><strong>Gusto mo ang Goodlist?</strong> May link sa Mga Setting na <strong>I-rate ang Goodlist</strong> na magdadala sa iyo sa page nito sa Google Play o App Store. Nakakatulong ang rating doon para mahanap ito ng iba.</li>
+            <li><strong>Ikuwento sa kaibigan, o gamitin sa computer.</strong> Sa phone mo, may <strong>Sabihin sa kaibigan</strong> sa Mga Setting, na nagpapadala ng link ng Goodlist sa isang tao, at <strong>Gamitin ang Goodlist sa web</strong>, na nagbubukas ng parehong app sa browser — mag-sign in doon sa computer para makita ang mga listahan mo.</li>
+            <li><strong>Walang internet? Tuloy lang.</strong> Magdagdag at magmarka ng mga gawain gaya ng dati. May maliit na mensaheng nagsasabing offline ka, at maisa-save ang lahat kapag bumalik na ang signal.</li>
+            <li><strong>Dalawang grupo, hindi hihigit.</strong> Isang grupo ng pamilya at isang team sa trabaho, pero iyon na ang limitasyon.</li>
+            <li><strong>Sino ang puwedeng mag-delete ng ano.</strong> Ang gumawa lang ng gawain ang puwedeng mag-delete nito. Kung may humiling sa iyo ng isang bagay, puwede mo itong tapusin o i-unmark, pero hindi itapon — sa kanila iyon.</li>
+            <li><strong>Sino ang namamahala sa grupo.</strong> Kung sino ang gumawa nito. Puwede niyang palitan ang pangalan nito, mag-alis ng tao, o ipasa ang tungkulin gamit ang Gawing may-ari. Ang iba ay puwede lang umalis.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-smart-lists">
+        <p class="part-heading">Goodlist Premium</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Mga smart list</span></h2>
+          <a class="permalink" href="#premium-smart-lists" aria-label="Link sa seksyong ito: Premium: Mga smart list"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=gxI-4A3CMH0"><span class="icon" aria-hidden="true">&#61886;</span><span>Mga smart list · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Inaayos ng mga smart list ang mga gawain mo, para isang uri lang ang makita mo bawat oras.</p>
+          <ul>
+            <li>Sa Mga Gawain, i-tap ang isang list sa hanay sa itaas ng mga gawain mo: Lampas na, Susunod na 7 araw, May alarm o Walang petsa.</li>
+            <li>I-tap ang Lahat para makita ulit ang lahat ng gawain.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-remind-before">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Paalalahanan ako bago</span></h2>
+          <a class="permalink" href="#premium-remind-before" aria-label="Link sa seksyong ito: Premium: Paalalahanan ako bago"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=oNOWbQutzXg"><span class="icon" aria-hidden="true">&#61886;</span><span>Paalala bago ang alarm · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Isang mahinahong paalala bago tumunog ang alarm ng isang gawain, para may oras kang maghanda.</p>
+          <ul>
+            <li>Buksan ang Mga Setting at hanapin ang Paalalahanan ako bago, sa seksyong Mga alarm.</li>
+            <li>Piliin ang 10 minuto, 1 oras o 1 araw bago. Gumagana ito sa bawat gawaing may alarm. Piliin ang Naka-off para itigil.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-my-stats">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Aking stats</span></h2>
+          <a class="permalink" href="#premium-my-stats" aria-label="Link sa seksyong ito: Premium: Aking stats"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=HftUM09YhJI"><span class="icon" aria-hidden="true">&#61886;</span><span>Aking stats · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Ipinapakita ng Aking stats kung kumusta ka: mga gawaing natapos bawat linggo, ang sunod-sunod mong araw, gaano kadalas kang natatapos sa oras at ang pinakamagandang araw mo.</p>
+          <ul>
+            <li>Buksan ang Mga Setting at i-tap ang Aking stats, sa seksyong Tulong. May link din dito sa Mga natapos na gawain.</li>
+            <li>Ang mga gawaing ikaw mismo ang tumapos lang ang binibilang, at sa phone mo kinukuwenta ang mga numero.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-themes">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Dagdag na theme</span></h2>
+          <a class="permalink" href="#premium-themes" aria-label="Link sa seksyong ito: Premium: Dagdag na theme"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=RZdurhUlnTE"><span class="icon" aria-hidden="true">&#61886;</span><span>Tatlong dagdag na tema · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Tatlong dagdag na theme ang kasama sa Premium: Karagatan sa hatinggabi, Sitrus sa takipsilim at Rose quartz.</p>
+          <ul>
+            <li>Buksan ang Mga Setting at i-tap ang Theme.</li>
+            <li>I-tap ang isa sa tatlo para gamitin ito. Puwede kang lumipat sa ibang theme kahit kailan.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-repeat-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Paulit-ulit na gawain para sa grupo</span></h2>
+          <a class="permalink" href="#premium-repeat-group" aria-label="Link sa seksyong ito: Premium: Paulit-ulit na gawain para sa grupo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=mlezZje6VvE"><span class="icon" aria-hidden="true">&#61886;</span><span>Umuulit na gawain para sa grupo · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Pakiusapan ang isang tao sa grupo mo na gawin ang isang bagay nang paulit-ulit, gaya ng “ilabas ang basura tuwing Martes”, sa isang pakiusap lang.</p>
+          <ul>
+            <li>Gumawa ng pakiusap gaya ng dati: piliin ang tao at bigyan ito ng petsa.</li>
+            <li>I-tap ang Ulitin at piliin kung gaano kadalas. Bawat isa ay napupunta sa parehong tao, sa parehong grupo. Ang nakikiusap lang ang kailangang may Premium.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-widget-buttons">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Tapos at Nainom sa widget (Android)</span></h2>
+          <a class="permalink" href="#premium-widget-buttons" aria-label="Link sa seksyong ito: Premium: Tapos at Nainom sa widget (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=sPf7oBnRywk"><span class="icon" aria-hidden="true">&#61886;</span><span>Tapos at Nainom sa widget · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>May sariling button ang bawat hanay sa Goodlist widget sa home screen mo, kaya puwede kang mag-tsek nang hindi binubuksan ang app.</p>
+          <ul>
+            <li>Idagdag muna ang widget: pindutin nang matagal ang bakanteng puwesto sa home screen, i-tap ang Widgets, hanapin ang Goodlist at i-drag ito sa screen.</li>
+            <li>I-tap ang Tapos sa tabi ng gawain, o Nainom sa tabi ng gamot. Agad itong nase-save.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-med-record">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Talaan ng gamot</span></h2>
+          <a class="permalink" href="#premium-med-record" aria-label="Link sa seksyong ito: Premium: Talaan ng gamot"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=T0fzJuynn8Y"><span class="icon" aria-hidden="true">&#61886;</span><span>Talaan ng gamot para sa doktor · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Malinaw na talaan ng bawat dose, nainom, nilaktawan o nalampasan, na maibabahagi sa doktor o tagapag-alaga.</p>
+          <ul>
+            <li>Buksan ang tab na Gamot, mag-scroll hanggang ibaba at i-tap ang Talaan ng gamot.</li>
+            <li>Piliin ang nakaraang 30 o 90 araw, saka i-tap ang Ibahagi bilang PDF o I-print. Sa phone mo ito ginagawa, at walang ipinapadala hangga't hindi mo pinipili kung saan.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-reminders-import">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Mag-import mula sa Reminders (iPhone)</span></h2>
+          <a class="permalink" href="#premium-reminders-import" aria-label="Link sa seksyong ito: Premium: Mag-import mula sa Reminders (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Kopyahin sa Goodlist, bilang sarili mong mga gawain, ang mga paalalang hindi mo pa natatapos sa Apple Reminders.</p>
+        <ul>
+            <li>Buksan ang Mga Setting at hanapin ang Mag-import mula sa Reminders.</li>
+            <li>Piliin ang mga listahang ililipat. Sa susunod mo pipiliin ang mga paalala.</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-custom-sounds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Sarili mong tunog ng alarm (Android)</span></h2>
+          <a class="permalink" href="#premium-custom-sounds" aria-label="Link sa seksyong ito: Premium: Sarili mong tunog ng alarm (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c6MRKw97zgc"><span class="icon" aria-hidden="true">&#61886;</span><span>Sarili mong tunog ng alarm · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Gamitin ang kahit anong tunog sa phone mo para sa mga alarm at paalala sa gamot.</p>
+          <ul>
+            <li>Buksan ang Mga Setting at hanapin ang Mga tunog ng alarm.</li>
+            <li>I-tap ang Mula sa phone mo… at pumili ng tunog. Puwedeng may kanya-kanyang tunog ang mga gamot at gawain.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-shopping-lists">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Mas maraming shopping list</span></h2>
+          <a class="permalink" href="#premium-shopping-lists" aria-label="Link sa seksyong ito: Premium: Mas maraming shopping list"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=o2uowFu9EWo"><span class="icon" aria-hidden="true">&#61886;</span><span>Shopping list sa bawat tindahan · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Magkaroon ng hiwalay na listahan para sa bawat tindahan — ang supermarket, ang botika, ang hardware — bawat isa ay ibinahagi sa grupo o para sa iyo lang.</p>
+          <ul>
+            <li>I-tap ang pangalan ng listahan sa itaas ng Pamimili, tapos ang Bagong listahan.</li>
+            <li>Laging libre ang una mong listahan. Kapag natapos ang Premium, mababasa pa rin ang iba, at mabubura mo pa rin sila.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-aisle-sort">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Ayusin ayon sa aisle</span></h2>
+          <a class="permalink" href="#premium-aisle-sort" aria-label="Link sa seksyong ito: Premium: Ayusin ayon sa aisle"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=6lo0055Tsyc"><span class="icon" aria-hidden="true">&#61886;</span><span>Ayusin ayon sa aisle · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Kusang nagpapangkat ang mga item ayon sa aisle — prutas at gulay, gatas, frozen at iba pa — sa pagkakasunod ng paglalakad mo sa tindahan.</p>
+          <ul>
+            <li>I-tap ang Ayon sa aisle sa ilalim ng pangalan ng listahan para i-on o i-off.</li>
+            <li>May item sa maling aisle? I-tap ang ⋯ at piliin ang tama. Tatandaan ito ng listahan, para sa lahat ng gumagamit nito.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-siri-tasks">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Magdagdag ng gawain gamit ang Siri (iPhone)</span></h2>
+          <a class="permalink" href="#premium-siri-tasks" aria-label="Link sa seksyong ito: Premium: Magdagdag ng gawain gamit ang Siri (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Magdagdag ng gawain nang hindi binubuksan ang Goodlist: sabihin kay Siri, at mapupunta ito sa iyong mga gawain.</p>
+        <ul>
+            <li>Sabihin kay Siri ang “Magdagdag ng gawain sa Goodlist”. Itatanong ni Siri kung ano ang gawain. Sabihin ito sa isang salita o pangungusap, at madadagdag ito sa iyong mga gawain.</li>
+            <li>Buksan ang Mga Setting at hanapin ang Siri para makita ang lahat ng parirala, o gumawa ng sarili mo sa Shortcuts app.</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-second-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Pangalawang grupo</span></h2>
+          <a class="permalink" href="#premium-second-group" aria-label="Link sa seksyong ito: Premium: Pangalawang grupo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=Bee04IwUK5M"><span class="icon" aria-hidden="true">&#61886;</span><span>Pangalawang grupo · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Magkaroon ng dalawang grupo, halimbawa isa para sa pamilya at isa para sa isang team.</p>
+          <ul>
+            <li>Buksan ang tab na Grupo at i-tap ang Gumawa ng grupo.</li>
+            <li>Bigyan ito ng pangalan, saka ibahagi ang invite code nito sa mga taong gusto mong isali.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-editable">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Mga grupong laging nae-edit</span></h2>
+          <a class="permalink" href="#premium-editable" aria-label="Link sa seksyong ito: Premium: Mga grupong laging nae-edit"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=YuJ2acJKneo"><span class="icon" aria-hidden="true">&#61886;</span><span>Mga grupong nae-edit pa rin · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Kapag may Premium, laging buong nae-edit ang bawat grupong pag-aari mo: puwedeng makiusap ang mga miyembro sa isa't isa, at puwede mo itong palitan ng pangalan at dagdagan ng miyembro.</p>
+          <ul>
+            <li>Laging nae-edit ang una mong grupo, may Premium man o wala.</li>
+            <li>Kapag natapos ang Premium habang may pangalawang grupo ka, magiging read-only ang grupong iyon: nakikita pa rin ng lahat ang lahat, pero walang mababago hangga't hindi ka nagsu-subscribe ulit.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-grow-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Mas malalaking grupo</span></h2>
+          <a class="permalink" href="#premium-grow-group" aria-label="Link sa seksyong ito: Premium: Mas malalaking grupo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=IxU0oqX94D4"><span class="icon" aria-hidden="true">&#61886;</span><span>Mas malalaking grupo · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Sa libreng plan, hanggang 5 miyembro ang isang grupo. Kapag may Premium, puwedeng umabot sa 20 ang grupong pag-aari mo.</p>
+          <ul>
+            <li>Mag-imbita ng mas maraming tao gaya ng dati: sa tab na Grupo, ibahagi ang invite code ng grupo mo.</li>
+            <li>Ang may-ari lang ng grupo ang kailangang may Premium.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-share-medicine">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Magbahagi ng gamot</span></h2>
+          <a class="permalink" href="#premium-share-medicine" aria-label="Link sa seksyong ito: Premium: Magbahagi ng gamot"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EzZG_tQ0jeU"><span class="icon" aria-hidden="true">&#61886;</span><span>Ibahagi ang gamot sa pamilya · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Ipakita sa pamilya kung nainom mo na ang gamot mo. Nakikita nila ang bawat dose ngayong araw bilang Nainom, Nilaktawan o Nalampasan, at may alerto sila kapag walang naitala sa loob ng isang oras.</p>
+          <ul>
+            <li>Kapag nagdadagdag o nag-e-edit ng gamot, i-tap ang Ibahagi sa pamilya. Gagawa ang Goodlist ng family group at bubuksan ang imbitasyon para maipadala mo.</li>
+            <li>Nasa grupo ka na? Piliin ito sa Sino ang makakakita. Nakikita nila ang gamot, pero wala silang mababago.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-store-run">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Papunta sa tindahan</span></h2>
+          <a class="permalink" href="#premium-store-run" aria-label="Link sa seksyong ito: Premium: Papunta sa tindahan"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=66Fm36MXAmQ"><span class="icon" aria-hidden="true">&#61886;</span><span>“Papunta sa tindahan” · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Ipaalam sa grupo mo na papunta ka na, para maidagdag nila ang kailangan nila bago ka dumating.</p>
+          <ul>
+            <li>Sa listahang ibinahagi, i-tap ang Papunta sa tindahan. Makakatanggap ng notification ang iba pang kasama sa grupo.</li>
+            <li>Isang beses lang ito bawat listahan kada 30 minuto, at puwedeng i-off ng kahit sino ang mga alertong ito sa setting ng listahan.</li>
+            <li>Kung may Premium ang may-ari ng listahan, magagamit ito ng lahat ng pinagbahagian nito.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-members-never-pay">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Hindi nagbabayad ang mga miyembro</span></h2>
+          <a class="permalink" href="#premium-members-never-pay" aria-label="Link sa seksyong ito: Premium: Hindi nagbabayad ang mga miyembro"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=UttKdTveep0"><span class="icon" aria-hidden="true">&#61886;</span><span>Hindi nagbabayad ang mga miyembro · 30 seg · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Basahin ang bawat hakbang</summary>
+          <p>Bawat may-ari ang Premium, hindi bawat tao: ang may-ari lang ng grupo ang nangangailangan nito.</p>
+          <ul>
+            <li>Libre ang pagsali ng mga taong iniimbita mo. Wala silang kailangang bilhin.</li>
+            <li>Ang mas malaking grupo, pangalawang grupo at grupong nae-edit ay galing lahat sa Premium ng may-ari.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="something-wrong">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Kung may mali</span></h2>
+          <a class="permalink" href="#something-wrong" aria-label="Link sa seksyong ito: Kung may mali"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>Sinasabi nitong hindi valid ang invite code.</strong> Suriin ang bawat character at i-type ulit nang dahan-dahan. Walang zero o letrang O sa code. Kung ayaw pa rin, humingi ng bagong kopya.</p>
+        <p><strong>Sinasabi nitong puno na ang grupo.</strong> Puwedeng magkaroon ng 5 miyembro ang grupo sa libreng plan, o hanggang 20 kapag may Premium ang may-ari nito. Hilingin sa may-ari na magbigay ng puwang o mag-upgrade, saka subukan ulit ang parehong code.</p>
+        <p><strong>Napindot mo ang bilog nang hindi sinasadya.</strong> I-tap ulit at babalik ito. Kung nakaalis ka na sa page, pumunta sa Mga Setting → Mga natapos na gawain at i-tap ang ↺.</p>
+        <p><strong>Hindi mo makita ang mga gawain ng kaibigan.</strong> Tama iyon — hindi mo talaga dapat makita. Ang nakikita mo lang ay ang mga bagay na partikular na hiniling sa iyo.</p>
+        <p><strong>Wala ang tab na Hiniling.</strong> Lumalabas lang ito kapag nasa grupo ka na. Pumunta sa Grupo at gumawa o sumali sa isa.</p>
+        <p><strong>Walang button ng mikropono.</strong> Hindi lahat ng phone at hindi lahat ng web browser ay kayang makinig. Kapag hindi kaya ng sa iyo, itinatago ng Goodlist ang button sa halip na mag-alok ng hindi gagana — tuloy-tuloy pa rin ang lahat ng iba, at puwede ka namang mag-type.</p>
+        <p><strong>Hindi lumabas ang isang alarm o paalala ng gamot.</strong> Una, tiyaking naka-off ang Silent mode (Mga Setting). Saka buksan ang Kalendaryo: kung may pumipigil sa mga alarm, sasabihin ito ng isang kahon sa itaas, may button para ayusin (Payagan ang mga alarm, Payagan ang eksaktong alarm, o Buksan ang settings). Kailangang payagan ang Goodlist na magpadala ng notifications — at sa Android, naka-on ang “Mga alarm at paalala” para tumunog ito sa eksaktong minuto at hindi ilang minutong late. Puwede ring maantala ang paalala kung naka-off ang phone o nasa malalim na sleep noong oras na iyon.</p>
+        <p><strong>Hindi mo ma-delete ang account mo.</strong> Kung may-ari ka ng grupong may ibang tao pa, pipigilan ka ng Goodlist — kung hindi, maaalis mo ang grupo nila. Ipasa ito gamit ang Gawing may-ari, o alisin muna ang ibang miyembro.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Halos walang permanente sa Goodlist. Anumang minarkahan mo ay puwedeng i-unmark, at anumang ide-delete mo ay maibabalik mula sa Mga natapos na gawain.</div></div>
+      </section>
+    </article>
+  </div>
+  <section id="download" tabindex="-1" class="closing page-closing" aria-labelledby="closing-heading"><div class="wrap">
+    <h2 id="closing-heading">Handa ka na bang subukan ang Goodlist?</h2>
+    <div class="install">
+      <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=fil&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dguide_page">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-lead">Kunin ito sa</span> <span class="store-name">Google Play</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-lead">I-download sa</span> <span class="store-name">App Store</span></span>
+      </a>
+    </div>
+    <p class="closing-note">Na-stuck sa isang hakbang? Mag-email sa <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a> at tutulungan ka namin.</p>
+  </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/fil/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="Tulong at legal">
+        <a href="/goodlist/fil/guide/" aria-current="page">Gabay</a>
+        <a href="/goodlist/fil/legal/privacy/">Privacy</a>
+        <a href="/goodlist/fil/legal/terms/">Mga Tuntunin</a>
+        <a href="/goodlist/fil/legal/delete-account/">Burahin ang account</a>
+        <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="Mga wika">
+      <a href="/goodlist/guide/" lang="en" hreflang="en">English</a>
+      <a href="/goodlist/zh-hans/guide/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/hi/guide/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/es/guide/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/ar/guide/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/guide/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/guide/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/ru/guide/" lang="ru" hreflang="ru">Русский</a>
+      <a href="/goodlist/id/guide/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/guide/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/guide/" lang="ja" hreflang="ja">日本語</a>
+    </nav>
+    <p>Goodlist — may tanong? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
+</body>
+</html>

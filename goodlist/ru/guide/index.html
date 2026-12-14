@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="ru" data-theme="dark" data-ambient="calm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
+<title>Как пользоваться Goodlist · Goodlist</title>
+<meta name="description" content="К каждому шагу есть картинка. Опыт не нужен. Пошаговое руководство с картинкой к каждому шагу.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/ru/guide/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/guide/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/guide/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/guide/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/guide/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/guide/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/guide/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/guide/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/guide/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/guide/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/guide/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/guide/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/guide/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/guide/">
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
+    }
+  </script>
+
+<link rel="preload" href="/goodlist/assets/showcase/fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
+  </div>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/ru/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <button class="menu-toggle" type="button" aria-label="Меню" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="/goodlist/ru/#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>Скриншоты</a>
+          <a href="/goodlist/ru/#about"><span class="icon" aria-hidden="true">&#61831;</span>Что умеет</a>
+          <a class="nav-explore" href="/goodlist/ru/#features"><span class="icon" aria-hidden="true">&#61740;</span>Возможности</a>
+          <a class="nav-pricing" href="/goodlist/ru/#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>Цена и конфиденциальность</a>
+          <a href="/goodlist/ru/#faq"><span class="icon" aria-hidden="true">&#61826;</span>Вопросы и ответы</a>
+          <a href="/goodlist/ru/guide/" aria-current="page"><span class="icon" aria-hidden="true">&#61731;</span>Руководство</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>Открыть в браузере<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Включить светлую тему" title="Включить светлую тему" data-to-light="Включить светлую тему" data-to-dark="Включить тёмную тему" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">Скачать Goodlist</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="page">
+  <nav class="doc-nav wrap" aria-label="Справка и правовые документы">
+    <a href="/goodlist/ru/guide/" aria-current="page">Руководство</a>
+    <a href="/goodlist/ru/legal/privacy/">Конфиденциальность</a>
+    <a href="/goodlist/ru/legal/terms/">Условия</a>
+    <a href="/goodlist/ru/legal/delete-account/">Удалить аккаунт</a>
+    <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+  </nav>
+  <header class="page-hero wrap">
+    <nav class="breadcrumb" aria-label="Навигационная цепочка"><ol><li><a href="/goodlist/ru/">Главная</a></li></ol></nav>
+    <h1>Как пользоваться Goodlist</h1>
+    <p class="page-lede">К каждому шагу есть картинка. Опыт не нужен.</p>
+    <ul class="page-meta"><li><span class="icon" aria-hidden="true">&#61841;</span><span>Шагов: <strong>20</strong>, частей: 2</span></li><li><span class="icon" aria-hidden="true">&#61887;</span><span>Коротких видео: <strong>33</strong></span></li></ul>
+    <div class="page-actions"><a class="button button-primary" href="https://www.youtube.com/watch?v=vKfUx3kBkrI"><span class="icon" aria-hidden="true">&#61887;</span> Смотреть обзор за 90 секунд</a>
+      <a class="button button-alt" href="https://www.youtube.com/playlist?list=PLHeYqAGLIV80"><span class="icon" aria-hidden="true">&#61978;</span> Все видеоуроки на YouTube</a></div>
+    <p class="hero-note">Видео на английском, текст показан на экране.</p>
+  </header>
+  <div class="doc-layout wrap">
+    <div class="doc-toc">
+      <details class="toc">
+        <summary><span class="icon" aria-hidden="true">&#61841;</span> На этой странице</summary>
+        <nav class="toc-nav" aria-label="На этой странице">
+          <ol>
+        <li><span class="toc-group">Часть 1 — Только вы</span><ol>
+          <li><a href="#create-account"><span class="toc-num">1</span><span>Создайте аккаунт</span></a></li>
+          <li><a href="#log-in"><span class="toc-num">2</span><span>Войдите</span></a></li>
+          <li><a href="#first-task"><span class="toc-num">3</span><span>Добавьте первое дело</span></a></li>
+          <li><a href="#speak-a-task"><span class="toc-num">4</span><span>Скажите вместо того, чтобы печатать</span></a></li>
+          <li><a href="#drive-mode"><span class="toc-num">5</span><span>Добавляйте задачи за рулём</span></a></li>
+          <li><a href="#your-list"><span class="toc-num">6</span><span>Посмотрите на свой список</span></a></li>
+          <li><a href="#tick-off"><span class="toc-num">7</span><span>Отметьте выполненное</span></a></li>
+          <li><a href="#change-task"><span class="toc-num">8</span><span>Измените задачу</span></a></li>
+          <li><a href="#calendar"><span class="toc-num">9</span><span>Всё в календаре</span></a></li>
+          <li><a href="#meds"><span class="toc-num">10</span><span>Следите за лекарством</span></a></li>
+          <li><a href="#shopping"><span class="toc-num">11</span><span>Ведите список покупок вместе</span></a></li>
+          <li><a href="#history"><span class="toc-num">12</span><span>Найдите выполненное</span></a></li>
+        </ol></li>
+        <li><span class="toc-group">Часть 2 — Вы и другие люди</span><ol>
+          <li><a href="#group-page"><span class="toc-num">13</span><span>Откройте страницу «Группа»</span></a></li>
+          <li><a href="#make-group"><span class="toc-num">14</span><span>Создайте группу</span></a></li>
+          <li><a href="#invite-code"><span class="toc-num">15</span><span>Раздайте код</span></a></li>
+          <li><a href="#join-code"><span class="toc-num">16</span><span>Другой человек вводит код</span></a></li>
+          <li><a href="#join-role"><span class="toc-num">17</span><span>Он выбирает свою роль</span></a></li>
+          <li><a href="#two-tabs"><span class="toc-num">18</span><span>Теперь в списке две части</span></a></li>
+          <li><a href="#ask-someone"><span class="toc-num">19</span><span>Попросите кого-нибудь о деле</span></a></li>
+          <li><a href="#what-they-see"><span class="toc-num">20</span><span>Что видит другой человек</span></a></li>
+        </ol></li>
+        <li><a href="#nice-to-know"><span>Полезно знать</span></a></li>
+        <li><span class="toc-group">Goodlist Premium</span><ol>
+          <li><a href="#premium-smart-lists"><span>Умные списки</span></a></li>
+          <li><a href="#premium-remind-before"><span>Напомнить заранее</span></a></li>
+          <li><a href="#premium-my-stats"><span>Моя статистика</span></a></li>
+          <li><a href="#premium-themes"><span>Дополнительные темы</span></a></li>
+          <li><a href="#premium-repeat-group"><span>Повторяющиеся дела для группы</span></a></li>
+          <li><a href="#premium-widget-buttons"><span>Готово и Принято на виджете (Android)</span></a></li>
+          <li><a href="#premium-med-record"><span>Отчёт о лекарствах</span></a></li>
+          <li><a href="#premium-reminders-import"><span>Импорт из Напоминаний (iPhone)</span></a></li>
+          <li><a href="#premium-custom-sounds"><span>Свои звуки будильника (Android)</span></a></li>
+          <li><a href="#premium-shopping-lists"><span>Больше списков покупок</span></a></li>
+          <li><a href="#premium-aisle-sort"><span>Сортировка по отделам</span></a></li>
+          <li><a href="#premium-siri-tasks"><span>Добавляйте задачи через Siri (iPhone)</span></a></li>
+          <li><a href="#premium-second-group"><span>Вторая группа</span></a></li>
+          <li><a href="#premium-editable"><span>Группы остаются редактируемыми</span></a></li>
+          <li><a href="#premium-grow-group"><span>Группы побольше</span></a></li>
+          <li><a href="#premium-share-medicine"><span>Поделиться лекарством</span></a></li>
+          <li><a href="#premium-store-run"><span>Иду в магазин</span></a></li>
+          <li><a href="#premium-members-never-pay"><span>Участники никогда не платят</span></a></li>
+        </ol></li>
+        <li><a href="#something-wrong"><span>Если что-то пошло не так</span></a></li>
+          </ol>
+        </nav>
+      </details>
+    </div>
+    <article class="reading prose">
+      <div class="guide-intro">
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>На каждой картинке <strong>красная пунктирная рамка</strong> показывает, куда именно нажать, а красная цифра — в каком порядке. Вот и весь секрет: найдите красную рамку и нажмите на неё.</div></div>
+        <p><strong>Кнопки внизу.</strong> Нажмите на любую — откроется другая страница. Больше они ничего не делают, и нажатием ничего не сломать. «Лекарства», «Группа» и «Покупки» появляются там, когда вы начинаете ими пользоваться: добавьте лекарство, вступите в группу или создайте список покупок. Одновременно помещаются две из трёх. А до тех пор открывайте их из настроек.</p>
+        <ul>
+            <li><strong>Задачи</strong> — ваш список дел. Это главная страница.</li>
+            <li><strong>Календарь</strong> — всё, у чего есть дата, по месяцам.</li>
+            <li><strong>Лекарства</strong> — какие лекарства принимать и когда.</li>
+            <li><strong>Группа</strong> — люди, с которыми вы делитесь. Сначала здесь пусто, и это нормально.</li>
+            <li><strong>Покупки</strong> — список покупок, которым можно делиться с теми, с кем вы живёте.</li>
+            <li><strong>Настройки</strong> — ваше имя, цвета, язык, выход из аккаунта и то место, куда переехала история.</li>
+          </ul>
+      </div>
+      <section class="clause" id="create-account">
+        <p class="part-heading">Часть 1 — Только вы</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">1</span><span>Создайте аккаунт</span></h2>
+          <a class="permalink" href="#create-account" aria-label="Ссылка на этот раздел: Создайте аккаунт"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Чтобы пользоваться Goodlist, никто больше не нужен. Он прекрасно работает и для вас одного.</p>
+        <p>Откройте Goodlist. Первый экран расскажет, что он умеет. Нажмите «Зарегистрироваться по e-mail», затем:</p>
+        <ul>
+            <li>Введите своё <strong>имя</strong> в первое поле. Его можно пропустить.</li>
+            <li>Введите свою <strong>почту</strong> во второе поле.</li>
+            <li>Придумайте <strong>пароль</strong> и введите его. Нажмите на глаз, чтобы проверить, что вы ввели. В нём должно быть не меньше 6 букв или цифр.</li>
+            <li>Нажмите <strong>Создать аккаунт</strong>.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/01-create-account.png" alt="Нажмите зелёную кнопку, когда поля заполнены." width="1266" height="2532" loading="eager" decoding="async">
+          <figcaption>Нажмите зелёную кнопку, когда поля заполнены.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Если появилась надпись <strong>Проверьте почту</strong> — откройте почту, найдите письмо от Goodlist и нажмите на ссылку в нём. Потом вернитесь в приложение.</div></div>
+        <p><strong>Не хотите придумывать пароль?</strong> Нажмите <strong>Продолжить с Google</strong> или <strong>Продолжить с Facebook</strong> и подтвердите на открывшейся странице. Имя возьмётся оттуда — его можно поменять позже в настройках.</p>
+      </section>
+      <section class="clause" id="log-in">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">2</span><span>Войдите</span></h2>
+          <a class="permalink" href="#log-in" aria-label="Ссылка на этот раздел: Войдите"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Уже есть аккаунт? Введите почту и пароль и нажмите <strong>Войти</strong>. Это нужно сделать только один раз — дальше приложение вас запомнит. Нажмите на <strong>глаз</strong> в поле пароля, чтобы увидеть, что вы ввели. Если вы регистрировались через Google или Facebook, просто снова нажмите эту кнопку.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/02-log-in.png" alt="Экран, который вы видите, когда возвращаетесь." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Экран, который вы видите, когда возвращаетесь.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Забыли пароль?</strong> Нажмите Забыли пароль? прямо под кнопкой. Goodlist пришлёт на почту ссылку, чтобы задать новый.</div></div>
+      </section>
+      <section class="clause" id="first-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">3</span><span>Добавьте первое дело</span></h2>
+          <a class="permalink" href="#first-task" aria-label="Ссылка на этот раздел: Добавьте первое дело"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Вверху страницы написано <strong>Режим «один»</strong>. Это просто значит, что вы пользуетесь приложением в одиночку. Список пуст, потому что вы ещё ничего не добавили.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/03-solo-empty.png" alt="Пустой список. Всё в порядке." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Пустой список. Всё в порядке.</figcaption>
+        </figure>
+        <p>Внизу есть длинное белое поле с надписью Я хочу...</p>
+        <ul>
+            <li>Нажмите на это поле. Появится клавиатура.</li>
+            <li>Напишите, что хотите сделать. Что угодно.</li>
+            <li>Нажмите <strong>круглую зелёную стрелку</strong> рядом с полем.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/04-first-task.png" alt="Напишите и нажмите стрелку." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Напишите и нажмите стрелку.</figcaption>
+        </figure>
+        <p>Вот и всё. Поле очищается само, чтобы можно было сразу написать следующее. Добавляйте сколько угодно.</p>
+      </section>
+      <section class="clause" id="speak-a-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">4</span><span>Скажите вместо того, чтобы печатать</span></h2>
+          <a class="permalink" href="#speak-a-task" aria-label="Ссылка на этот раздел: Скажите вместо того, чтобы печатать"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EYqIwY6il4c"><span class="icon" aria-hidden="true">&#61886;</span><span>Скажите вместо того, чтобы печатать · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Рядом с полем ввода есть <strong>микрофон</strong>. Нажмите на него и скажите задачу вслух, вместо того чтобы печатать.</p>
+          <ul>
+            <li>Нажмите <strong>микрофон</strong>. В самый первый раз телефон спросит, можно ли Goodlist им пользоваться, — нажмите <strong>Разрешить</strong>.</li>
+            <li>Скажите, что хотите сделать, на своём языке. <strong>«Купить молоко.»</strong></li>
+            <li>Появится панель со словами, которые он услышал, чтобы вы могли их проверить.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/18-voice.png" alt="Нажмите на микрофон и просто говорите." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Нажмите на микрофон и просто говорите.</figcaption>
+        </figure>
+          <p>Ещё он понимает несколько команд, если сказать их по-английски:</p>
+          <ul>
+            <li><strong>“Add call the vet on Friday”</strong> — создаёт задачу со сроком на этот день.</li>
+            <li><strong>“Remind me to take out the bins at 8pm”</strong> — создаёт задачу с уже включённым будильником, чтобы телефон зазвонил в это время.</li>
+            <li><strong>“Finish the laundry”</strong> — отмечает эту задачу выполненной.</li>
+            <li><strong>“Undo”</strong> — возвращает последнюю отмеченную.</li>
+            <li><strong>“Delete the milk one”</strong> — сначала спрашивает, потом удаляет.</li>
+            <li><strong>“Open history”</strong> — открывает другую страницу.</li>
+            <li><strong>“Ask Alex to pick up the kids”</strong> — когда у вас уже есть группа (часть 2).</li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Сказали то, чего нет в этом списке, или на другом языке? Слова просто окажутся в поле ввода, чтобы вы могли их прочитать, исправить ошибки и нажать стрелку. <strong>Ничего не сохраняется, пока вас всё не устроит</strong>.</div></div>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Ничего не записывается.</strong> Голос в слова превращает ваш собственный телефон. Goodlist получает только слова — никогда не звук, — а микрофон включён, только пока открыта эта панель.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="drive-mode">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">5</span><span>Добавляйте задачи за рулём</span></h2>
+          <a class="permalink" href="#drive-mode" aria-label="Ссылка на этот раздел: Добавляйте задачи за рулём"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=2mD0mdKilmo"><span class="icon" aria-hidden="true">&#61886;</span><span>За рулём: задачи без рук · 30 сек · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>Следите за дорогой.</strong> Удаление и всё, где нужно выбирать, подождёт, пока вы не припаркуетесь.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p><strong>Режим «За рулём»</strong> добавляет задачу, не касаясь телефона. Включите его до поездки, с телефоном в держателе.</p>
+          <ul>
+            <li>Нажмите на <strong>машину</strong> вверху списка задач (или Настройки → Без рук → Режим «За рулём»), затем <strong>Начать слушать</strong>.</li>
+            <li>Скажите <strong>«Hey Goodlist»</strong> и задачу: <strong>«Hey Goodlist, купить молоко завтра в 17:00».</strong></li>
+            <li>Короткий звук сообщит, что задача добавлена, — смотреть на экран не нужно. Отменить можно на экране.</li>
+            <li>Чтобы закончить, нажмите <strong>Выйти из режима</strong> или скажите <strong>«Hey Goodlist, стоп».</strong></li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>С Google Картами (Android):</strong> переключитесь на карту — поверх неё появится маленькая круглая кнопка Goodlist. Нажмите её, назовите задачу, и карта сразу вернётся. В первый раз Goodlist попросит разрешить «Поверх других приложений».</div></div>
+        </details>
+      </section>
+      <section class="clause" id="your-list">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">6</span><span>Посмотрите на свой список</span></h2>
+          <a class="permalink" href="#your-list" aria-label="Ссылка на этот раздел: Посмотрите на свой список"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=lenblACPa7M"><span class="icon" aria-hidden="true">&#61886;</span><span>Ваш список · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Каждая задача — на отдельной белой карточке.</p>
+          <ul>
+            <li><strong>Пустой кружок</strong> слева значит «ещё не сделано».</li>
+            <li>Мелкий серый текст под задачей показывает дополнительное, например срок.</li>
+            <li>Зачёркнутая задача — уже выполненная.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/05-my-list.png" alt="Четыре задачи. Нижняя выполнена." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Четыре задачи. Нижняя выполнена.</figcaption>
+        </figure>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Чтобы передвинуть задачу выше или ниже:</strong> нажмите на неё пальцем, подержите и перетащите куда нужно. Отпустите. Важное — наверх.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="tick-off">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">7</span><span>Отметьте выполненное</span></h2>
+          <a class="permalink" href="#tick-off" aria-label="Ссылка на этот раздел: Отметьте выполненное"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Завершить задачу можно двумя способами, и оба делают одно и то же:</p>
+        <ul>
+            <li><strong>Нажмите на кружок</strong> слева от задачи или</li>
+            <li><strong>смахните задачу влево или вправо</strong> пальцем. Под ней появится зелёное ✓ Готово.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/06-swipe-done.png" alt="Смахивание вправо открывает ✓ Готово." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Смахивание вправо открывает ✓ Готово.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Отметили не ту?</strong> Нажмите на кружок ещё раз. Задача сразу вернётся.</div></div>
+      </section>
+      <section class="clause" id="change-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">8</span><span>Измените задачу</span></h2>
+          <a class="permalink" href="#change-task" aria-label="Ссылка на этот раздел: Измените задачу"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=bck0wnSmDZE"><span class="icon" aria-hidden="true">&#61886;</span><span>Будильники, которые звонят, пока вы не ответите · 30 сек · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=tCacOAAd0rM"><span class="icon" aria-hidden="true">&#61886;</span><span>Повторяющиеся задачи · 30 сек · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=5LzRav1OW4U"><span class="icon" aria-hidden="true">&#61886;</span><span>Будильники как вам удобно · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Нажмите на <strong>текст</strong> задачи — не на кружок, — чтобы открыть её. Здесь можно добавить заметку, срок, включить будильник и нажать Сохранить.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/07-task-details.png" alt="Заметки и сроки — по желанию." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Заметки и сроки — по желанию.</figcaption>
+        </figure>
+          <p><strong>Будильник</strong> появляется только у задачи со сроком — телефон зазвонит точно в это время, а задача ещё и покажется в календаре. Он выключен, пока вы его не включите.</p>
+          <p>Будильник звонит, пока вы не ответите: нажмите <strong>Выключить будильник</strong>, <strong>Отложить</strong> или <strong>Отметить выполненной</strong>. Когда Goodlist открыт, он звонит на экране; когда закрыт — снова звонит каждые 5 минут, пока вы не ответите, одним уведомлением, а не кучей. Закрытое приложение может заранее запланировать звонки на пару часов; если его открыть, оно запланирует больше, до 12 часов. Напоминания о лекарствах звонят так же, только с кнопкой <strong>Принято</strong> вместо «Отметить выполненной».</p>
+          <p>По умолчанию «Отложить» ждёт 10 минут. Чтобы изменить, откройте <strong>Настройки</strong> и выберите <strong>Отложить</strong>: 5, 10, 15 или 30 минут — и для будильников задач, и для напоминаний о лекарствах. Это применится к следующему откладыванию.</p>
+          <p>Напоминания о лекарствах и будильники задач звучат по-разному, чтобы вы понимали, что пора, не глядя на экран. Чтобы изменить, откройте <strong>Настройки</strong> и выберите <strong>Звуки будильника</strong>: Писк, Перезвон, Звонок или Нарастающий. При выборе звука играет несколько секунд его записи. Пока вы ничего не меняли, лекарства звучат Писком, а задачи — Перезвоном. С Premium выберите «С телефона…», чтобы звучал любой звук будильника с телефона или ваш собственный файл.</p>
+          <p>Нужна тишина? В <strong>Настройках</strong> включите <strong>Беззвучный режим</strong> и выберите, на сколько: пока не выключите, на 1 или 8 часов, до завтрашнего утра или до выбранного времени. Пока он включён, будильники и напоминания о лекарствах на этом телефоне всё равно показываются уведомлением, но без звука, и позже не звонят. В разделах Задачи, Лекарства и Календарь видно напоминание, что беззвучный режим включён, и кнопка, чтобы его выключить.</p>
+          <p><strong>Повторять</strong> тоже появляется у задачи со сроком. Выберите <strong>Каждый день</strong>, <strong>Каждую неделю</strong>, <strong>Раз в 2 недели</strong>, <strong>Каждый месяц</strong> в то же число или в тот же день недели (например, во второе воскресенье), <strong>Выбрать дни недели</strong> и отметьте нужные дни или <strong>Выбрать день каждого месяца</strong> — число, например 15-е, или день недели, например последнюю пятницу. Ближайшие повторы видны в календаре; в списке — сегодняшний или только следующий. С Premium повторяться может и ваша просьба: каждый раз она достаётся тому же человеку в группе.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Как изменить повторяющуюся задачу.</strong> Правки в одной меняют только её, а <strong>Удалить только эту</strong> убирает только этот день. Чтобы изменить все будущие, нажмите <strong>Изменить серию</strong>. Чтобы закончить повтор, нажмите там <strong>Прекратить повтор</strong> — сегодняшняя и всё уже выполненное останутся.</div></div>
+          <p><strong>Отметить выполненной</strong> — то же самое, что нажать на кружок. <strong>Удалить задачу</strong> переносит её в «Выполненные задачи», откуда её можно вернуть.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Ничего не теряется случайно</strong> — если выйти с несохранёнными изменениями, приложение сначала спросит. Чтобы выйти, ничего не меняя, нажмите «Отмена» или стрелку вверху слева.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="calendar">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">9</span><span>Всё в календаре</span></h2>
+          <a class="permalink" href="#calendar" aria-label="Ссылка на этот раздел: Всё в календаре"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=veitdAOklX0"><span class="icon" aria-hidden="true">&#61886;</span><span>Ваш календарь · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Нажмите <strong>Календарь</strong> внизу. Каждая задача, которой вы назначили день, появится в этот день.</p>
+          <ul>
+            <li><strong>Точка</strong> под датой значит, что на этот день что-то запланировано.</li>
+            <li><strong>Красная точка</strong> значит, что в этот день что-то не сделано, а день уже прошёл.</li>
+            <li>День в <strong>кружке</strong> — сегодня.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/19-calendar.png" alt="Нажмите на любой день, чтобы увидеть, что на нём." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Нажмите на любой день, чтобы увидеть, что на нём.</figcaption>
+        </figure>
+          <p>Нажмите на день — под ним появятся его задачи и поле, чтобы добавить ещё одну на тот же день.</p>
+          <p><strong>Чтобы перенести задачу на другой день:</strong> нажмите маленькую кнопку календаря у задачи, затем нужный день. Два нажатия — и готово.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Задачи без дня собраны внизу, в разделе <strong>без даты</strong>. Нажмите кнопку календаря у одной из них, чтобы назначить ей день.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="meds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">10</span><span>Следите за лекарством</span></h2>
+          <a class="permalink" href="#meds" aria-label="Ссылка на этот раздел: Следите за лекарством"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=x2apQ6px6k4"><span class="icon" aria-hidden="true">&#61886;</span><span>Узнайте, приняла ли мама таблетку · 30 сек · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=NRNzlcMiP74"><span class="icon" aria-hidden="true">&#61886;</span><span>Напоминания о лекарствах · 30 сек · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div>Goodlist — это напоминание и учёт, а не медицинский совет. Он не проверяет дозы и взаимодействия, и напоминание может не прийти — например, если уведомления выключены или телефон выключен. Всегда следуйте указаниям врача или фармацевта.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Нажмите <strong>Лекарства</strong> внизу. До первого лекарства этой кнопки ещё нет: откройте <strong>Настройки</strong>, затем <strong>Открыть лекарства</strong>. Добавьте лекарство, как часто и во сколько вы его принимаете, — Goodlist напомнит о каждом приёме и сохранит запись, а кнопка «Лекарства» с этого момента будет внизу.</p>
+          <ul>
+            <li>Нажмите кнопку <strong>+</strong> и укажите название, дозу и время приёма.</li>
+            <li>Когда вы впервые включите напоминание, телефон спросит, можно ли Goodlist присылать уведомления, — нажмите <strong>Разрешить</strong>, иначе напоминание не придёт.</li>
+            <li>Когда наступит время приёма, нажмите <strong>Принято</strong> или <strong>Пропустить</strong> прямо в списке.</li>
+            <li>Напоминание звонит, пока вы не нажмёте <strong>Принято</strong>, <strong>Отложить</strong> или <strong>Выключить будильник</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/20-meds.png" alt="Сегодняшние приёмы, и кнопки «Принято» и «Пропустить» прямо под рукой." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Сегодняшние приёмы, и кнопки «Принято» и «Пропустить» прямо под рукой.</figcaption>
+        </figure>
+          <p>У каждого лекарства видно, сколько приёмов за эту неделю вы сделали, а календарь отмечает каждый прошедший день: принято, не принято или пропущено.</p>
+          <p><strong>Пусть семья видит, приняли ли вы.</strong> Добавляя или изменяя лекарство, нажмите <strong>Поделиться с семьёй</strong>: Goodlist создаст семейную группу, поделится с ней лекарством и откроет приглашение, чтобы вы его отправили. Когда близкие присоединятся, они увидят каждый сегодняшний приём со статусом «Принято», «Пропущено» или «Не принято», но ничего не смогут изменить. Если приём не отмечен в течение часа, им на телефон придёт уведомление, если только они не выключат <strong>Сообщать о пропущенных приёмах</strong> на вкладке «Лекарства». Вы уже в группе? Выберите её в пункте <strong>Кто видит</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Учёт и напоминания бесплатны.</strong> Чтобы поделиться лекарством — так, чтобы семья его видела и получала уведомления, — нужен Premium: 30 дней бесплатно, без карты, когда вы впервые делитесь лекарством или заводите вторую группу. Premium также добавляет «Отчёт о лекарствах» внизу вкладки лекарств: каждая доза за последние 30 или 90 дней в PDF — отправить или распечатать для врача или сиделки.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="shopping">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">11</span><span>Ведите список покупок вместе</span></h2>
+          <a class="permalink" href="#shopping" aria-label="Ссылка на этот раздел: Ведите список покупок вместе"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=PO3_JwrLc_8"><span class="icon" aria-hidden="true">&#61886;</span><span>Общий список покупок · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Нажмите <strong>Покупки</strong> внизу. Пока у вас нет списка, этой кнопки ещё нет: откройте <strong>Настройки</strong>, затем <strong>Открыть списки покупок</strong> и нажмите <strong>Создать список покупок</strong>. Если вы в группе, список сразу станет общим, и добавлять в него сможет вся семья.</p>
+          <ul>
+            <li>Напишите, что нужно, в поле внизу, или нажмите на микрофон и скажите. Можно сразу несколько: <strong>молоко, яйца, хлеб</strong>. Число впереди — это количество: <strong>2 молоко</strong>.</li>
+            <li>В магазине нажмите на товар, чтобы отметить его. Он переедет вниз, в <strong>В корзине</strong>. Нажмите <strong>Очистить</strong>, когда закончите; <strong>Отменить</strong> всё вернёт.</li>
+            <li>То, что вы покупаете часто, появляется прямо над полем. Нажмите, чтобы добавить снова.</li>
+            <li>Смахните товар, чтобы удалить его, или нажмите <strong>⋯</strong>, чтобы изменить количество, добавить заметку или удалить.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/21-shopping.png" alt="Один список на всю семью, отмечаемый в магазине." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Один список на всю семью, отмечаемый в магазине.</figcaption>
+        </figure>
+          <p><strong>Все видят один и тот же список.</strong> Когда кто-то из группы добавляет или отмечает товар, он меняется и у вас. Нажмите на название списка, чтобы переключить список, и на карандаш, чтобы переименовать его, поделиться с другой группой или оставить только себе.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Один список покупок — бесплатно, общий или нет.</strong> Premium добавляет больше списков (по одному на магазин), сортировку по отделам и <strong>Иду в магазин</strong>: группа узнаёт, что вы уже в пути, и успевает добавить нужное. Premium владельца списка действует для всех, с кем он поделился.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="history">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">12</span><span>Найдите выполненное</span></h2>
+          <a class="permalink" href="#history" aria-label="Ссылка на этот раздел: Найдите выполненное"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=kIBuJt1ZNTo"><span class="icon" aria-hidden="true">&#61886;</span><span>Найдите выполненное · 30 сек · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>Удалить всё</strong> очищает всю историю разом. Сначала спросит, потому что это нельзя отменить.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Нажмите <strong>Настройки</strong> внизу, затем <strong>Выполненные задачи</strong>. Здесь всё, что вы сделали или удалили, сначала новое, с датой и временем.</p>
+          <ul>
+            <li>↺ возвращает задачу в список дел.</li>
+            <li>🗑 удаляет её навсегда.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/08-history.png" alt="Выполненные задачи, новые сверху." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Выполненные задачи, новые сверху.</figcaption>
+        </figure>
+        </details>
+      </section>
+      <section class="clause" id="group-page">
+        <p class="part-heading">Часть 2 — Вы и другие люди</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">13</span><span>Откройте страницу «Группа»</span></h2>
+          <a class="permalink" href="#group-page" aria-label="Ссылка на этот раздел: Откройте страницу «Группа»"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Всё, что выше, работает как прежде. Эта часть только добавляет новое. Группа — это несколько человек: ваша семья или небольшая команда, — которые могут просить друг друга о делах.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Ваш список остаётся личным.</strong> Никто в группе его не увидит. Другие видят только то, о чём вы их сами попросили.</div></div>
+        <p>Нажмите <strong>Режим «один»</strong> вверху списка задач (или <strong>Группа</strong> внизу, когда вы уже в группе). Нужна только одна из двух кнопок:</p>
+        <ul>
+            <li><strong>Создать группу</strong> — вы первый. Выберите это, если создаёте группу вы.</li>
+            <li><strong>Вступить в группу</strong> — кто-то уже создал её и дал вам код.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/09-group-solo.png" alt="Пока у вас нет группы." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Пока у вас нет группы.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="make-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">14</span><span>Создайте группу</span></h2>
+          <a class="permalink" href="#make-group" aria-label="Ссылка на этот раздел: Создайте группу"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=8YSCJkmb6EA"><span class="icon" aria-hidden="true">&#61886;</span><span>Создайте группу · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <ul>
+            <li><strong>Дайте ей название.</strong> Любое, которое вы узнаете.</li>
+            <li><strong>Семья или команда?</strong> Выберите. От этого зависят только слова в следующем списке.</li>
+            <li><strong>Ваша роль.</strong> В семье есть Отец, Мать, Опекун, Ребёнок и Другое. В команде — Руководитель и Участник.</li>
+            <li>Нажмите <strong>Создать</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/10-create-group.png" alt="Четыре пункта, сверху вниз." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Четыре пункта, сверху вниз.</figcaption>
+        </figure>
+          <p>Группа создана, и пока в ней только вы.</p>
+        </details>
+      </section>
+      <section class="clause" id="invite-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">15</span><span>Раздайте код</span></h2>
+          <a class="permalink" href="#invite-code" aria-label="Ссылка на этот раздел: Раздайте код"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Теперь у вашей группы есть <strong>код</strong> — восемь букв и цифр. С ним вступают в группу, а без него войти нельзя.</p>
+        <p>Нажмите <strong>Поделиться</strong>, чтобы отправить его сообщением или по почте. В сообщении есть ссылка, которая откроет Goodlist в нужном месте: приложение на телефоне (или его страницу в Google Play или App Store, если его ещё нет) либо браузер на компьютере. Можно и просто продиктовать код.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/11-invite-code.png" alt="Код приглашения вашей группы." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Код приглашения вашей группы.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>В коде никогда нет нуля, буквы O, единицы и буквы I. Так задумано, чтобы их не путали.</div></div>
+      </section>
+      <section class="clause" id="join-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">16</span><span>Другой человек вводит код</span></h2>
+          <a class="permalink" href="#join-code" aria-label="Ссылка на этот раздел: Другой человек вводит код"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Следующие два шага происходят на телефоне другого человека, а не на вашем.</p>
+        <p>Если он откроет вашу ссылку, код подставится сам, как только у него будет аккаунт. Иначе он устанавливает Goodlist, создаёт свой аккаунт и нажимает <strong>Группа</strong>, затем <strong>Вступить в группу</strong>. Вводит код, который вы дали, и нажимает Продолжить.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/12-join-code.png" alt="На его телефоне, а не на вашем." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>На его телефоне, а не на вашем.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="join-role">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">17</span><span>Он выбирает свою роль</span></h2>
+          <a class="permalink" href="#join-role" aria-label="Ссылка на этот раздел: Он выбирает свою роль"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Приложение показывает название группы, чтобы было понятно, что группа та самая. Человек выбирает свою роль и нажимает <strong>Вступить</strong>.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/13-join-role.png" alt="Каждый выбирает роль сам." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Каждый выбирает роль сам.</figcaption>
+        </figure>
+        <p>Теперь вы в одной группе, и оба увидите имя друг друга на странице «Группа».</p>
+      </section>
+      <section class="clause" id="two-tabs">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">18</span><span>Теперь в списке две части</span></h2>
+          <a class="permalink" href="#two-tabs" aria-label="Ссылка на этот раздел: Теперь в списке две части"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Вернитесь в <strong>Задачи</strong>. Теперь вверху два слова.</p>
+        <ul>
+            <li><strong>Личные</strong> — ваш собственный список, как и раньше. По-прежнему личный и только ваш.</li>
+            <li><strong>Запросы</strong> — то, о чём вы и ваша группа попросили друг друга.</li>
+          </ul>
+        <p>Имя в самом верху тоже изменилось: вместо «Режим „один“» там теперь название вашей группы.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/14-requested-tab.png" alt="То же поле ввода, но с другой надписью." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>То же поле ввода, но с другой надписью.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="ask-someone">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">19</span><span>Попросите кого-нибудь о деле</span></h2>
+          <a class="permalink" href="#ask-someone" aria-label="Ссылка на этот раздел: Попросите кого-нибудь о деле"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=s_j8GbrABfA"><span class="icon" aria-hidden="true">&#61886;</span><span>Отправьте семье список дел · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Нажмите <strong>Запросы</strong>, напишите, что вы хотите попросить сделать, и нажмите зелёную стрелку.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/15-request-sent.png" alt="«Для: Alex» значит, что вы попросили Alex." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>«Для: Alex» значит, что вы попросили Alex.</figcaption>
+        </figure>
+          <p>Нажмите на задачу, чтобы добавить заметку или срок, как и раньше. Передумали? Откройте её и нажмите <strong>Отменить запрос</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>В группе больше одного человека, кроме вас?</strong> Над полем ввода появится ряд имён. Сначала нажмите на имя, потом пишите — так приложение поймёт, кого вы имеете в виду.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="what-they-see">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">20</span><span>Что видит другой человек</span></h2>
+          <a class="permalink" href="#what-they-see" aria-label="Ссылка на этот раздел: Что видит другой человек"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>На телефоне другого человека та же задача выглядит так:</p>
+        <ul>
+            <li>На кнопке «Задачи» появляется <strong>красная цифра</strong> — сколько у него новых запросов. Она исчезает, когда он их посмотрит.</li>
+            <li>У задачи написано <strong>От:</strong> и ваше имя, чтобы было понятно, кто попросил.</li>
+            <li>Он отмечает кружок, когда всё сделано.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/16-their-inbox.png" alt="Красная двойка и от кого запрос." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Красная двойка и от кого запрос.</figcaption>
+        </figure>
+        <p>Как только он отметит задачу, она пропадёт из ваших «Запросов» и попадёт в историю у вас обоих. Ничего обновлять не нужно.</p>
+      </section>
+      <section class="clause" id="nice-to-know">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Полезно знать</span></h2>
+          <a class="permalink" href="#nice-to-know" aria-label="Ссылка на этот раздел: Полезно знать"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c8MUmjd2uz0"><span class="icon" aria-hidden="true">&#61886;</span><span>Работает офлайн · 30 сек · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=WZykmM9_vFA"><span class="icon" aria-hidden="true">&#61886;</span><span>Темы и языки · 30 сек · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=vXxS_p-aVgk"><span class="icon" aria-hidden="true">&#61886;</span><span>Виджет главного экрана · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Ничего из этого не обязательно. Это здесь на случай, если понадобится.</p>
+          <ul>
+            <li><strong>Отображаемое имя</strong> видят другие люди в вашей группе. Измените его в настройках и нажмите Сохранить.</li>
+            <li><strong>Тема</strong> меняет цвета, формы и шрифт всего приложения — их тридцать две, у каждой свой маленький анимированный талисман, и три из них — в Premium. Нажмите на неё в Настройках, чтобы увидеть все рядом, и выбирайте ту, что больше нравится.</li>
+            <li><strong>Язык</strong> берётся из телефона, если вы не выберете один из двенадцати. Арабский пишется справа налево, поэтому при его выборе приложение один раз перезапустится, чтобы развернуть все экраны.</li>
+            <li><strong>Переключатель конфиденциальности</strong> решает, учитывается ли ваша страна в цифрах «где пользуются Goodlist». Используется часовой пояс телефона, а не ваше настоящее местоположение.</li>
+            <li><strong>Premium</strong> показывает ваш тариф. Нажмите, чтобы сменить тариф: ежемесячный можно сменить на ежегодный или «навсегда», а ежегодный — на «навсегда». Тариф «навсегда» не продлевается и не заканчивается, но если вы платили помесячно или раз в год, отмените ту подписку в Google Play или App Store — там, где оформляли, — чтобы она не продлевалась. Если Premium вам подарили, он показывается здесь как любой другой тариф, а подарок на время просто закончится сам. Ещё Premium добавляет умные списки на экране задач, напоминание до будильника («Напомнить заранее»), «Мою статистику» и три дополнительные темы — всё, что было бесплатным, таким и остаётся. Ещё он добавляет повторяющиеся задачи группы, кнопки «Готово» и «Принято» на виджете, отчёт о лекарствах и звуки будильника с телефона.</li>
+            <li><strong>Виджет на главном экране</strong> (Android). Нажмите и удерживайте пустое место на главном экране, выберите «Виджеты», найдите Goodlist и перетащите его виджет на экран. Он показывает, что нужно сделать сегодня, и сегодняшние лекарства. Нажмите на задачу, чтобы открыть её. С Premium в каждой строке есть кнопка «Готово» или «Принято», которая работает без открытия Goodlist.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/17-settings.png" alt="Настройки: ваше имя, цвета, конфиденциальность." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Настройки: ваше имя, цвета, конфиденциальность.</figcaption>
+        </figure>
+          <ul>
+            <li><strong>Новая версия?</strong> На iPhone, когда в App Store есть более новая версия Goodlist, сообщение предлагает <strong>Обновить</strong>, а в Настройки → Помощь появляется <strong>Доступно обновление</strong>. И то и другое открывает App Store. На Android Google Play предлагает обновление прямо в приложении, а затем <strong>Перезапустить</strong>, когда всё готово.</li>
+            <li><strong>Нравится Goodlist?</strong> В настройках есть ссылка <strong>Оценить Goodlist</strong>, которая ведёт на его страницу в Google Play или App Store. Оценка там помогает другим его найти.</li>
+            <li><strong>Расскажите другу или откройте на компьютере.</strong> На телефоне в настройках есть <strong>Рассказать другу</strong> — отправляет кому-нибудь ссылку на Goodlist — и <strong>Goodlist в браузере</strong> — открывает то же приложение в браузере: войдите там с компьютера, чтобы увидеть свои списки.</li>
+            <li><strong>Нет интернета? Продолжайте.</strong> Добавляйте и отмечайте задачи как обычно. Небольшое сообщение подскажет, что вы офлайн, а всё сохранится, когда появится связь.</li>
+            <li><strong>Две группы, не больше.</strong> Семейная группа и рабочая команда, но это предел.</li>
+            <li><strong>Кто что может удалить.</strong> Удалить задачу может только тот, кто её создал. Если вас о чём-то попросили, вы можете выполнить задачу или вернуть её, но не удалить — она чужая.</li>
+            <li><strong>Кто главный в группе.</strong> Тот, кто её создал. Этот человек может переименовать группу, удалить кого-то или передать роль кнопкой «Сделать владельцем». Остальные могут просто выйти.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-smart-lists">
+        <p class="part-heading">Goodlist Premium</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Умные списки</span></h2>
+          <a class="permalink" href="#premium-smart-lists" aria-label="Ссылка на этот раздел: Premium: Умные списки"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=gxI-4A3CMH0"><span class="icon" aria-hidden="true">&#61886;</span><span>Умные списки · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Умные списки сортируют задачи за вас, чтобы смотреть на один вид задач за раз.</p>
+          <ul>
+            <li>На экране «Задачи» нажмите на список в строке над задачами: Просрочено, Ближайшие 7 дней, С будильником или Без даты.</li>
+            <li>Нажмите «Все», чтобы снова видеть все задачи.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-remind-before">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Напомнить заранее</span></h2>
+          <a class="permalink" href="#premium-remind-before" aria-label="Ссылка на этот раздел: Premium: Напомнить заранее"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=oNOWbQutzXg"><span class="icon" aria-hidden="true">&#61886;</span><span>Напоминание до будильника · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Мягкое напоминание до того, как зазвонит будильник задачи, чтобы успеть подготовиться.</p>
+          <ul>
+            <li>Откройте «Настройки» и найдите «Напомнить заранее» в разделе «Будильники».</li>
+            <li>Выберите за 10 минут, за 1 час или за 1 день. Это работает для каждой задачи с будильником. Выберите «Выключено», чтобы отключить.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-my-stats">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Моя статистика</span></h2>
+          <a class="permalink" href="#premium-my-stats" aria-label="Ссылка на этот раздел: Premium: Моя статистика"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=HftUM09YhJI"><span class="icon" aria-hidden="true">&#61886;</span><span>Моя статистика · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>«Моя статистика» показывает, как у вас дела: сколько задач сделано за неделю, ваша серия дней, как часто вы успеваете в срок и ваш лучший день.</p>
+          <ul>
+            <li>Откройте «Настройки» и нажмите «Моя статистика» в разделе «Справка». Ссылка есть и в «Выполненных задачах».</li>
+            <li>Считаются только задачи, которые вы выполнили сами, а цифры считаются на вашем телефоне.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-themes">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Дополнительные темы</span></h2>
+          <a class="permalink" href="#premium-themes" aria-label="Ссылка на этот раздел: Premium: Дополнительные темы"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=RZdurhUlnTE"><span class="icon" aria-hidden="true">&#61886;</span><span>Три дополнительные темы · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>С Premium появляются три дополнительные темы: Полночный океан, Закатный цитрус и Розовый кварц.</p>
+          <ul>
+            <li>Откройте «Настройки» и нажмите «Тема».</li>
+            <li>Нажмите на одну из трёх, чтобы включить её. Переключиться на другую тему можно в любой момент.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-repeat-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Повторяющиеся дела для группы</span></h2>
+          <a class="permalink" href="#premium-repeat-group" aria-label="Ссылка на этот раздел: Premium: Повторяющиеся дела для группы"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=mlezZje6VvE"><span class="icon" aria-hidden="true">&#61886;</span><span>Повторяющиеся задачи для группы · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Попросите кого-то в группе делать что-то регулярно, например «выносить мусор каждый вторник», попросив всего один раз.</p>
+          <ul>
+            <li>Создайте просьбу как обычно: выберите человека и укажите срок.</li>
+            <li>Нажмите «Повторять» и выберите, как часто. Каждая уходит тому же человеку в той же группе. Premium нужен только тому, кто просит.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-widget-buttons">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Готово и Принято на виджете (Android)</span></h2>
+          <a class="permalink" href="#premium-widget-buttons" aria-label="Ссылка на этот раздел: Premium: Готово и Принято на виджете (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=sPf7oBnRywk"><span class="icon" aria-hidden="true">&#61886;</span><span>«Готово» и «Принято» на виджете · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>У каждой строки виджета Goodlist на главном экране появляется своя кнопка, чтобы отмечать дела, не открывая приложение.</p>
+          <ul>
+            <li>Сначала добавьте виджет: нажмите и удерживайте пустое место на главном экране, нажмите «Виджеты», найдите Goodlist и перетащите его на экран.</li>
+            <li>Нажмите «Готово» рядом с задачей или «Принято» рядом с лекарством. Всё сохраняется сразу.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-med-record">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Отчёт о лекарствах</span></h2>
+          <a class="permalink" href="#premium-med-record" aria-label="Ссылка на этот раздел: Premium: Отчёт о лекарствах"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=T0fzJuynn8Y"><span class="icon" aria-hidden="true">&#61886;</span><span>Отчёт о лекарствах для врача · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Понятный отчёт о каждой дозе — принято, пропущено или не принято, — чтобы показать врачу или сиделке.</p>
+          <ul>
+            <li>Откройте вкладку «Лекарства», прокрутите вниз и нажмите «Отчёт о лекарствах».</li>
+            <li>Выберите последние 30 или 90 дней и нажмите «Отправить PDF» или «Печать». Отчёт создаётся на телефоне, и ничего не отправляется, пока вы сами не выберете куда.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-reminders-import">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Импорт из Напоминаний (iPhone)</span></h2>
+          <a class="permalink" href="#premium-reminders-import" aria-label="Ссылка на этот раздел: Premium: Импорт из Напоминаний (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Скопируйте в Goodlist как свои задачи напоминания, которые ещё не выполнены в Напоминаниях Apple.</p>
+        <ul>
+            <li>Откройте «Настройки» и найдите «Импорт из Напоминаний».</li>
+            <li>Выберите списки для переноса. Напоминания вы выберете на следующем шаге.</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-custom-sounds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Свои звуки будильника (Android)</span></h2>
+          <a class="permalink" href="#premium-custom-sounds" aria-label="Ссылка на этот раздел: Premium: Свои звуки будильника (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c6MRKw97zgc"><span class="icon" aria-hidden="true">&#61886;</span><span>Свои звуки будильника · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Используйте любой звук с телефона для будильников и напоминаний о лекарствах.</p>
+          <ul>
+            <li>Откройте «Настройки» и найдите «Звуки будильника».</li>
+            <li>Нажмите «С телефона…» и выберите звук. У лекарств и задач может быть свой звук.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-shopping-lists">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Больше списков покупок</span></h2>
+          <a class="permalink" href="#premium-shopping-lists" aria-label="Ссылка на этот раздел: Premium: Больше списков покупок"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=o2uowFu9EWo"><span class="icon" aria-hidden="true">&#61886;</span><span>Список покупок для каждого магазина · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Ведите отдельный список для каждого магазина — супермаркета, аптеки, строительного, — общий с группой или только ваш.</p>
+          <ul>
+            <li>Нажмите на название списка вверху экрана «Покупки», затем «Новый список».</li>
+            <li>Первый список всегда бесплатный. Если Premium закончится, остальные останутся доступны для чтения, и их можно будет удалить.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-aisle-sort">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Сортировка по отделам</span></h2>
+          <a class="permalink" href="#premium-aisle-sort" aria-label="Ссылка на этот раздел: Premium: Сортировка по отделам"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=6lo0055Tsyc"><span class="icon" aria-hidden="true">&#61886;</span><span>Сортировка по отделам · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Товары группируются по отделам — овощи и фрукты, молочное, заморозка и так далее — в том порядке, в каком вы идёте по магазину.</p>
+          <ul>
+            <li>Нажмите «По отделам» под названием списка, чтобы включить или выключить.</li>
+            <li>Товар не в том отделе? Нажмите ⋯ и выберите нужный. Список запомнит это для всех, кто им пользуется.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-siri-tasks">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Добавляйте задачи через Siri (iPhone)</span></h2>
+          <a class="permalink" href="#premium-siri-tasks" aria-label="Ссылка на этот раздел: Premium: Добавляйте задачи через Siri (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Добавляйте задачи, не открывая Goodlist: скажите Siri, и задача появится в вашем списке.</p>
+        <ul>
+            <li>Скажите Siri: «Добавь задачу в Goodlist». Siri спросит, какая задача. Назовите её словом или фразой — и она добавится в ваши задачи.</li>
+            <li>Откройте «Настройки» и найдите «Siri», чтобы увидеть все фразы или создать свою в приложении «Команды».</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-second-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Вторая группа</span></h2>
+          <a class="permalink" href="#premium-second-group" aria-label="Ссылка на этот раздел: Premium: Вторая группа"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=Bee04IwUK5M"><span class="icon" aria-hidden="true">&#61886;</span><span>Вторая группа · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Владейте двумя группами — например, одной для семьи и одной для команды.</p>
+          <ul>
+            <li>Откройте вкладку «Группа» и нажмите «Создать группу».</li>
+            <li>Дайте ей название и отправьте её код приглашения тем, кого хотите видеть в группе.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-editable">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Группы остаются редактируемыми</span></h2>
+          <a class="permalink" href="#premium-editable" aria-label="Ссылка на этот раздел: Premium: Группы остаются редактируемыми"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=YuJ2acJKneo"><span class="icon" aria-hidden="true">&#61886;</span><span>Группы остаются редактируемыми · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>С Premium каждая ваша группа остаётся полностью редактируемой: участники могут просить друг друга о делах, а вы можете переименовать её и добавлять людей.</p>
+          <ul>
+            <li>Ваша первая группа редактируется всегда, с Premium или без.</li>
+            <li>Если Premium закончится, пока у вас есть вторая группа, она станет только для чтения: все по-прежнему всё видят, но ничего нельзя изменить, пока вы снова не оформите подписку.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-grow-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Группы побольше</span></h2>
+          <a class="permalink" href="#premium-grow-group" aria-label="Ссылка на этот раздел: Premium: Группы побольше"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=IxU0oqX94D4"><span class="icon" aria-hidden="true">&#61886;</span><span>Большие группы · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>В бесплатном тарифе в группе до 5 участников. С Premium ваша группа может вырасти до 20.</p>
+          <ul>
+            <li>Приглашайте людей как обычно: на вкладке «Группа» отправьте код приглашения вашей группы.</li>
+            <li>Premium нужен только владельцу группы.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-share-medicine">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Поделиться лекарством</span></h2>
+          <a class="permalink" href="#premium-share-medicine" aria-label="Ссылка на этот раздел: Premium: Поделиться лекарством"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EzZG_tQ0jeU"><span class="icon" aria-hidden="true">&#61886;</span><span>Поделитесь лекарством с семьёй · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Пусть семья видит, приняли ли вы лекарство. Они видят каждую сегодняшнюю дозу как «Принято», «Пропущено» или «Не принято» и получают оповещение, если доза не отмечена в течение часа.</p>
+          <ul>
+            <li>Добавляя или изменяя лекарство, нажмите «Поделиться с семьёй». Goodlist создаст семейную группу и откроет приглашение, чтобы его отправить.</li>
+            <li>Уже в группе? Выберите её в поле «Кто видит». Они видят лекарство, но ничего не могут изменить.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-store-run">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Иду в магазин</span></h2>
+          <a class="permalink" href="#premium-store-run" aria-label="Ссылка на этот раздел: Premium: Иду в магазин"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=66Fm36MXAmQ"><span class="icon" aria-hidden="true">&#61886;</span><span>«Иду в магазин» · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Сообщите группе, что вы уже в пути, чтобы они успели добавить нужное до того, как вы придёте.</p>
+          <ul>
+            <li>В общем списке нажмите «Иду в магазин». Все остальные в группе получат уведомление.</li>
+            <li>Уведомление уходит не чаще раза в 30 минут на список, и любой может отключить такие уведомления в настройках списка.</li>
+            <li>Если у владельца списка есть Premium, пользоваться этим могут все, с кем он поделился.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-members-never-pay">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Участники никогда не платят</span></h2>
+          <a class="permalink" href="#premium-members-never-pay" aria-label="Ссылка на этот раздел: Premium: Участники никогда не платят"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=UttKdTveep0"><span class="icon" aria-hidden="true">&#61886;</span><span>Участники никогда не платят · 30 сек · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Читать пошагово</summary>
+          <p>Premium оформляется на владельца, а не на каждого: он нужен только тому, кто владеет группой.</p>
+          <ul>
+            <li>Приглашённые вступают бесплатно. Им ничего не нужно покупать.</li>
+            <li>Большая группа, вторая группа и редактируемая группа — всё это от Premium владельца.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="something-wrong">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Если что-то пошло не так</span></h2>
+          <a class="permalink" href="#something-wrong" aria-label="Ссылка на этот раздел: Если что-то пошло не так"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>Пишет, что код приглашения недействителен.</strong> Проверьте каждый символ и медленно введите код ещё раз. В коде никогда нет нуля и буквы O. Если всё равно не получается, попросите прислать код ещё раз.</p>
+        <p><strong>Пишет, что группа заполнена.</strong> В группе может быть 5 участников на бесплатном тарифе или до 20, если у владельца Premium. Попросите владельца освободить место или перейти на Premium и снова введите тот же код.</p>
+        <p><strong>Случайно нажали на кружок.</strong> Нажмите ещё раз — задача вернётся. Если вы уже ушли со страницы, откройте Настройки → Выполненные задачи и нажмите ↺.</p>
+        <p><strong>Вы не видите задачи друга.</strong> Так и должно быть. Вы видите только то, о чём вас попросили лично.</p>
+        <p><strong>Нет вкладки «Запросы».</strong> Она появляется, только когда вы в группе. Откройте «Группа» и создайте группу или вступите в неё.</p>
+        <p><strong>Нет кнопки микрофона.</strong> Не каждый телефон и не каждый браузер умеет слушать. Если ваш не умеет, Goodlist прячет кнопку, а не показывает неработающую, — всё остальное работает как обычно, и всегда можно напечатать.</p>
+        <p><strong>Не пришёл будильник или напоминание о лекарстве.</strong> Сначала проверьте, что беззвучный режим выключен (Настройки). Затем откройте Календарь: если что-то мешает будильникам, вверху будет сообщение с кнопкой, чтобы это исправить («Разрешить будильники», «Разрешить точные будильники» или «Открыть настройки»). Goodlist должно быть разрешено присылать уведомления, а на Android должны быть включены «Будильники и напоминания», чтобы звонок был минута в минуту, а не на несколько минут позже. Напоминание также может задержаться, если телефон был выключен или в глубоком сне.</p>
+        <p><strong>Не получается удалить аккаунт.</strong> Если вы владелец группы, в которой ещё есть другие люди, Goodlist этого не позволит — иначе вы лишите их группы. Передайте её кнопкой «Сделать владельцем» или сначала удалите остальных участников.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>В Goodlist почти нет ничего необратимого. Любую отметку можно снять, а всё удалённое можно вернуть из «Выполненных задач».</div></div>
+      </section>
+    </article>
+  </div>
+  <section id="download" tabindex="-1" class="closing page-closing" aria-labelledby="closing-heading"><div class="wrap">
+    <h2 id="closing-heading">Попробуете Goodlist?</h2>
+    <div class="install">
+      <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=ru_RU&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dguide_page">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-lead">Доступно в</span> <span class="store-name">Google Play</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-lead">Загрузите в</span> <span class="store-name">App Store</span></span>
+      </a>
+    </div>
+    <p class="closing-note">Не получается какой-то шаг? Напишите на <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a>, и мы поможем.</p>
+  </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/ru/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="Помощь и правовая информация">
+        <a href="/goodlist/ru/guide/" aria-current="page">Руководство</a>
+        <a href="/goodlist/ru/legal/privacy/">Конфиденциальность</a>
+        <a href="/goodlist/ru/legal/terms/">Условия</a>
+        <a href="/goodlist/ru/legal/delete-account/">Удалить аккаунт</a>
+        <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="Языки">
+      <a href="/goodlist/guide/" lang="en" hreflang="en">English</a>
+      <a href="/goodlist/zh-hans/guide/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/hi/guide/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/es/guide/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/ar/guide/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/guide/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/guide/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/id/guide/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/guide/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/guide/" lang="ja" hreflang="ja">日本語</a>
+      <a href="/goodlist/fil/guide/" lang="fil" hreflang="fil">Filipino</a>
+    </nav>
+    <p>Goodlist — вопросы? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
+</body>
+</html>

@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-ambient="calm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
+<title>Cómo usar Goodlist · Goodlist</title>
+<meta name="description" content="Cada paso tiene una imagen. No hace falta experiencia. Una guía paso a paso, con una imagen para cada paso.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/es/guide/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/guide/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/guide/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/guide/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/guide/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/guide/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/guide/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/guide/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/guide/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/guide/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/guide/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/guide/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/guide/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/guide/">
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
+    }
+  </script>
+
+<link rel="preload" href="/goodlist/assets/showcase/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
+  </div>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/es/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="Principal">
+        <button class="menu-toggle" type="button" aria-label="Menú" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="/goodlist/es/#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>Capturas de pantalla</a>
+          <a href="/goodlist/es/#about"><span class="icon" aria-hidden="true">&#61831;</span>Qué hace</a>
+          <a class="nav-explore" href="/goodlist/es/#features"><span class="icon" aria-hidden="true">&#61740;</span>Funciones</a>
+          <a class="nav-pricing" href="/goodlist/es/#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>Precio y privacidad</a>
+          <a href="/goodlist/es/#faq"><span class="icon" aria-hidden="true">&#61826;</span>Preguntas frecuentes</a>
+          <a href="/goodlist/es/guide/" aria-current="page"><span class="icon" aria-hidden="true">&#61731;</span>Guía</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>Úsala en tu navegador<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Cambiar al modo claro" title="Cambiar al modo claro" data-to-light="Cambiar al modo claro" data-to-dark="Cambiar al modo oscuro" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">Descargar Goodlist</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="page">
+  <nav class="doc-nav wrap" aria-label="Páginas de ayuda y legales">
+    <a href="/goodlist/es/guide/" aria-current="page">Guía</a>
+    <a href="/goodlist/es/legal/privacy/">Privacidad</a>
+    <a href="/goodlist/es/legal/terms/">Términos</a>
+    <a href="/goodlist/es/legal/delete-account/">Eliminar cuenta</a>
+    <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+  </nav>
+  <header class="page-hero wrap">
+    <nav class="breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/goodlist/es/">Inicio</a></li></ol></nav>
+    <h1>Cómo usar Goodlist</h1>
+    <p class="page-lede">Cada paso tiene una imagen. No hace falta experiencia.</p>
+    <ul class="page-meta"><li><span class="icon" aria-hidden="true">&#61841;</span><span><strong>20</strong> pasos en 2 partes</span></li><li><span class="icon" aria-hidden="true">&#61887;</span><span><strong>33</strong> videos cortos</span></li></ul>
+    <div class="page-actions"><a class="button button-primary" href="https://www.youtube.com/watch?v=vKfUx3kBkrI"><span class="icon" aria-hidden="true">&#61887;</span> Ver el recorrido de 90 segundos</a>
+      <a class="button button-alt" href="https://www.youtube.com/playlist?list=PLHeYqAGLIV80"><span class="icon" aria-hidden="true">&#61978;</span> Todos los tutoriales en YouTube</a></div>
+    <p class="hero-note">Los videos están en inglés, con el texto en pantalla.</p>
+  </header>
+  <div class="doc-layout wrap">
+    <div class="doc-toc">
+      <details class="toc">
+        <summary><span class="icon" aria-hidden="true">&#61841;</span> En esta página</summary>
+        <nav class="toc-nav" aria-label="En esta página">
+          <ol>
+        <li><span class="toc-group">Parte 1 — Solo tú</span><ol>
+          <li><a href="#create-account"><span class="toc-num">1</span><span>Crea tu cuenta</span></a></li>
+          <li><a href="#log-in"><span class="toc-num">2</span><span>Inicia sesión</span></a></li>
+          <li><a href="#first-task"><span class="toc-num">3</span><span>Añade tu primera tarea</span></a></li>
+          <li><a href="#speak-a-task"><span class="toc-num">4</span><span>Dilo en vez de escribirlo</span></a></li>
+          <li><a href="#drive-mode"><span class="toc-num">5</span><span>Añade tareas mientras conduces</span></a></li>
+          <li><a href="#your-list"><span class="toc-num">6</span><span>Mira tu lista</span></a></li>
+          <li><a href="#tick-off"><span class="toc-num">7</span><span>Marca algo como hecho</span></a></li>
+          <li><a href="#change-task"><span class="toc-num">8</span><span>Cambia una tarea</span></a></li>
+          <li><a href="#calendar"><span class="toc-num">9</span><span>Míralo todo en un calendario</span></a></li>
+          <li><a href="#meds"><span class="toc-num">10</span><span>Lleva el control de una medicina</span></a></li>
+          <li><a href="#shopping"><span class="toc-num">11</span><span>Hagan juntos la lista de compras</span></a></li>
+          <li><a href="#history"><span class="toc-num">12</span><span>Encuentra lo que terminaste</span></a></li>
+        </ol></li>
+        <li><span class="toc-group">Parte 2 — Tú y otras personas</span><ol>
+          <li><a href="#group-page"><span class="toc-num">13</span><span>Abre la página Grupo</span></a></li>
+          <li><a href="#make-group"><span class="toc-num">14</span><span>Crea tu grupo</span></a></li>
+          <li><a href="#invite-code"><span class="toc-num">15</span><span>Reparte tu código</span></a></li>
+          <li><a href="#join-code"><span class="toc-num">16</span><span>Escriben el código</span></a></li>
+          <li><a href="#join-role"><span class="toc-num">17</span><span>Eligen quiénes son</span></a></li>
+          <li><a href="#two-tabs"><span class="toc-num">18</span><span>Tu lista ahora tiene dos partes</span></a></li>
+          <li><a href="#ask-someone"><span class="toc-num">19</span><span>Pide a alguien que haga algo</span></a></li>
+          <li><a href="#what-they-see"><span class="toc-num">20</span><span>Lo que ve la otra persona</span></a></li>
+        </ol></li>
+        <li><a href="#nice-to-know"><span>Bueno saberlo</span></a></li>
+        <li><span class="toc-group">Goodlist Premium</span><ol>
+          <li><a href="#premium-smart-lists"><span>Listas inteligentes</span></a></li>
+          <li><a href="#premium-remind-before"><span>Avísame antes</span></a></li>
+          <li><a href="#premium-my-stats"><span>Mis estadísticas</span></a></li>
+          <li><a href="#premium-themes"><span>Temas extra</span></a></li>
+          <li><a href="#premium-repeat-group"><span>Tareas repetidas para el grupo</span></a></li>
+          <li><a href="#premium-widget-buttons"><span>Hecho y Tomado en el widget (Android)</span></a></li>
+          <li><a href="#premium-med-record"><span>Registro de medicamentos</span></a></li>
+          <li><a href="#premium-reminders-import"><span>Importar de Recordatorios (iPhone)</span></a></li>
+          <li><a href="#premium-custom-sounds"><span>Tus propios sonidos de alarma (Android)</span></a></li>
+          <li><a href="#premium-shopping-lists"><span>Más listas de compras</span></a></li>
+          <li><a href="#premium-aisle-sort"><span>Ordenar por pasillo</span></a></li>
+          <li><a href="#premium-siri-tasks"><span>Añade tareas con Siri (iPhone)</span></a></li>
+          <li><a href="#premium-second-group"><span>Un segundo grupo</span></a></li>
+          <li><a href="#premium-editable"><span>Grupos siempre editables</span></a></li>
+          <li><a href="#premium-grow-group"><span>Grupos más grandes</span></a></li>
+          <li><a href="#premium-share-medicine"><span>Compartir una medicina</span></a></li>
+          <li><a href="#premium-store-run"><span>Voy a la tienda</span></a></li>
+          <li><a href="#premium-members-never-pay"><span>Los miembros nunca pagan</span></a></li>
+        </ol></li>
+        <li><a href="#something-wrong"><span>Si algo sale mal</span></a></li>
+          </ol>
+        </nav>
+      </details>
+    </div>
+    <article class="reading prose">
+      <div class="guide-intro">
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>En cada imagen, el <strong>recuadro rojo punteado</strong> te muestra exactamente dónde tocar, y el número rojo te dice el orden. Ese es todo el truco: busca el recuadro rojo y tócalo.</div></div>
+        <p><strong>Los botones de abajo.</strong> Toca uno y cambia la página: eso es todo lo que hacen, y no puedes romper nada tocándolos. Medicinas, Grupo y Compras aparecen ahí cuando los usas: añade una medicina, únete a un grupo o empieza una lista de compras. Caben dos de los tres a la vez. Hasta entonces, ábrelos desde Ajustes.</p>
+        <ul>
+            <li><strong>Tareas</strong>: tu lista de cosas por hacer. Es la página principal.</li>
+            <li><strong>Calendario</strong>: todo lo que tiene un día, ordenado por mes.</li>
+            <li><strong>Medicinas</strong>: los medicamentos que tomas, y cuándo.</li>
+            <li><strong>Grupo</strong>: las personas con las que compartes. Al principio está vacío, y no pasa nada.</li>
+            <li><strong>Compras</strong>: una lista de compras que puedes compartir con quienes viven contigo.</li>
+            <li><strong>Ajustes</strong>: tu nombre, los colores, el idioma, cerrar sesión y dónde está ahora el historial.</li>
+          </ul>
+      </div>
+      <section class="clause" id="create-account">
+        <p class="part-heading">Parte 1 — Solo tú</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">1</span><span>Crea tu cuenta</span></h2>
+          <a class="permalink" href="#create-account" aria-label="Enlace a esta sección: Crea tu cuenta"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">No necesitas a nadie más para usar Goodlist. Funciona perfectamente por tu cuenta.</p>
+        <p>Abre Goodlist. La primera pantalla cuenta lo que hace. Toca Registrarse con correo y luego:</p>
+        <ul>
+            <li>Escribe tu <strong>nombre</strong> en la primera casilla. Esta puedes saltártela.</li>
+            <li>Escribe tu <strong>correo</strong> en la segunda casilla.</li>
+            <li>Inventa una <strong>contraseña</strong> y escríbela. Toca el ojo para revisar lo que escribiste. Debe tener al menos 6 letras o números.</li>
+            <li>Toca <strong>Crear cuenta</strong>.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/01-create-account.png" alt="Toca el botón verde cuando las casillas estén llenas." width="1266" height="2532" loading="eager" decoding="async">
+          <figcaption>Toca el botón verde cuando las casillas estén llenas.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Si dice <strong>Revisa tu correo</strong>, ve a tu correo, abre el mensaje de Goodlist y toca el enlace que trae. Luego vuelve a la app.</div></div>
+        <p><strong>¿Prefieres no crear una contraseña?</strong> Toca <strong>Continuar con Google</strong> o <strong>Continuar con Facebook</strong> y di que sí en la página que se abre. Tu nombre se toma de ahí; puedes cambiarlo luego en Ajustes.</p>
+      </section>
+      <section class="clause" id="log-in">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">2</span><span>Inicia sesión</span></h2>
+          <a class="permalink" href="#log-in" aria-label="Enlace a esta sección: Inicia sesión"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>¿Ya tienes una cuenta? Escribe tu correo y tu contraseña, y toca <strong>Iniciar sesión</strong>. Solo tienes que hacerlo una vez: después la app te recuerda. Toca el <strong>ojo</strong> en la casilla de la contraseña para ver lo que escribiste. Si te uniste con Google o Facebook, toca ese botón otra vez.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/02-log-in.png" alt="La pantalla que ves cuando vuelves." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>La pantalla que ves cuando vuelves.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>¿Olvidaste tu contraseña?</strong> Toca ¿Olvidaste tu contraseña? justo debajo del botón. Goodlist te envía un enlace para crear una nueva.</div></div>
+      </section>
+      <section class="clause" id="first-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">3</span><span>Añade tu primera tarea</span></h2>
+          <a class="permalink" href="#first-task" aria-label="Enlace a esta sección: Añade tu primera tarea"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Arriba de la página dice <strong>Modo individual</strong>. Solo significa que lo usas por tu cuenta. La lista está vacía porque aún no has puesto nada.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/03-solo-empty.png" alt="Una lista vacía. No pasa nada malo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Una lista vacía. No pasa nada malo.</figcaption>
+        </figure>
+        <p>Abajo hay una casilla blanca larga que dice Quiero...</p>
+        <ul>
+            <li>Toca esa casilla. Aparece el teclado.</li>
+            <li>Escribe lo que quieres hacer. Lo que sea.</li>
+            <li>Toca la <strong>flecha verde redonda</strong> junto a la casilla.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/04-first-task.png" alt="Escribe y luego toca la flecha." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Escribe y luego toca la flecha.</figcaption>
+        </figure>
+        <p>Eso es todo. La casilla se vacía sola para que escribas la siguiente enseguida. Añade todas las que quieras.</p>
+      </section>
+      <section class="clause" id="speak-a-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">4</span><span>Dilo en vez de escribirlo</span></h2>
+          <a class="permalink" href="#speak-a-task" aria-label="Enlace a esta sección: Dilo en vez de escribirlo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EYqIwY6il4c"><span class="icon" aria-hidden="true">&#61886;</span><span>Dilo en vez de escribirlo · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Junto a la casilla de texto hay un <strong>micrófono</strong>. Tócalo y di la tarea en voz alta, en vez de escribirla.</p>
+          <ul>
+            <li>Toca el <strong>micrófono</strong>. La primera vez, tu teléfono pregunta si Goodlist puede usarlo: toca <strong>Permitir</strong>.</li>
+            <li>Di lo que quieres hacer, en tu idioma. <strong>«Comprar leche.»</strong></li>
+            <li>Un panel te muestra las palabras que oyó, para que las revises.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/18-voice.png" alt="Toca el micrófono y habla." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Toca el micrófono y habla.</figcaption>
+        </figure>
+          <p>También entiende algunas órdenes, si las dices en inglés:</p>
+          <ul>
+            <li><strong>“Add call the vet on Friday”</strong>: crea una tarea para ese día.</li>
+            <li><strong>“Remind me to take out the bins at 8pm”</strong>: crea una tarea con la alarma ya activada, para que tu teléfono suene a esa hora.</li>
+            <li><strong>“Finish the laundry”</strong>: la marca como hecha por ti.</li>
+            <li><strong>“Undo”</strong>: devuelve lo último que marcaste.</li>
+            <li><strong>“Delete the milk one”</strong>: te pregunta primero y luego la elimina.</li>
+            <li><strong>“Open history”</strong>: va a otra página.</li>
+            <li><strong>“Ask Alex to pick up the kids”</strong>: cuando ya tengas un grupo (Parte 2).</li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>¿Dijiste algo que no está en esa lista, o lo dijiste en otro idioma? Las palabras simplemente van a la casilla de texto, para que las leas, corrijas lo que haga falta y toques la flecha. <strong>No se guarda nada hasta que estés conforme</strong>.</div></div>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>No se graba nada.</strong> Tu propio teléfono convierte tu voz en palabras. Goodlist solo recibe las palabras, nunca el sonido, y el micrófono solo está encendido mientras ese panel está abierto.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="drive-mode">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">5</span><span>Añade tareas mientras conduces</span></h2>
+          <a class="permalink" href="#drive-mode" aria-label="Enlace a esta sección: Añade tareas mientras conduces"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=2mD0mdKilmo"><span class="icon" aria-hidden="true">&#61886;</span><span>Modo Conducción: añade tareas sin manos · 30 s · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>No apartes la vista de la carretera.</strong> Borrar, y todo lo que requiera elegir, espera a que hayas aparcado.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p><strong>El modo Conducción</strong> te permite añadir una tarea sin tocar el teléfono. Prepáralo antes de conducir, con el teléfono en un soporte.</p>
+          <ul>
+            <li>Toca el <strong>coche</strong> arriba de tus tareas (o Ajustes → Manos libres → Modo Conducción) y luego <strong>Empezar a escuchar</strong>.</li>
+            <li>Di <strong>«Hey Goodlist»</strong> y tu tarea: <strong>«Hey Goodlist, comprar leche mañana a las 5».</strong></li>
+            <li>Un sonido corto te avisa de que se añadió, así que no hace falta mirar. Puedes deshacerlo desde la pantalla.</li>
+            <li>Para terminar, toca <strong>Salir del modo Conducción</strong> o di <strong>«Hey Goodlist, para».</strong></li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Con Google Maps (Android):</strong> cambia al mapa y un pequeño botón redondo de Goodlist flota encima. Tócalo, di tu tarea y el mapa vuelve enseguida. La primera vez, Goodlist te pide permitir «Mostrar sobre otras apps».</div></div>
+        </details>
+      </section>
+      <section class="clause" id="your-list">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">6</span><span>Mira tu lista</span></h2>
+          <a class="permalink" href="#your-list" aria-label="Enlace a esta sección: Mira tu lista"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=lenblACPa7M"><span class="icon" aria-hidden="true">&#61886;</span><span>Tu lista · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Cada tarea está en su propia tarjetita blanca.</p>
+          <ul>
+            <li>El <strong>círculo vacío</strong> de la izquierda significa que aún no está hecha.</li>
+            <li>El texto gris pequeño de abajo te dice cosas extra, como una fecha límite.</li>
+            <li>Una tarea tachada es una que ya terminaste.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/05-my-list.png" alt="Cuatro tareas. La de abajo está hecha." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Cuatro tareas. La de abajo está hecha.</figcaption>
+        </figure>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Para subir o bajar una tarea:</strong> mantén el dedo sobre ella y deslízala adonde quieras. Suelta. Pon las importantes arriba.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="tick-off">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">7</span><span>Marca algo como hecho</span></h2>
+          <a class="permalink" href="#tick-off" aria-label="Enlace a esta sección: Marca algo como hecho"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Hay dos maneras de terminar una tarea, y las dos hacen exactamente lo mismo:</p>
+        <ul>
+            <li><strong>Toca el círculo</strong> a la izquierda de la tarea, o</li>
+            <li><strong>desliza la tarea hacia la izquierda o la derecha</strong> con el dedo. Aparece detrás un ✓ Hecha verde.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/06-swipe-done.png" alt="Al deslizar a la derecha aparece ✓ Hecha." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Al deslizar a la derecha aparece ✓ Hecha.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>¿Marcaste la que no era?</strong> Toca el círculo otra vez. Vuelve enseguida.</div></div>
+      </section>
+      <section class="clause" id="change-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">8</span><span>Cambia una tarea</span></h2>
+          <a class="permalink" href="#change-task" aria-label="Enlace a esta sección: Cambia una tarea"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=bck0wnSmDZE"><span class="icon" aria-hidden="true">&#61886;</span><span>Alarmas que suenan hasta que respondes · 30 s · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=tCacOAAd0rM"><span class="icon" aria-hidden="true">&#61886;</span><span>Tareas que se repiten · 30 s · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=5LzRav1OW4U"><span class="icon" aria-hidden="true">&#61886;</span><span>Alarmas a tu manera · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Toca las <strong>palabras</strong> de una tarea, no el círculo, para abrirla. Ahí puedes añadir una nota, una fecha límite, activar una alarma y tocar Guardar.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/07-task-details.png" alt="Las notas y las fechas límite son opcionales." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Las notas y las fechas límite son opcionales.</figcaption>
+        </figure>
+          <p><strong>Alarma</strong> solo aparece cuando la tarea tiene fecha límite: hace sonar tu teléfono a esa hora exacta, además de mostrar la tarea en el calendario. Está apagada a menos que la actives.</p>
+          <p>Una alarma sigue sonando hasta que respondes: toca <strong>Detener alarma</strong>, <strong>Posponer</strong> o <strong>Marcar como hecha</strong>. Con Goodlist abierto suena en pantalla; con la app cerrada vuelve a sonar cada 5 minutos hasta que respondas, como una sola notificación y no un montón. Cerrada, deja avisos preparados: unas 2½ horas en iPhone y 12 en Android; si abres Goodlist mientras suena, sigue sonando sin límite de tiempo hasta que toques Marcar como hecha, Tomado, Posponer o Detener alarma. Los recordatorios de medicinas suenan igual, con <strong>Tomado</strong> en lugar de Marcar como hecha.</p>
+          <p>Posponer espera 10 minutos por defecto. Para cambiarlo, abre <strong>Ajustes</strong> y elige <strong>Posponer</strong>: 5, 10, 15 o 30 minutos, para las alarmas de tareas y los recordatorios de medicinas por igual. Se aplica a la siguiente vez que pospongas.</p>
+          <p>Los recordatorios de medicamentos y las alarmas de tareas suenan distinto, para que sepas cuál toca sin mirar. Para cambiarlos, abre <strong>Ajustes</strong> y elige <strong>Sonidos de alarma</strong>: Pitidos, Carillón, Campana o Ascendente. Al elegir uno, se reproducen unos segundos. Hasta que los cambies, los medicamentos suenan con Pitidos y las tareas con Carillón. Con Premium, elige De tu teléfono… para que suene cualquier sonido de alarma de tu teléfono, o añade el tuyo.</p>
+          <p>¿Necesitas silencio un rato? En <strong>Ajustes</strong>, activa el <strong>Modo silencio</strong> y elige cuánto tiempo: hasta que lo desactives, 1 u 8 horas, hasta mañana por la mañana o hasta una hora que elijas. Mientras está activado, las alarmas y los recordatorios de medicinas de este teléfono siguen apareciendo como notificación, pero sin sonido, y no suenan después. Tareas, Medicinas y Calendario muestran un aviso de que el modo silencio está activado, con un botón para desactivarlo.</p>
+          <p><strong>Repetir</strong> también aparece cuando la tarea tiene fecha límite. Elige <strong>Todos los días</strong>, <strong>Cada semana</strong>, <strong>Cada 2 semanas</strong>, <strong>Cada mes</strong> en la misma fecha o el mismo día de la semana (como el segundo domingo), <strong>Elegir días de la semana</strong> y toca los días que quieras, o <strong>Elegir un día de cada mes</strong>: una fecha como el 15, o un día como el último viernes. Las siguientes aparecen en el calendario; en tu lista ves la de hoy, o solo la próxima. Con Premium, una solicitud que hiciste también puede repetirse: cada una va a la misma persona del grupo.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Cambiar una tarea que se repite.</strong> Lo que cambies en una solo cambia esa, y <strong>Eliminar solo esta</strong> quita solo ese día. Para cambiar todas las que faltan, toca <strong>Editar serie</strong>. Para terminarla, toca ahí <strong>Dejar de repetir</strong>: la de hoy y lo que ya hiciste se quedan.</div></div>
+          <p><strong>Marcar como completada</strong> es lo mismo que tocar el círculo. <strong>Eliminar tarea</strong> la pasa a Tareas completadas, donde puedes recuperarla.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Nada se pierde por accidente</strong>: si sales con cambios sin guardar, primero te pregunta. Para salir sin cambiar nada, toca Cancelar o la flecha de arriba a la izquierda.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="calendar">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">9</span><span>Míralo todo en un calendario</span></h2>
+          <a class="permalink" href="#calendar" aria-label="Enlace a esta sección: Míralo todo en un calendario"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=veitdAOklX0"><span class="icon" aria-hidden="true">&#61886;</span><span>Tu calendario · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Toca <strong>Calendario</strong> abajo. Cada tarea a la que diste un día aparece en ese día.</p>
+          <ul>
+            <li>Un <strong>punto</strong> debajo de una fecha significa que ese día vence algo.</li>
+            <li>Un <strong>punto rojo</strong> significa que ese día tiene algo sin hacer y que el día ya pasó.</li>
+            <li>El día con un <strong>anillo</strong> alrededor es hoy.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/19-calendar.png" alt="Toca cualquier día para ver lo que tiene." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Toca cualquier día para ver lo que tiene.</figcaption>
+        </figure>
+          <p>Toca un día y sus tareas aparecen debajo, con una casilla para añadir otra a ese mismo día.</p>
+          <p><strong>Para mover una tarea a otro día:</strong> toca el botoncito de calendario de la tarea y luego el día que quieras. Dos toques y ya se movió.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Las tareas a las que nunca diste un día se juntan abajo, bajo <strong>sin fecha</strong>. Toca el botón de calendario de una de ellas para ponerla en un día.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="meds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">10</span><span>Lleva el control de una medicina</span></h2>
+          <a class="permalink" href="#meds" aria-label="Enlace a esta sección: Lleva el control de una medicina"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=x2apQ6px6k4"><span class="icon" aria-hidden="true">&#61886;</span><span>Mira si mamá tomó su pastilla · 30 s · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=NRNzlcMiP74"><span class="icon" aria-hidden="true">&#61886;</span><span>Recordatorios de medicinas · 30 s · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div>Goodlist es un recordatorio y un registro, no un consejo médico. No revisa dosis ni interacciones, y un recordatorio puede no llegar, por ejemplo si las notificaciones están desactivadas o el teléfono está apagado. Sigue siempre a tu médico o farmacéutico.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Toca <strong>Medicinas</strong> abajo. Antes de tu primera medicina todavía no hay botón Medicinas: ve a <strong>Ajustes</strong> y luego a <strong>Abrir medicinas</strong>. Añade una medicina, cada cuánto la tomas y a qué hora: Goodlist te avisa en cada dosis y lleva un registro, y desde entonces el botón Medicinas aparece abajo.</p>
+          <ul>
+            <li>Toca el botón <strong>+</strong> y rellena el nombre, la dosis y las horas a las que la tomas.</li>
+            <li>La primera vez que activas un recordatorio, tu teléfono pregunta si Goodlist puede enviar notificaciones: toca <strong>Permitir</strong>, o el recordatorio no podrá llegar.</li>
+            <li>Cuando toca una dosis, toca <strong>Tomado</strong> u <strong>Omitir</strong> directamente en la lista.</li>
+            <li>El recordatorio sigue sonando hasta que tocas <strong>Tomado</strong>, <strong>Posponer</strong> o <strong>Detener alarma</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/20-meds.png" alt="Las dosis de hoy, con Tomado y Omitir a mano." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Las dosis de hoy, con Tomado y Omitir a mano.</figcaption>
+        </figure>
+          <p>Cada medicina muestra cuántas dosis de esta semana tomaste, y el calendario marca cada día pasado como tomado, olvidado u omitido.</p>
+          <p><strong>Que tu familia vea si lo tomaste.</strong> Al añadir o editar una medicina, toca <strong>Compartir con la familia</strong>: Goodlist crea un grupo familiar, comparte la medicina con él y abre la invitación para que se la envíes. Cuando se unan, verán cada dosis de hoy como Tomado, Omitido u Olvidado, sin poder cambiar nada. Si una dosis no se registra en la hora siguiente, reciben un aviso en su teléfono, salvo que desactiven <strong>Avisarme de dosis olvidadas</strong> en su pestaña Medicinas. ¿Ya estás en un grupo? Elígelo en <strong>Quién puede verlo</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>El seguimiento y los recordatorios son gratis.</strong> Compartir una medicina, para que tu familia la vea y reciba avisos, necesita Premium: 30 días de prueba gratis, sin tarjeta, la primera vez que compartes una o tienes un segundo grupo. Premium también añade Registro de medicamentos, al final de la pestaña de medicamentos: cada dosis de los últimos 30 o 90 días en PDF para compartir o imprimir para tu médico o cuidador.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="shopping">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">11</span><span>Hagan juntos la lista de compras</span></h2>
+          <a class="permalink" href="#shopping" aria-label="Enlace a esta sección: Hagan juntos la lista de compras"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=PO3_JwrLc_8"><span class="icon" aria-hidden="true">&#61886;</span><span>Una lista de compras compartida · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Toca <strong>Compras</strong> abajo. Antes de tu primera lista todavía no hay botón de Compras: ve a <strong>Ajustes</strong>, luego <strong>Abrir listas de compras</strong>, y toca <strong>Empezar una lista de compras</strong>. Si estás en un grupo, la lista se comparte con él enseguida, así todos en casa pueden añadir cosas.</p>
+          <ul>
+            <li>Escribe lo que necesitas en el cuadro de abajo, o toca el micrófono y dilo. También puedes poner varios a la vez: <strong>leche, huevos, pan</strong>. Pon un número delante para la cantidad: <strong>2 leche</strong>.</li>
+            <li>En la tienda, toca un artículo para marcarlo. Baja a <strong>En el carrito</strong>. Toca <strong>Vaciar</strong> al terminar; <strong>Deshacer</strong> lo devuelve todo.</li>
+            <li>Lo que compras a menudo aparece justo encima del cuadro. Toca uno para añadirlo otra vez.</li>
+            <li>Desliza un artículo para eliminarlo, o toca <strong>⋯</strong> para cambiar la cantidad, añadir una nota o eliminarlo.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/21-shopping.png" alt="Una lista para toda la casa, que se marca en la tienda." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Una lista para toda la casa, que se marca en la tienda.</figcaption>
+        </figure>
+          <p><strong>Todos ven la misma lista.</strong> Cuando alguien de tu grupo añade o marca algo, también cambia en tu teléfono. Toca el nombre de la lista para cambiar de lista, y el lápiz para renombrarla, compartirla con otro grupo o dejarla solo para ti.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Una lista de compras es gratis, compartida o no.</strong> Premium añade más listas (una por tienda), orden por pasillo y <strong>Voy a la tienda</strong>, que avisa a tu grupo de que vas de camino para que añadan lo que necesitan. El Premium del dueño de la lista cubre a todos con quienes está compartida.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="history">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">12</span><span>Encuentra lo que terminaste</span></h2>
+          <a class="permalink" href="#history" aria-label="Enlace a esta sección: Encuentra lo que terminaste"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=kIBuJt1ZNTo"><span class="icon" aria-hidden="true">&#61886;</span><span>Encuentra lo que terminaste · 30 s · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>Eliminar todo</strong> vacía todo el historial de una vez. Te pregunta primero, porque no se puede deshacer.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Toca <strong>Ajustes</strong> abajo y luego <strong>Tareas completadas</strong>. Todo lo que terminaste o eliminaste está aquí, lo más reciente primero, con el día y la hora en que lo hiciste.</p>
+          <ul>
+            <li>↺ devuelve una tarea a tu lista.</li>
+            <li>🗑 la quita para siempre.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/08-history.png" alt="Tareas terminadas, las más recientes arriba." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Tareas terminadas, las más recientes arriba.</figcaption>
+        </figure>
+        </details>
+      </section>
+      <section class="clause" id="group-page">
+        <p class="part-heading">Parte 2 — Tú y otras personas</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">13</span><span>Abre la página Grupo</span></h2>
+          <a class="permalink" href="#group-page" aria-label="Enlace a esta sección: Abre la página Grupo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Todo lo anterior sigue funcionando igual. Esta parte solo añade cosas. Un grupo es un pequeño conjunto de personas, tu familia o un equipo pequeño, que pueden pedirse cosas entre sí.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Tu propia lista sigue siendo privada.</strong> Nadie más del grupo puede verla nunca. Lo único que ven los demás es lo que tú les pides expresamente.</div></div>
+        <p>Toca <strong>Modo individual</strong> arriba de tu lista de tareas (o <strong>Grupo</strong> abajo, cuando ya estés en un grupo). Solo necesitas uno de los dos botones:</p>
+        <ul>
+            <li><strong>Crear un grupo</strong>: eres el primero. Elige esto si lo estás configurando tú.</li>
+            <li><strong>Unirse a un grupo</strong>: alguien ya creó uno y te dio un código.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/09-group-solo.png" alt="Antes de tener un grupo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Antes de tener un grupo.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="make-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">14</span><span>Crea tu grupo</span></h2>
+          <a class="permalink" href="#make-group" aria-label="Enlace a esta sección: Crea tu grupo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=8YSCJkmb6EA"><span class="icon" aria-hidden="true">&#61886;</span><span>Crea tu grupo · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <ul>
+            <li><strong>Ponle un nombre.</strong> El que tú reconozcas.</li>
+            <li><strong>¿Familia o Equipo?</strong> Elige uno. Solo cambia las palabras de la lista siguiente.</li>
+            <li><strong>Tu rol.</strong> Una Familia ofrece Padre, Madre, Tutor, Hijo/a y Otro. Un Equipo ofrece Líder y Miembro.</li>
+            <li>Toca <strong>Crear</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/10-create-group.png" alt="Cuatro cosas, de arriba abajo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Cuatro cosas, de arriba abajo.</figcaption>
+        </figure>
+          <p>El grupo ya existe, y ahora mismo eres el único en él.</p>
+        </details>
+      </section>
+      <section class="clause" id="invite-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">15</span><span>Reparte tu código</span></h2>
+          <a class="permalink" href="#invite-code" aria-label="Enlace a esta sección: Reparte tu código"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Tu grupo ahora tiene un <strong>código</strong>: ocho letras y números. Así se une alguien, y nadie puede entrar sin él.</p>
+        <p>Toca <strong>Compartir</strong> para enviarlo por mensaje o correo. El mensaje incluye un enlace que abre Goodlist en el lugar indicado: la app en su teléfono (o su página en Google Play o el App Store, si aún no la tiene) o la web en un ordenador. Leer el código en voz alta funciona igual de bien.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/11-invite-code.png" alt="El código de invitación de tu grupo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>El código de invitación de tu grupo.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Un código nunca usa un cero, una letra O, un uno ni una letra I. Es a propósito, para que nadie los confunda.</div></div>
+      </section>
+      <section class="clause" id="join-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">16</span><span>Escriben el código</span></h2>
+          <a class="permalink" href="#join-code" aria-label="Enlace a esta sección: Escriben el código"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Los dos pasos siguientes pasan en el teléfono de la otra persona, no en el tuyo.</p>
+        <p>Si abre tu enlace, el código se completa solo cuando tenga su cuenta. Si no, instala Goodlist, crea su propia cuenta y luego toca <strong>Grupo</strong> y <strong>Unirse a un grupo</strong>. Escribe el código que le diste y toca Continuar.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/12-join-code.png" alt="En su teléfono, no en el tuyo." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>En su teléfono, no en el tuyo.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="join-role">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">17</span><span>Eligen quiénes son</span></h2>
+          <a class="permalink" href="#join-role" aria-label="Enlace a esta sección: Eligen quiénes son"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>La app le muestra el nombre del grupo para que sepa que es el correcto. Elige su propio rol y toca <strong>Unirse</strong>.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/13-join-role.png" alt="Cada persona elige su propio rol." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Cada persona elige su propio rol.</figcaption>
+        </figure>
+        <p>Ahora están en un grupo juntos, y cada uno verá el nombre del otro en la página Grupo.</p>
+      </section>
+      <section class="clause" id="two-tabs">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">18</span><span>Tu lista ahora tiene dos partes</span></h2>
+          <a class="permalink" href="#two-tabs" aria-label="Enlace a esta sección: Tu lista ahora tiene dos partes"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Vuelve a <strong>Tareas</strong>. Ahora hay dos palabras arriba.</p>
+        <ul>
+            <li><strong>Personales</strong>: tu propia lista, exactamente como antes. Sigue siendo privada y solo tuya.</li>
+            <li><strong>Solicitadas</strong>: las cosas que tú y tu grupo se han pedido.</li>
+          </ul>
+        <p>El nombre de arriba del todo también cambió: en vez de Modo individual ahora muestra el nombre de tu grupo.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/14-requested-tab.png" alt="La misma casilla de texto, con otras palabras." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>La misma casilla de texto, con otras palabras.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="ask-someone">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">19</span><span>Pide a alguien que haga algo</span></h2>
+          <a class="permalink" href="#ask-someone" aria-label="Enlace a esta sección: Pide a alguien que haga algo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=s_j8GbrABfA"><span class="icon" aria-hidden="true">&#61886;</span><span>Envía a tu familia una lista de tareas · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Toca <strong>Solicitadas</strong>, escribe lo que quieres que haga y toca la flecha verde.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/15-request-sent.png" alt="«Para Alex» significa que se lo pediste a Alex." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>«Para Alex» significa que se lo pediste a Alex.</figcaption>
+        </figure>
+          <p>Tócala para añadir una nota o una fecha límite, igual que antes. ¿Cambiaste de idea? Ábrela y toca <strong>Cancelar solicitud</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>¿Hay más de una persona en tu grupo?</strong> Aparece una fila de nombres encima de la casilla de texto. Toca primero un nombre y luego escribe: así la app sabe a quién te refieres.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="what-they-see">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">20</span><span>Lo que ve la otra persona</span></h2>
+          <a class="permalink" href="#what-they-see" aria-label="Enlace a esta sección: Lo que ve la otra persona"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>En el teléfono de la otra persona, la misma tarea se ve así:</p>
+        <ul>
+            <li>Aparece un <strong>número rojo</strong> en el botón Tareas: cuántas solicitudes nuevas tiene. Desaparece cuando las mira.</li>
+            <li>La tarea dice <strong>De</strong> y tu nombre, para que sepa quién la pidió.</li>
+            <li>Marca el círculo cuando está hecha.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/16-their-inbox.png" alt="Un 2 rojo, y de quién viene." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Un 2 rojo, y de quién viene.</figcaption>
+        </figure>
+        <p>En cuanto la marca, sale de tu lista Solicitadas y pasa al historial de los dos. No tienes que actualizar nada.</p>
+      </section>
+      <section class="clause" id="nice-to-know">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Bueno saberlo</span></h2>
+          <a class="permalink" href="#nice-to-know" aria-label="Enlace a esta sección: Bueno saberlo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c8MUmjd2uz0"><span class="icon" aria-hidden="true">&#61886;</span><span>Funciona sin conexión · 30 s · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=WZykmM9_vFA"><span class="icon" aria-hidden="true">&#61886;</span><span>Temas e idiomas · 30 s · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=vXxS_p-aVgk"><span class="icon" aria-hidden="true">&#61886;</span><span>El widget de inicio · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Nada de esto es imprescindible. Está aquí para cuando lo quieras.</p>
+          <ul>
+            <li><strong>Nombre visible</strong> es lo que ven los demás de tu grupo. Cámbialo en Ajustes y toca Guardar.</li>
+            <li><strong>Tema</strong> cambia los colores, las formas y la tipografía de toda la app: hay treinta y dos, cada uno con una pequeña mascota animada, y tres vienen con Premium. Tócalo en Ajustes para verlos todos juntos y elige el que más te guste.</li>
+            <li><strong>Idioma</strong> sigue al de tu teléfono a menos que elijas uno de los doce. El árabe se escribe de derecha a izquierda, así que al elegirlo la app se reinicia una vez para dar la vuelta a todas las pantallas.</li>
+            <li><strong>El interruptor de privacidad</strong> decide si tu país cuenta en las cifras de «dónde se usa Goodlist». Usa la zona horaria de tu teléfono, nunca tu ubicación real.</li>
+            <li><strong>Premium</strong> muestra tu plan. Tócalo para cambiar de plan: el mensual puede pasar a anual o De por vida, y el anual a De por vida. De por vida nunca se renueva ni termina, pero si pagabas mensual o anual, cancélalo en Google Play o en el App Store, donde te suscribiste, para que deje de renovarse. Si te regalaron Premium, aparece aquí como cualquier otro plan, y un regalo por tiempo limitado simplemente termina solo. Premium además suma listas inteligentes en Tareas, un aviso antes de las alarmas (Avísame antes), Mis estadísticas y tres temas extra; todo lo que era gratis sigue siéndolo. También añade tareas repetidas para un grupo, botones Hecho y Tomada en el widget, un registro de medicamentos y sonidos de alarma de tu teléfono.</li>
+            <li><strong>Un widget en la pantalla de inicio</strong> (Android). Mantén pulsado un espacio vacío de la pantalla de inicio, toca Widgets, busca Goodlist y arrastra su widget a la pantalla. Muestra lo que vence hoy y las medicinas de hoy. Toca una tarea para abrirla. Con Premium, cada fila tiene también un botón Hecho o Tomada que funciona sin abrir Goodlist.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/17-settings.png" alt="Ajustes: tu nombre, colores, privacidad." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Ajustes: tu nombre, colores, privacidad.</figcaption>
+        </figure>
+          <ul>
+            <li><strong>¿Una versión nueva?</strong> En iPhone, cuando hay una versión más reciente de Goodlist en el App Store, un mensaje ofrece <strong>Actualizar</strong> y Ajustes → Ayuda muestra <strong>Actualización disponible</strong>. Los dos abren el App Store. En Android, Google Play ofrece la actualización dentro de la app y luego <strong>Reiniciar</strong> cuando está lista.</li>
+            <li><strong>¿Te gusta Goodlist?</strong> Ajustes tiene un enlace <strong>Valorar Goodlist</strong> que te lleva a su página en Google Play o el App Store. Una valoración ahí ayuda a que otros lo encuentren.</li>
+            <li><strong>Recomiéndalo, o úsalo en un ordenador.</strong> En el móvil, Ajustes tiene <strong>Recomendar a un amigo</strong>, que envía a alguien un enlace a Goodlist, y <strong>Usar Goodlist en la web</strong>, que abre la misma app en un navegador: inicia sesión ahí en un ordenador para ver tus listas.</li>
+            <li><strong>¿Sin internet? Sigue adelante.</strong> Añade tareas y márcalas como siempre. Un mensajito dice que estás sin conexión, y todo se guarda cuando vuelve la señal.</li>
+            <li><strong>Dos grupos, no más.</strong> Un grupo familiar y un equipo de trabajo, pero ese es el límite.</li>
+            <li><strong>Quién puede eliminar qué.</strong> Solo quien creó una tarea puede eliminarla. Si alguien te pidió algo, puedes terminarlo o desmarcarlo, pero no tirarlo: es suyo.</li>
+            <li><strong>Quién manda en un grupo.</strong> Quien lo creó. Esa persona puede cambiarle el nombre, quitar a alguien o pasar el puesto con Hacer propietario. Los demás simplemente pueden salir.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-smart-lists">
+        <p class="part-heading">Goodlist Premium</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Listas inteligentes</span></h2>
+          <a class="permalink" href="#premium-smart-lists" aria-label="Enlace a esta sección: Premium: Listas inteligentes"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=gxI-4A3CMH0"><span class="icon" aria-hidden="true">&#61886;</span><span>Listas inteligentes · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Las listas inteligentes ordenan tus tareas por ti, para que veas un tipo cada vez.</p>
+          <ul>
+            <li>En Tareas, toca una lista en la fila de arriba: Atrasadas, Próximos 7 días, Con alarma o Sin fecha.</li>
+            <li>Toca Todas para volver a ver todas las tareas.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-remind-before">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Avísame antes</span></h2>
+          <a class="permalink" href="#premium-remind-before" aria-label="Enlace a esta sección: Premium: Avísame antes"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=oNOWbQutzXg"><span class="icon" aria-hidden="true">&#61886;</span><span>Un aviso antes de la alarma · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Un aviso suave antes de que suene la alarma de una tarea, para que tengas tiempo de prepararte.</p>
+          <ul>
+            <li>Abre Ajustes y busca Avísame antes, en la sección Alarmas.</li>
+            <li>Elige 10 minutos, 1 hora o 1 día antes. Sirve para todas las tareas con alarma. Elige Desactivado para quitarlo.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-my-stats">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Mis estadísticas</span></h2>
+          <a class="permalink" href="#premium-my-stats" aria-label="Enlace a esta sección: Premium: Mis estadísticas"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=HftUM09YhJI"><span class="icon" aria-hidden="true">&#61886;</span><span>Mis estadísticas · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Mis estadísticas muestra cómo vas: tareas hechas cada semana, tu racha de días, cuántas terminas a tiempo y tu mejor día.</p>
+          <ul>
+            <li>Abre Ajustes y toca Mis estadísticas, en la sección Ayuda. Tareas completadas también tiene un enlace.</li>
+            <li>Solo cuentan las tareas que terminaste tú, y los números se calculan en tu teléfono.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-themes">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Temas extra</span></h2>
+          <a class="permalink" href="#premium-themes" aria-label="Enlace a esta sección: Premium: Temas extra"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=RZdurhUlnTE"><span class="icon" aria-hidden="true">&#61886;</span><span>Tres temas extra · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Premium trae tres temas extra: Océano de medianoche, Cítrico al atardecer y Cuarzo rosa.</p>
+          <ul>
+            <li>Abre Ajustes y toca Tema.</li>
+            <li>Toca uno de los tres para usarlo. Puedes cambiar a cualquier otro tema cuando quieras.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-repeat-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Tareas repetidas para el grupo</span></h2>
+          <a class="permalink" href="#premium-repeat-group" aria-label="Enlace a esta sección: Premium: Tareas repetidas para el grupo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=mlezZje6VvE"><span class="icon" aria-hidden="true">&#61886;</span><span>Tareas que se repiten para tu grupo · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Pide a alguien de tu grupo que haga algo una y otra vez, como «sacar la basura cada martes», pidiéndolo solo una vez.</p>
+          <ul>
+            <li>Haz una petición como siempre: elige a la persona y ponle una fecha.</li>
+            <li>Toca Repetir y elige cada cuánto. Cada una va a la misma persona, en el mismo grupo. Solo quien pide necesita Premium.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-widget-buttons">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Hecho y Tomado en el widget (Android)</span></h2>
+          <a class="permalink" href="#premium-widget-buttons" aria-label="Enlace a esta sección: Premium: Hecho y Tomado en el widget (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=sPf7oBnRywk"><span class="icon" aria-hidden="true">&#61886;</span><span>Hecho y Tomada en el widget · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Cada fila del widget de Goodlist en tu pantalla de inicio tiene su propio botón, para marcar cosas sin abrir la app.</p>
+          <ul>
+            <li>Primero añade el widget: mantén pulsado un espacio vacío de la pantalla de inicio, toca Widgets, busca Goodlist y arrástralo a la pantalla.</li>
+            <li>Toca Hecho junto a una tarea, o Tomado junto a una medicina. Se guarda al momento.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-med-record">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Registro de medicamentos</span></h2>
+          <a class="permalink" href="#premium-med-record" aria-label="Enlace a esta sección: Premium: Registro de medicamentos"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=T0fzJuynn8Y"><span class="icon" aria-hidden="true">&#61886;</span><span>Un registro de medicamentos para el médico · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Un registro claro de cada dosis, tomada, omitida u olvidada, para compartir con tu médico o cuidador.</p>
+          <ul>
+            <li>Abre la pestaña Medicinas, baja hasta el final y toca Registro de medicamentos.</li>
+            <li>Elige los últimos 30 o 90 días y toca Compartir en PDF o Imprimir. Se hace en tu teléfono y no se envía nada hasta que tú elijas adónde.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-reminders-import">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Importar de Recordatorios (iPhone)</span></h2>
+          <a class="permalink" href="#premium-reminders-import" aria-label="Enlace a esta sección: Premium: Importar de Recordatorios (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Copia a Goodlist, como tareas tuyas, los recordatorios que aún tienes pendientes en Recordatorios de Apple.</p>
+        <ul>
+            <li>Abre Ajustes y busca Importar de Recordatorios.</li>
+            <li>Elige las listas que quieres traer. Después eliges los recordatorios.</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-custom-sounds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Tus propios sonidos de alarma (Android)</span></h2>
+          <a class="permalink" href="#premium-custom-sounds" aria-label="Enlace a esta sección: Premium: Tus propios sonidos de alarma (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c6MRKw97zgc"><span class="icon" aria-hidden="true">&#61886;</span><span>Tus propios sonidos de alarma · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Usa cualquier sonido de tu teléfono para las alarmas y los recordatorios de medicinas.</p>
+          <ul>
+            <li>Abre Ajustes y busca Sonidos de alarma.</li>
+            <li>Toca De tu teléfono… y elige un sonido. Las medicinas y las tareas pueden tener cada una el suyo.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-shopping-lists">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Más listas de compras</span></h2>
+          <a class="permalink" href="#premium-shopping-lists" aria-label="Enlace a esta sección: Premium: Más listas de compras"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=o2uowFu9EWo"><span class="icon" aria-hidden="true">&#61886;</span><span>Una lista de compras por tienda · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Ten una lista para cada tienda —el súper, la farmacia, la ferretería—, cada una compartida con un grupo o solo para ti.</p>
+          <ul>
+            <li>Toca el nombre de la lista arriba en Compras y luego Nueva lista.</li>
+            <li>Tu primera lista siempre es gratis. Si Premium termina, las demás se pueden seguir leyendo, y puedes eliminarlas.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-aisle-sort">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Ordenar por pasillo</span></h2>
+          <a class="permalink" href="#premium-aisle-sort" aria-label="Enlace a esta sección: Premium: Ordenar por pasillo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=6lo0055Tsyc"><span class="icon" aria-hidden="true">&#61886;</span><span>Ordenar por pasillo · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Los artículos se agrupan por pasillo —frutas y verduras, lácteos, congelados…— en el orden en que recorres la tienda.</p>
+          <ul>
+            <li>Toca Por pasillo bajo el nombre de la lista para activarlo o desactivarlo.</li>
+            <li>¿Algo en el pasillo equivocado? Toca ⋯ y elige el correcto. La lista lo recuerda, para todos los que la usan.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-siri-tasks">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Añade tareas con Siri (iPhone)</span></h2>
+          <a class="permalink" href="#premium-siri-tasks" aria-label="Enlace a esta sección: Premium: Añade tareas con Siri (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Añade una tarea sin abrir Goodlist: pídeselo a Siri y quedará en tus tareas.</p>
+        <ul>
+            <li>Dile a Siri «Añadir una tarea en Goodlist». Siri te preguntará cuál es la tarea. Dila en una palabra o una frase y se añadirá a tus tareas.</li>
+            <li>Abre Ajustes y busca Siri para ver todas las frases, o crea la tuya propia en la app Atajos.</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-second-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Un segundo grupo</span></h2>
+          <a class="permalink" href="#premium-second-group" aria-label="Enlace a esta sección: Premium: Un segundo grupo"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=Bee04IwUK5M"><span class="icon" aria-hidden="true">&#61886;</span><span>Un segundo grupo · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Ten dos grupos, por ejemplo uno para la familia y otro para un equipo.</p>
+          <ul>
+            <li>Abre la pestaña Grupo y toca Crear un grupo.</li>
+            <li>Ponle un nombre y comparte su código de invitación con las personas que quieras en él.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-editable">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Grupos siempre editables</span></h2>
+          <a class="permalink" href="#premium-editable" aria-label="Enlace a esta sección: Premium: Grupos siempre editables"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=YuJ2acJKneo"><span class="icon" aria-hidden="true">&#61886;</span><span>Grupos que siguen editables · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Con Premium, cada grupo tuyo sigue siendo totalmente editable: todos pueden pedirse cosas, y tú puedes cambiarle el nombre y añadir miembros.</p>
+          <ul>
+            <li>Tu primer grupo siempre es editable, con o sin Premium.</li>
+            <li>Si Premium termina y tienes un segundo grupo, ese grupo pasa a solo lectura: todos siguen viéndolo todo, pero nada puede cambiar hasta que vuelvas a suscribirte.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-grow-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Grupos más grandes</span></h2>
+          <a class="permalink" href="#premium-grow-group" aria-label="Enlace a esta sección: Premium: Grupos más grandes"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=IxU0oqX94D4"><span class="icon" aria-hidden="true">&#61886;</span><span>Grupos más grandes · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Con el plan gratuito, un grupo puede tener 5 miembros. Con Premium, un grupo tuyo puede crecer hasta 20.</p>
+          <ul>
+            <li>Invita a más gente como siempre: en la pestaña Grupo, comparte el código de invitación de tu grupo.</li>
+            <li>Solo el dueño del grupo necesita Premium.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-share-medicine">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Compartir una medicina</span></h2>
+          <a class="permalink" href="#premium-share-medicine" aria-label="Enlace a esta sección: Premium: Compartir una medicina"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EzZG_tQ0jeU"><span class="icon" aria-hidden="true">&#61886;</span><span>Comparte un medicamento con tu familia · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Deja que tu familia vea si tomaste tu medicina. Ven cada dosis de hoy como Tomado, Omitido u Olvidado, y reciben un aviso si una no se registra en una hora.</p>
+          <ul>
+            <li>Al añadir o editar una medicina, toca Compartir con la familia. Goodlist crea un grupo familiar y abre la invitación para enviársela.</li>
+            <li>¿Ya estás en un grupo? Elígelo en Quién puede verlo. Ven la medicina, pero no pueden cambiar nada.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-store-run">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Voy a la tienda</span></h2>
+          <a class="permalink" href="#premium-store-run" aria-label="Enlace a esta sección: Premium: Voy a la tienda"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=66Fm36MXAmQ"><span class="icon" aria-hidden="true">&#61886;</span><span>“Voy a la tienda” · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Avisa a tu grupo de que vas de camino, para que añadan lo que necesitan antes de que llegues.</p>
+          <ul>
+            <li>En una lista compartida, toca Voy a la tienda. Los demás del grupo reciben una notificación.</li>
+            <li>Sale una vez por lista cada 30 minutos, y cualquiera puede desactivar estos avisos en los ajustes de la lista.</li>
+            <li>Si el dueño de la lista tiene Premium, todos con quienes está compartida pueden usarlo.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-members-never-pay">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Los miembros nunca pagan</span></h2>
+          <a class="permalink" href="#premium-members-never-pay" aria-label="Enlace a esta sección: Premium: Los miembros nunca pagan"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=UttKdTveep0"><span class="icon" aria-hidden="true">&#61886;</span><span>Los miembros nunca pagan · 30 s · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Leer el paso a paso</summary>
+          <p>Premium es por dueño, no por persona: solo quien tiene un grupo lo necesita.</p>
+          <ul>
+            <li>Las personas que invitas se unen gratis. No tienen nada que comprar.</li>
+            <li>Un grupo más grande, un segundo grupo y un grupo editable vienen del Premium del dueño.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="something-wrong">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Si algo sale mal</span></h2>
+          <a class="permalink" href="#something-wrong" aria-label="Enlace a esta sección: Si algo sale mal"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>Dice que el código de invitación no es válido.</strong> Revisa cada carácter y escríbelo otra vez despacio. Un código nunca tiene un cero ni una letra O. Si sigue sin funcionar, pide una copia nueva.</p>
+        <p><strong>Dice que el grupo está lleno.</strong> Un grupo puede tener 5 miembros con el plan gratis, o hasta 20 cuando su propietario tiene Premium. Pide al propietario que haga sitio o que mejore el plan, y prueba el mismo código otra vez.</p>
+        <p><strong>Tocaste un círculo sin querer.</strong> Tócalo otra vez y vuelve. Si ya saliste de la página, ve a Ajustes → Tareas completadas y toca ↺.</p>
+        <p><strong>No ves las tareas de un amigo.</strong> Es correcto: no deberías. Solo ves las cosas que alguien te pidió expresamente.</p>
+        <p><strong>No aparece la pestaña Solicitadas.</strong> Solo aparece cuando estás en un grupo. Ve a Grupo y crea uno o únete a uno.</p>
+        <p><strong>No hay botón de micrófono.</strong> No todos los teléfonos ni todos los navegadores pueden escuchar. Cuando el tuyo no puede, Goodlist oculta el botón en vez de ofrecer uno que no funcionaría; todo lo demás sigue igual, y siempre puedes escribir.</p>
+        <p><strong>Una alarma o un recordatorio de medicina no apareció.</strong> Primero comprueba que el Modo silencio esté desactivado (Ajustes). Luego abre el Calendario: si algo está bloqueando las alarmas, un recuadro arriba lo dice, con un botón para arreglarlo (Permitir alarmas, Permitir alarmas exactas o Abrir ajustes). Goodlist necesita permiso para enviar notificaciones y, en Android, «Alarmas y recordatorios» activado para sonar en el minuto exacto y no unos minutos tarde. Un recordatorio también puede retrasarse si el teléfono estaba apagado o en reposo profundo en ese momento.</p>
+        <p><strong>No puedes eliminar tu cuenta.</strong> Si eres propietario de un grupo que todavía tiene a otras personas, Goodlist no te deja: si no, les quitarías su grupo. Pásalo con Hacer propietario o quita primero a los demás miembros.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Casi nada en Goodlist es permanente. Todo lo que marcas se puede desmarcar, y todo lo que eliminas se puede recuperar desde Tareas completadas.</div></div>
+      </section>
+    </article>
+  </div>
+  <section id="download" tabindex="-1" class="closing page-closing" aria-labelledby="closing-heading"><div class="wrap">
+    <h2 id="closing-heading">¿Quieres probar Goodlist?</h2>
+    <div class="install">
+      <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=es_419&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dguide_page">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-lead">Disponible en</span> <span class="store-name">Google Play</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-lead">Descárgalo en el</span> <span class="store-name">App Store</span></span>
+      </a>
+    </div>
+    <p class="closing-note">¿Tienes dudas con algún paso? Escribe a <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a> y te ayudamos.</p>
+  </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/es/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="Ayuda y aspectos legales">
+        <a href="/goodlist/es/guide/" aria-current="page">Guía</a>
+        <a href="/goodlist/es/legal/privacy/">Privacidad</a>
+        <a href="/goodlist/es/legal/terms/">Términos</a>
+        <a href="/goodlist/es/legal/delete-account/">Eliminar cuenta</a>
+        <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="Idiomas">
+      <a href="/goodlist/guide/" lang="en" hreflang="en">English</a>
+      <a href="/goodlist/zh-hans/guide/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/hi/guide/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/ar/guide/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/guide/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/guide/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/ru/guide/" lang="ru" hreflang="ru">Русский</a>
+      <a href="/goodlist/id/guide/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/guide/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/guide/" lang="ja" hreflang="ja">日本語</a>
+      <a href="/goodlist/fil/guide/" lang="fil" hreflang="fil">Filipino</a>
+    </nav>
+    <p>Goodlist — ¿preguntas? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
+</body>
+</html>

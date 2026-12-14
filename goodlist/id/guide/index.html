@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="id" data-theme="dark" data-ambient="calm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
+<title>Cara menggunakan Goodlist · Goodlist</title>
+<meta name="description" content="Setiap langkah ada gambarnya. Tidak perlu pengalaman. Panduan langkah demi langkah, dengan gambar di setiap langkah.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/id/guide/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/guide/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/guide/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/guide/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/guide/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/guide/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/guide/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/guide/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/guide/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/guide/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/guide/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/guide/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/guide/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/guide/">
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
+    }
+  </script>
+
+<link rel="preload" href="/goodlist/assets/showcase/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
+  </div>
+  <a class="skip" href="#main">Langsung ke konten</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/id/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="Menu utama">
+        <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="/goodlist/id/#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>Tangkapan layar</a>
+          <a href="/goodlist/id/#about"><span class="icon" aria-hidden="true">&#61831;</span>Apa yang bisa dilakukan</a>
+          <a class="nav-explore" href="/goodlist/id/#features"><span class="icon" aria-hidden="true">&#61740;</span>Fitur</a>
+          <a class="nav-pricing" href="/goodlist/id/#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>Harga dan privasi</a>
+          <a href="/goodlist/id/#faq"><span class="icon" aria-hidden="true">&#61826;</span>Pertanyaan umum</a>
+          <a href="/goodlist/id/guide/" aria-current="page"><span class="icon" aria-hidden="true">&#61731;</span>Panduan</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>Gunakan di browser<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Beralih ke mode terang" title="Beralih ke mode terang" data-to-light="Beralih ke mode terang" data-to-dark="Beralih ke mode gelap" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">Dapatkan Goodlist</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="page">
+  <nav class="doc-nav wrap" aria-label="Halaman bantuan dan hukum">
+    <a href="/goodlist/id/guide/" aria-current="page">Panduan</a>
+    <a href="/goodlist/id/legal/privacy/">Privasi</a>
+    <a href="/goodlist/id/legal/terms/">Ketentuan</a>
+    <a href="/goodlist/id/legal/delete-account/">Hapus akun</a>
+    <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+  </nav>
+  <header class="page-hero wrap">
+    <nav class="breadcrumb" aria-label="Jejak navigasi"><ol><li><a href="/goodlist/id/">Beranda</a></li></ol></nav>
+    <h1>Cara menggunakan Goodlist</h1>
+    <p class="page-lede">Setiap langkah ada gambarnya. Tidak perlu pengalaman.</p>
+    <ul class="page-meta"><li><span class="icon" aria-hidden="true">&#61841;</span><span><strong>20</strong> langkah dalam 2 bagian</span></li><li><span class="icon" aria-hidden="true">&#61887;</span><span><strong>33</strong> video singkat</span></li></ul>
+    <div class="page-actions"><a class="button button-primary" href="https://www.youtube.com/watch?v=vKfUx3kBkrI"><span class="icon" aria-hidden="true">&#61887;</span> Tonton tur 90 detik</a>
+      <a class="button button-alt" href="https://www.youtube.com/playlist?list=PLHeYqAGLIV80"><span class="icon" aria-hidden="true">&#61978;</span> Semua tutorial di YouTube</a></div>
+    <p class="hero-note">Videonya dalam bahasa Inggris, dengan teks di layar.</p>
+  </header>
+  <div class="doc-layout wrap">
+    <div class="doc-toc">
+      <details class="toc">
+        <summary><span class="icon" aria-hidden="true">&#61841;</span> Di halaman ini</summary>
+        <nav class="toc-nav" aria-label="Di halaman ini">
+          <ol>
+        <li><span class="toc-group">Bagian 1 — Hanya Anda</span><ol>
+          <li><a href="#create-account"><span class="toc-num">1</span><span>Buat akun Anda</span></a></li>
+          <li><a href="#log-in"><span class="toc-num">2</span><span>Masuk</span></a></li>
+          <li><a href="#first-task"><span class="toc-num">3</span><span>Tambahkan tugas pertama Anda</span></a></li>
+          <li><a href="#speak-a-task"><span class="toc-num">4</span><span>Ucapkan, bukan diketik</span></a></li>
+          <li><a href="#drive-mode"><span class="toc-num">5</span><span>Tambah tugas saat berkendara</span></a></li>
+          <li><a href="#your-list"><span class="toc-num">6</span><span>Lihat daftar Anda</span></a></li>
+          <li><a href="#tick-off"><span class="toc-num">7</span><span>Tandai selesai</span></a></li>
+          <li><a href="#change-task"><span class="toc-num">8</span><span>Ubah tugas</span></a></li>
+          <li><a href="#calendar"><span class="toc-num">9</span><span>Lihat semuanya di kalender</span></a></li>
+          <li><a href="#meds"><span class="toc-num">10</span><span>Catat obat</span></a></li>
+          <li><a href="#shopping"><span class="toc-num">11</span><span>Buat daftar belanja bersama</span></a></li>
+          <li><a href="#history"><span class="toc-num">12</span><span>Temukan yang sudah selesai</span></a></li>
+        </ol></li>
+        <li><span class="toc-group">Bagian 2 — Anda dan orang lain</span><ol>
+          <li><a href="#group-page"><span class="toc-num">13</span><span>Buka halaman Grup</span></a></li>
+          <li><a href="#make-group"><span class="toc-num">14</span><span>Buat grup Anda</span></a></li>
+          <li><a href="#invite-code"><span class="toc-num">15</span><span>Bagikan kode Anda</span></a></li>
+          <li><a href="#join-code"><span class="toc-num">16</span><span>Mereka mengetik kodenya</span></a></li>
+          <li><a href="#join-role"><span class="toc-num">17</span><span>Mereka memilih peran</span></a></li>
+          <li><a href="#two-tabs"><span class="toc-num">18</span><span>Daftar Anda kini punya dua bagian</span></a></li>
+          <li><a href="#ask-someone"><span class="toc-num">19</span><span>Minta seseorang melakukan sesuatu</span></a></li>
+          <li><a href="#what-they-see"><span class="toc-num">20</span><span>Yang mereka lihat</span></a></li>
+        </ol></li>
+        <li><a href="#nice-to-know"><span>Baik untuk diketahui</span></a></li>
+        <li><span class="toc-group">Goodlist Premium</span><ol>
+          <li><a href="#premium-smart-lists"><span>Daftar pintar</span></a></li>
+          <li><a href="#premium-remind-before"><span>Ingatkan sebelumnya</span></a></li>
+          <li><a href="#premium-my-stats"><span>Statistik saya</span></a></li>
+          <li><a href="#premium-themes"><span>Tema tambahan</span></a></li>
+          <li><a href="#premium-repeat-group"><span>Tugas berulang untuk grup</span></a></li>
+          <li><a href="#premium-widget-buttons"><span>Selesai dan Diminum di widget (Android)</span></a></li>
+          <li><a href="#premium-med-record"><span>Catatan obat</span></a></li>
+          <li><a href="#premium-reminders-import"><span>Impor dari Pengingat (iPhone)</span></a></li>
+          <li><a href="#premium-custom-sounds"><span>Suara alarm sendiri (Android)</span></a></li>
+          <li><a href="#premium-shopping-lists"><span>Lebih banyak daftar belanja</span></a></li>
+          <li><a href="#premium-aisle-sort"><span>Urutkan per lorong</span></a></li>
+          <li><a href="#premium-siri-tasks"><span>Tambahkan tugas dengan Siri (iPhone)</span></a></li>
+          <li><a href="#premium-second-group"><span>Grup kedua</span></a></li>
+          <li><a href="#premium-editable"><span>Grup tetap bisa diubah</span></a></li>
+          <li><a href="#premium-grow-group"><span>Grup lebih besar</span></a></li>
+          <li><a href="#premium-share-medicine"><span>Bagikan obat</span></a></li>
+          <li><a href="#premium-store-run"><span>Mau ke toko</span></a></li>
+          <li><a href="#premium-members-never-pay"><span>Anggota tidak pernah bayar</span></a></li>
+        </ol></li>
+        <li><a href="#something-wrong"><span>Jika ada masalah</span></a></li>
+          </ol>
+        </nav>
+      </details>
+    </div>
+    <article class="reading prose">
+      <div class="guide-intro">
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Di setiap gambar, <strong>kotak bertitik merah</strong> menunjukkan dengan tepat di mana harus mengetuk, dan angka merah menunjukkan urutannya. Itu saja triknya — cari kotak merahnya, lalu ketuk.</div></div>
+        <p><strong>Tombol di bagian bawah.</strong> Ketuk salah satunya dan halamannya berganti — hanya itu fungsinya, dan Anda tidak akan merusak apa pun dengan mengetuknya. Obat, Grup, dan Belanja muncul di sana setelah Anda menggunakannya: tambahkan obat, bergabung dengan grup, atau mulai daftar belanja. Dua dari tiga ini muat sekaligus. Sampai saat itu, buka dari Setelan.</p>
+        <ul>
+            <li><strong>Tugas</strong> — daftar hal yang perlu Anda lakukan. Ini halaman utamanya.</li>
+            <li><strong>Kalender</strong> — semua yang punya tanggal, disusun per bulan.</li>
+            <li><strong>Obat</strong> — obat yang perlu diminum, dan kapan.</li>
+            <li><strong>Grup</strong> — orang-orang yang berbagi dengan Anda. Awalnya kosong, dan itu tidak apa-apa.</li>
+            <li><strong>Belanja</strong> — daftar belanja yang bisa Anda bagikan dengan orang serumah.</li>
+            <li><strong>Setelan</strong> — nama Anda, warna, bahasa, keluar akun, dan tempat riwayat sekarang berada.</li>
+          </ul>
+      </div>
+      <section class="clause" id="create-account">
+        <p class="part-heading">Bagian 1 — Hanya Anda</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">1</span><span>Buat akun Anda</span></h2>
+          <a class="permalink" href="#create-account" aria-label="Tautan ke bagian ini: Buat akun Anda"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Anda tidak butuh orang lain untuk memakai Goodlist. Aplikasi ini berfungsi sempurna untuk Anda sendiri.</p>
+        <p>Buka Goodlist. Layar pertama menjelaskan kegunaannya. Ketuk Daftar dengan email, lalu:</p>
+        <ul>
+            <li>Ketik <strong>nama</strong> Anda di kotak pertama. Yang ini boleh dilewati.</li>
+            <li>Ketik <strong>email</strong> Anda di kotak kedua.</li>
+            <li>Buat <strong>sandi</strong> dan ketik. Ketuk ikon mata untuk memeriksa yang Anda ketik. Panjangnya minimal 6 huruf atau angka.</li>
+            <li>Ketuk <strong>Buat akun</strong>.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/01-create-account.png" alt="Ketuk tombol hijau setelah semua kotak terisi." width="1266" height="2532" loading="eager" decoding="async">
+          <figcaption>Ketuk tombol hijau setelah semua kotak terisi.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Jika muncul <strong>Periksa email Anda</strong> — buka email Anda, buka pesan dari Goodlist, lalu ketuk tautan di dalamnya. Setelah itu kembali ke aplikasi.</div></div>
+        <p><strong>Tidak ingin membuat sandi?</strong> Ketuk <strong>Lanjutkan dengan Google</strong> atau <strong>Lanjutkan dengan Facebook</strong>, lalu setujui di halaman yang terbuka. Nama Anda diambil dari sana — Anda bisa mengubahnya nanti di Setelan.</p>
+      </section>
+      <section class="clause" id="log-in">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">2</span><span>Masuk</span></h2>
+          <a class="permalink" href="#log-in" aria-label="Tautan ke bagian ini: Masuk"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Sudah punya akun? Ketik email dan sandi Anda, lalu ketuk <strong>Masuk</strong>. Cukup sekali — setelah itu aplikasi mengingat Anda. Ketuk <strong>ikon mata</strong> di kotak sandi untuk melihat apa yang Anda ketik. Jika Anda mendaftar dengan Google atau Facebook, ketuk lagi tombol tersebut.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/02-log-in.png" alt="Layar yang Anda lihat saat kembali." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Layar yang Anda lihat saat kembali.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Lupa sandi?</strong> Ketuk Lupa sandi? tepat di bawah tombol. Goodlist akan mengirim tautan ke email Anda untuk membuat sandi baru.</div></div>
+      </section>
+      <section class="clause" id="first-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">3</span><span>Tambahkan tugas pertama Anda</span></h2>
+          <a class="permalink" href="#first-task" aria-label="Tautan ke bagian ini: Tambahkan tugas pertama Anda"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Di bagian atas halaman tertulis <strong>Mode sendiri</strong>. Artinya Anda memakainya sendiri saja. Daftarnya kosong karena Anda belum memasukkan apa pun.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/03-solo-empty.png" alt="Daftar kosong. Tidak ada yang salah." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Daftar kosong. Tidak ada yang salah.</figcaption>
+        </figure>
+        <p>Di bagian bawah ada kotak putih panjang bertuliskan Saya ingin...</p>
+        <ul>
+            <li>Ketuk kotak itu. Keyboard akan muncul.</li>
+            <li>Ketik hal yang ingin Anda lakukan. Apa saja.</li>
+            <li>Ketuk <strong>panah hijau bulat</strong> di samping kotak.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/04-first-task.png" alt="Ketik, lalu ketuk panahnya." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Ketik, lalu ketuk panahnya.</figcaption>
+        </figure>
+        <p>Selesai. Kotaknya kosong lagi dengan sendirinya agar Anda bisa langsung mengetik yang berikutnya. Tambahkan sebanyak yang Anda mau.</p>
+      </section>
+      <section class="clause" id="speak-a-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">4</span><span>Ucapkan, bukan diketik</span></h2>
+          <a class="permalink" href="#speak-a-task" aria-label="Tautan ke bagian ini: Ucapkan, bukan diketik"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EYqIwY6il4c"><span class="icon" aria-hidden="true">&#61886;</span><span>Ucapkan, jangan ketik · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Di samping kotak ketik ada <strong>mikrofon</strong>. Ketuk dan ucapkan tugasnya dengan suara, alih-alih mengetiknya.</p>
+          <ul>
+            <li>Ketuk <strong>mikrofon</strong>. Pertama kali, ponsel Anda menanyakan apakah Goodlist boleh menggunakannya — ketuk <strong>Izinkan</strong>.</li>
+            <li>Ucapkan apa yang ingin Anda lakukan, dalam bahasa Anda. <strong>“Beli susu.”</strong></li>
+            <li>Sebuah panel menampilkan kata-kata yang didengarnya, agar Anda bisa memeriksanya.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/18-voice.png" alt="Ketuk mikrofon, lalu bicaralah." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Ketuk mikrofon, lalu bicaralah.</figcaption>
+        </figure>
+          <p>Goodlist juga memahami beberapa perintah, jika diucapkan dalam bahasa Inggris:</p>
+          <ul>
+            <li><strong>“Add call the vet on Friday”</strong> — membuat tugas dengan tenggat hari itu.</li>
+            <li><strong>“Remind me to take out the bins at 8pm”</strong> — membuat tugas dengan alarm yang sudah aktif, agar ponsel Anda berbunyi pada jam itu.</li>
+            <li><strong>“Finish the laundry”</strong> — menandai tugas itu selesai untuk Anda.</li>
+            <li><strong>“Undo”</strong> — mengembalikan tugas terakhir yang Anda tandai.</li>
+            <li><strong>“Delete the milk one”</strong> — bertanya dulu, lalu menghapusnya.</li>
+            <li><strong>“Open history”</strong> — membuka halaman lain.</li>
+            <li><strong>“Ask Alex to pick up the kids”</strong> — setelah Anda punya grup (Bagian 2).</li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Mengucapkan sesuatu yang tidak ada di daftar itu, atau dalam bahasa lain? Kata-katanya langsung masuk ke kotak ketik, sehingga Anda bisa membacanya, memperbaiki yang salah, lalu mengetuk panah. <strong>Tidak ada yang disimpan sampai Anda puas</strong>.</div></div>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Tidak ada yang direkam.</strong> Ponsel Anda sendiri yang mengubah suara menjadi kata-kata. Goodlist hanya menerima kata-katanya — tidak pernah suaranya — dan mikrofon hanya menyala selama panel itu terbuka.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="drive-mode">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">5</span><span>Tambah tugas saat berkendara</span></h2>
+          <a class="permalink" href="#drive-mode" aria-label="Tautan ke bagian ini: Tambah tugas saat berkendara"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=2mD0mdKilmo"><span class="icon" aria-hidden="true">&#61886;</span><span>Mode Berkendara: tambah tugas tanpa tangan · 30 dtk · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>Tetap fokus ke jalan.</strong> Menghapus dan apa pun yang perlu memilih menunggu sampai Anda parkir.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p><strong>Mode Berkendara</strong> menambah tugas tanpa menyentuh ponsel. Siapkan sebelum berkendara, dengan ponsel di dudukan.</p>
+          <ul>
+            <li>Ketuk <strong>mobil</strong> di atas daftar tugas (atau Pengaturan → Tanpa tangan → Mode Berkendara), lalu <strong>Mulai mendengarkan</strong>.</li>
+            <li>Ucapkan <strong>“Hey Goodlist”</strong> dan tugas Anda: <strong>“Hey Goodlist, beli susu besok jam 5.”</strong></li>
+            <li>Bunyi singkat memberi tahu tugas sudah ditambahkan, jadi tidak perlu melihat. Anda bisa mengurungkannya dari layar.</li>
+            <li>Untuk selesai, ketuk <strong>Keluar dari Mode Berkendara</strong> atau ucapkan <strong>“Hey Goodlist, berhenti.”</strong></li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Dengan Google Maps (Android):</strong> beralih ke peta dan tombol Goodlist kecil bundar mengambang di atasnya. Ketuk, ucapkan tugas, dan peta langsung kembali. Pertama kali, Goodlist meminta izin “Tampilkan di atas aplikasi lain”.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="your-list">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">6</span><span>Lihat daftar Anda</span></h2>
+          <a class="permalink" href="#your-list" aria-label="Tautan ke bagian ini: Lihat daftar Anda"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=lenblACPa7M"><span class="icon" aria-hidden="true">&#61886;</span><span>Daftarmu · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Setiap tugas ada di kartu putih kecilnya sendiri.</p>
+          <ul>
+            <li><strong>Lingkaran kosong</strong> di kiri berarti belum selesai.</li>
+            <li>Tulisan abu-abu kecil di bawahnya menunjukkan info tambahan, seperti tenggat.</li>
+            <li>Tugas yang dicoret adalah tugas yang sudah Anda selesaikan.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/05-my-list.png" alt="Empat tugas. Yang paling bawah sudah selesai." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Empat tugas. Yang paling bawah sudah selesai.</figcaption>
+        </figure>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Untuk memindahkan tugas ke atas atau ke bawah:</strong> tekan dan tahan tugas dengan jari, lalu geser ke tempat yang Anda mau. Lepaskan. Taruh yang penting di atas.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="tick-off">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">7</span><span>Tandai selesai</span></h2>
+          <a class="permalink" href="#tick-off" aria-label="Tautan ke bagian ini: Tandai selesai"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Ada dua cara menyelesaikan tugas, dan keduanya sama persis hasilnya:</p>
+        <ul>
+            <li><strong>Ketuk lingkaran</strong> di kiri tugas, atau</li>
+            <li><strong>geser tugas ke kiri atau kanan</strong> dengan jari. Tulisan hijau ✓ Selesai muncul di belakangnya.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/06-swipe-done.png" alt="Menggeser ke kanan memunculkan ✓ Selesai." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Menggeser ke kanan memunculkan ✓ Selesai.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Salah menandai?</strong> Ketuk lingkarannya lagi. Tugasnya langsung kembali.</div></div>
+      </section>
+      <section class="clause" id="change-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">8</span><span>Ubah tugas</span></h2>
+          <a class="permalink" href="#change-task" aria-label="Tautan ke bagian ini: Ubah tugas"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=bck0wnSmDZE"><span class="icon" aria-hidden="true">&#61886;</span><span>Alarm yang terus berbunyi sampai kamu menjawab · 30 dtk · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=tCacOAAd0rM"><span class="icon" aria-hidden="true">&#61886;</span><span>Tugas berulang · 30 dtk · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=5LzRav1OW4U"><span class="icon" aria-hidden="true">&#61886;</span><span>Alarm sesukamu · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Ketuk <strong>tulisan</strong> tugas — bukan lingkarannya — untuk membukanya. Di sini Anda bisa menambahkan catatan, menambahkan tenggat, menyalakan alarm, lalu mengetuk Simpan.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/07-task-details.png" alt="Catatan dan tenggat bersifat opsional." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Catatan dan tenggat bersifat opsional.</figcaption>
+        </figure>
+          <p><strong>Alarm</strong> baru muncul setelah tugas punya tenggat — ponsel Anda akan berbunyi tepat pada jam itu, selain tugasnya tampil di kalender. Alarm tetap mati kecuali Anda menyalakannya.</p>
+          <p>Alarm terus berbunyi sampai Anda menanggapinya: ketuk <strong>Hentikan alarm</strong>, <strong>Tunda</strong>, atau <strong>Tandai selesai</strong>. Saat Goodlist terbuka, alarm berbunyi di layar; saat ditutup, alarm berbunyi lagi setiap 5 menit sampai Anda menanggapinya — sebagai satu notifikasi, bukan setumpuk. Jika ditutup, aplikasi menyiapkan bunyi di muka — sekitar 2½ jam di iPhone, 12 jam di Android; buka Goodlist saat alarm berbunyi dan alarm terus berbunyi tanpa batas waktu sampai Anda mengetuk Tandai selesai, Sudah diminum, Tunda, atau Hentikan alarm. Pengingat obat berbunyi dengan cara yang sama, dengan <strong>Sudah diminum</strong> sebagai ganti Tandai selesai.</p>
+          <p>Tunda menunggu 10 menit secara bawaan. Untuk mengubahnya, buka <strong>Setelan</strong> dan pilih <strong>Tunda</strong>: 5, 10, 15, atau 30 menit, untuk alarm tugas maupun pengingat obat. Berlaku untuk penundaan berikutnya.</p>
+          <p>Pengingat obat dan alarm tugas berbunyi dengan suara berbeda, agar Anda tahu mana yang tiba waktunya tanpa melihat. Untuk mengubahnya, buka <strong>Setelan</strong> dan pilih <strong>Suara alarm</strong>: Bip, Denting, Lonceng, atau Menanjak. Memilih suara akan memutarnya beberapa detik. Sebelum Anda mengubahnya, obat berbunyi Bip dan tugas berbunyi Denting. Dengan Premium, pilih Dari ponsel Anda… agar berbunyi dengan suara alarm apa pun di ponsel, atau tambahkan milik Anda.</p>
+          <p>Butuh tenang sebentar? Di <strong>Setelan</strong>, aktifkan <strong>Mode senyap</strong> dan pilih berapa lama: sampai Anda mematikannya, selama 1 atau 8 jam, sampai besok pagi, atau sampai waktu yang Anda pilih. Selama aktif, alarm dan pengingat obat di ponsel ini tetap muncul sebagai notifikasi, tetapi tanpa suara, dan tidak berbunyi nanti. Tugas, Obat, dan Kalender menampilkan pengingat bahwa mode senyap aktif, dengan tombol untuk mematikannya.</p>
+          <p><strong>Ulangi</strong> juga muncul setelah tugas punya tenggat. Pilih <strong>Setiap hari</strong>, <strong>Setiap minggu</strong>, <strong>Setiap 2 minggu</strong>, <strong>Setiap bulan</strong> pada tanggal yang sama atau hari yang sama (seperti Minggu kedua), <strong>Pilih hari dalam seminggu</strong> lalu ketuk hari yang Anda mau, atau <strong>Pilih satu hari setiap bulan</strong> — tanggal seperti tanggal 15, atau hari seperti Jumat terakhir. Beberapa berikutnya muncul di kalender; di daftar Anda terlihat yang hari ini, atau hanya yang berikutnya. Dengan Premium, permintaan yang Anda buat juga bisa berulang: setiap tugas diberikan ke orang yang sama di grup.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Mengubah tugas berulang.</strong> Perubahan pada satu tugas hanya mengubah tugas itu, dan <strong>Hapus yang ini</strong> hanya menghapus hari itu. Untuk mengubah semua yang akan datang, ketuk <strong>Edit rangkaian</strong>. Untuk mengakhirinya, ketuk <strong>Hentikan pengulangan</strong> di sana — tugas hari ini dan yang sudah selesai tetap ada.</div></div>
+          <p><strong>Tandai selesai</strong> sama dengan mengetuk lingkaran. <strong>Hapus tugas</strong> memindahkannya ke Tugas selesai, tempat Anda bisa mengembalikannya.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Tidak ada yang hilang tanpa sengaja</strong> — jika Anda keluar dengan perubahan yang belum disimpan, aplikasi bertanya dulu. Untuk keluar tanpa mengubah apa pun, ketuk Batal atau panah di kiri atas.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="calendar">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">9</span><span>Lihat semuanya di kalender</span></h2>
+          <a class="permalink" href="#calendar" aria-label="Tautan ke bagian ini: Lihat semuanya di kalender"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=veitdAOklX0"><span class="icon" aria-hidden="true">&#61886;</span><span>Kalendermu · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Ketuk <strong>Kalender</strong> di bawah. Setiap tugas yang Anda beri tanggal muncul di hari itu.</p>
+          <ul>
+            <li><strong>Titik</strong> di bawah tanggal berarti ada yang jatuh tempo hari itu.</li>
+            <li><strong>Titik merah</strong> berarti hari itu masih ada yang belum selesai, dan harinya sudah lewat.</li>
+            <li>Hari dengan <strong>lingkaran</strong> di sekelilingnya adalah hari ini.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/19-calendar.png" alt="Ketuk hari mana saja untuk melihat isinya." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Ketuk hari mana saja untuk melihat isinya.</figcaption>
+        </figure>
+          <p>Ketuk sebuah hari dan tugas-tugasnya muncul di bawah, dengan kotak untuk menambahkan tugas lain di hari yang sama.</p>
+          <p><strong>Untuk memindahkan tugas ke hari lain:</strong> ketuk tombol kalender kecil pada tugas, lalu ketuk hari yang Anda mau. Dua ketukan, dan tugasnya sudah pindah.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Tugas yang belum pernah Anda beri tanggal dikumpulkan di bawah, di bagian <strong>tanpa tanggal</strong>. Ketuk tombol kalender pada salah satunya untuk menaruhnya di sebuah hari.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="meds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">10</span><span>Catat obat</span></h2>
+          <a class="permalink" href="#meds" aria-label="Tautan ke bagian ini: Catat obat"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=x2apQ6px6k4"><span class="icon" aria-hidden="true">&#61886;</span><span>Lihat apakah Ibu sudah minum obatnya · 30 dtk · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=NRNzlcMiP74"><span class="icon" aria-hidden="true">&#61886;</span><span>Pengingat obat · 30 dtk · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div>Goodlist adalah pengingat dan catatan, bukan nasihat medis. Goodlist tidak memeriksa dosis atau interaksi obat, dan pengingat bisa saja tidak sampai — misalnya jika notifikasi mati atau ponsel mati. Selalu ikuti dokter atau apoteker Anda.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Ketuk <strong>Obat</strong> di bagian bawah. Sebelum obat pertama Anda, tombol Obat belum ada: buka <strong>Setelan</strong>, lalu <strong>Buka obat</strong>. Tambahkan obat, seberapa sering Anda meminumnya, dan jam berapa — Goodlist mengingatkan Anda di setiap dosis dan menyimpan catatannya, dan sejak itu tombol Obat muncul di bawah.</p>
+          <ul>
+            <li>Ketuk tombol <strong>+</strong> lalu isi nama, dosis, dan jam minumnya.</li>
+            <li>Pertama kali Anda menyalakan pengingat, ponsel menanyakan apakah Goodlist boleh mengirim notifikasi — ketuk <strong>Izinkan</strong>, jika tidak pengingat tidak bisa sampai.</li>
+            <li>Saat waktunya minum, ketuk <strong>Sudah diminum</strong> atau <strong>Lewati</strong> langsung dari daftar.</li>
+            <li>Pengingat terus berbunyi sampai Anda mengetuk <strong>Sudah diminum</strong>, <strong>Tunda</strong>, atau <strong>Hentikan alarm</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/20-meds.png" alt="Dosis hari ini, dengan Sudah diminum dan Lewati langsung di sana." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Dosis hari ini, dengan Sudah diminum dan Lewati langsung di sana.</figcaption>
+        </figure>
+          <p>Setiap obat menunjukkan berapa dosis minggu ini yang sudah Anda minum, dan kalender menandai setiap hari yang lewat sebagai diminum, terlewat, atau dilewati.</p>
+          <p><strong>Biar keluarga tahu apakah Anda sudah meminumnya.</strong> Saat menambah atau mengubah obat, ketuk <strong>Bagikan ke keluarga</strong>: Goodlist membuat grup keluarga, membagikan obat itu ke grup tersebut, dan membuka undangan untuk Anda kirimkan. Setelah mereka bergabung, mereka melihat setiap dosis hari ini sebagai Diminum, Dilewati, atau Terlewat, tanpa bisa mengubah apa pun. Jika dosis tidak dicatat dalam satu jam setelah waktunya, mereka mendapat pemberitahuan di ponsel, kecuali mereka mematikan <strong>Beri tahu saya dosis yang terlewat</strong> di tab Obat. Sudah ada di grup? Pilih grup itu di <strong>Siapa yang bisa melihat</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Pencatatan dan pengingat gratis.</strong> Membagikan obat, agar keluarga bisa melihatnya dan mendapat pemberitahuan, memerlukan Premium: uji coba gratis 30 hari, tanpa kartu, saat pertama kali Anda membagikan obat atau memiliki grup kedua. Premium juga menambahkan Catatan obat, di bagian bawah tab obat: setiap dosis 30 atau 90 hari terakhir sebagai PDF untuk dibagikan atau dicetak bagi dokter atau pendamping.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="shopping">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">11</span><span>Buat daftar belanja bersama</span></h2>
+          <a class="permalink" href="#shopping" aria-label="Tautan ke bagian ini: Buat daftar belanja bersama"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=PO3_JwrLc_8"><span class="icon" aria-hidden="true">&#61886;</span><span>Daftar belanja bersama · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Ketuk <strong>Belanja</strong> di bawah. Sebelum daftar pertama Anda, tombol Belanja belum ada: buka <strong>Setelan</strong>, lalu <strong>Buka daftar belanja</strong>, dan ketuk <strong>Mulai daftar belanja</strong>. Jika Anda ada di grup, daftar langsung dibagikan dengan grup itu, jadi semua orang di rumah bisa menambahkan.</p>
+          <ul>
+            <li>Ketik yang Anda perlukan di kotak bawah, atau ketuk mikrofon lalu ucapkan. Beberapa sekaligus juga bisa: <strong>susu, telur, roti</strong>. Taruh angka di depan untuk jumlahnya: <strong>2 susu</strong>.</li>
+            <li>Di toko, ketuk barang untuk mencentangnya. Barang turun ke <strong>Di keranjang</strong>. Ketuk <strong>Kosongkan</strong> setelah selesai; <strong>Urungkan</strong> mengembalikan semuanya.</li>
+            <li>Barang yang sering Anda beli muncul tepat di atas kotak. Ketuk untuk menambahkannya lagi.</li>
+            <li>Geser barang untuk menghapusnya, atau ketuk <strong>⋯</strong> untuk mengubah jumlah, menambah catatan, atau menghapusnya.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/21-shopping.png" alt="Satu daftar untuk seisi rumah, dicentang di toko." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Satu daftar untuk seisi rumah, dicentang di toko.</figcaption>
+        </figure>
+          <p><strong>Semua melihat daftar yang sama.</strong> Saat seseorang di grup menambah atau mencentang barang, ponsel Anda ikut berubah. Ketuk nama daftar untuk berganti daftar, dan pensil untuk mengganti nama, membagikannya ke grup lain, atau menyimpannya untuk Anda sendiri.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Satu daftar belanja gratis, dibagikan atau tidak.</strong> Premium menambah daftar lain (satu untuk tiap toko), urutan per lorong, dan <strong>Mau ke toko</strong>, yang memberi tahu grup bahwa Anda sedang di jalan agar mereka menambahkan yang diperlukan. Premium pemilik daftar berlaku untuk semua orang yang dibagikan daftar itu.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="history">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">12</span><span>Temukan yang sudah selesai</span></h2>
+          <a class="permalink" href="#history" aria-label="Tautan ke bagian ini: Temukan yang sudah selesai"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=kIBuJt1ZNTo"><span class="icon" aria-hidden="true">&#61886;</span><span>Temukan yang sudah selesai · 30 dtk · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>Hapus semua</strong> mengosongkan seluruh riwayat sekaligus. Goodlist bertanya dulu, karena ini tidak bisa diurungkan.</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Ketuk <strong>Setelan</strong> di bawah, lalu <strong>Tugas selesai</strong>. Semua yang sudah Anda selesaikan atau hapus ada di sini, yang terbaru di atas, lengkap dengan hari dan jamnya.</p>
+          <ul>
+            <li>↺ mengembalikan tugas ke daftar Anda.</li>
+            <li>🗑 menghapusnya selamanya.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/08-history.png" alt="Tugas yang selesai, yang terbaru di atas." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Tugas yang selesai, yang terbaru di atas.</figcaption>
+        </figure>
+        </details>
+      </section>
+      <section class="clause" id="group-page">
+        <p class="part-heading">Bagian 2 — Anda dan orang lain</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">13</span><span>Buka halaman Grup</span></h2>
+          <a class="permalink" href="#group-page" aria-label="Tautan ke bagian ini: Buka halaman Grup"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Semua yang di atas tetap berjalan sama. Bagian ini hanya menambahkan. Grup adalah sekelompok kecil orang — keluarga Anda, atau tim kecil — yang bisa saling meminta tolong.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Daftar Anda tetap pribadi.</strong> Tidak ada orang lain di grup yang bisa melihatnya. Yang dilihat orang lain hanyalah hal yang Anda minta secara khusus kepada mereka.</div></div>
+        <p>Ketuk <strong>Mode sendiri</strong> di atas daftar tugas Anda (atau <strong>Grup</strong> di bawah, setelah Anda ada di grup). Anda hanya perlu salah satu dari dua tombol:</p>
+        <ul>
+            <li><strong>Buat grup</strong> — Anda orang pertama. Pilih ini jika Anda yang menyiapkannya.</li>
+            <li><strong>Gabung ke grup</strong> — seseorang sudah membuatnya dan memberi Anda kode.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/09-group-solo.png" alt="Sebelum Anda punya grup." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Sebelum Anda punya grup.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="make-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">14</span><span>Buat grup Anda</span></h2>
+          <a class="permalink" href="#make-group" aria-label="Tautan ke bagian ini: Buat grup Anda"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=8YSCJkmb6EA"><span class="icon" aria-hidden="true">&#61886;</span><span>Buat grupmu · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <ul>
+            <li><strong>Beri nama.</strong> Apa saja yang mudah Anda kenali.</li>
+            <li><strong>Keluarga atau Tim?</strong> Pilih salah satu. Ini hanya mengubah kata-kata di daftar berikutnya.</li>
+            <li><strong>Peran Anda.</strong> Keluarga punya pilihan Ayah, Ibu, Wali, Anak, Lainnya. Tim punya Pemimpin dan Anggota.</li>
+            <li>Ketuk <strong>Buat</strong>.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/10-create-group.png" alt="Empat hal, dari atas ke bawah." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Empat hal, dari atas ke bawah.</figcaption>
+        </figure>
+          <p>Grupnya sudah ada, dan saat ini Anda satu-satunya anggota.</p>
+        </details>
+      </section>
+      <section class="clause" id="invite-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">15</span><span>Bagikan kode Anda</span></h2>
+          <a class="permalink" href="#invite-code" aria-label="Tautan ke bagian ini: Bagikan kode Anda"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Grup Anda sekarang punya <strong>kode</strong> — delapan huruf dan angka. Begitulah orang bergabung, dan tidak ada yang bisa masuk tanpanya.</p>
+        <p>Ketuk <strong>Bagikan</strong> untuk mengirimnya lewat pesan atau email. Pesannya berisi tautan yang membuka Goodlist di tempat yang tepat: aplikasinya di ponsel (atau halamannya di Google Play atau App Store, jika belum terpasang), atau web di komputer. Membacakan kodenya dengan suara juga bisa.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/11-invite-code.png" alt="Kode undangan grup Anda." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Kode undangan grup Anda.</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Kode tidak pernah memakai angka nol, huruf O, angka satu, atau huruf I. Itu disengaja, agar tidak ada yang tertukar.</div></div>
+      </section>
+      <section class="clause" id="join-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">16</span><span>Mereka mengetik kodenya</span></h2>
+          <a class="permalink" href="#join-code" aria-label="Tautan ke bagian ini: Mereka mengetik kodenya"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Dua langkah berikutnya terjadi di ponsel orang lain, bukan ponsel Anda.</p>
+        <p>Jika mereka membuka tautan Anda, kodenya terisi sendiri setelah mereka punya akun. Jika tidak, mereka memasang Goodlist, membuat akun sendiri, lalu mengetuk <strong>Grup</strong>, lalu <strong>Gabung ke grup</strong>. Mereka mengetik kode yang Anda berikan dan mengetuk Lanjutkan.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/12-join-code.png" alt="Di ponsel mereka, bukan ponsel Anda." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Di ponsel mereka, bukan ponsel Anda.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="join-role">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">17</span><span>Mereka memilih peran</span></h2>
+          <a class="permalink" href="#join-role" aria-label="Tautan ke bagian ini: Mereka memilih peran"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Aplikasi menampilkan nama grup agar mereka tahu itu grup yang benar. Mereka memilih peran sendiri dan mengetuk <strong>Gabung</strong>.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/13-join-role.png" alt="Setiap orang memilih perannya sendiri." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Setiap orang memilih perannya sendiri.</figcaption>
+        </figure>
+        <p>Sekarang Anda berada dalam satu grup, dan kalian berdua akan melihat nama satu sama lain di halaman Grup.</p>
+      </section>
+      <section class="clause" id="two-tabs">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">18</span><span>Daftar Anda kini punya dua bagian</span></h2>
+          <a class="permalink" href="#two-tabs" aria-label="Tautan ke bagian ini: Daftar Anda kini punya dua bagian"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Kembali ke <strong>Tugas</strong>. Sekarang ada dua kata di bagian atas.</p>
+        <ul>
+            <li><strong>Pribadi</strong> — daftar Anda sendiri, persis seperti sebelumnya. Tetap pribadi, tetap hanya milik Anda.</li>
+            <li><strong>Diminta</strong> — hal-hal yang Anda dan grup Anda saling minta.</li>
+          </ul>
+        <p>Nama di paling atas juga berubah: alih-alih Mode sendiri, sekarang tampil nama grup Anda.</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/14-requested-tab.png" alt="Kotak ketik yang sama, dengan tulisan baru." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Kotak ketik yang sama, dengan tulisan baru.</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="ask-someone">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">19</span><span>Minta seseorang melakukan sesuatu</span></h2>
+          <a class="permalink" href="#ask-someone" aria-label="Tautan ke bagian ini: Minta seseorang melakukan sesuatu"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=s_j8GbrABfA"><span class="icon" aria-hidden="true">&#61886;</span><span>Kirim daftar tugas ke keluarga · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Ketuk <strong>Diminta</strong>, ketik apa yang ingin Anda minta, lalu ketuk panah hijau.</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/15-request-sent.png" alt="“Untuk Alex” berarti Anda memintanya kepada Alex." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>“Untuk Alex” berarti Anda memintanya kepada Alex.</figcaption>
+        </figure>
+          <p>Ketuk tugasnya untuk menambahkan catatan atau tenggat, sama seperti sebelumnya. Berubah pikiran? Buka dan ketuk <strong>Batalkan permintaan</strong>.</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Ada lebih dari satu orang lain di grup Anda?</strong> Deretan nama muncul di atas kotak ketik. Ketuk nama dulu, lalu ketik — begitulah aplikasi tahu siapa yang Anda maksud.</div></div>
+        </details>
+      </section>
+      <section class="clause" id="what-they-see">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">20</span><span>Yang mereka lihat</span></h2>
+          <a class="permalink" href="#what-they-see" aria-label="Tautan ke bagian ini: Yang mereka lihat"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Di ponsel orang lain, tugas yang sama terlihat seperti ini:</p>
+        <ul>
+            <li><strong>Angka merah</strong> muncul di tombol Tugas — jumlah permintaan baru. Angka itu hilang setelah mereka melihatnya.</li>
+            <li>Tugasnya bertuliskan <strong>Dari</strong> dan nama Anda, agar mereka tahu siapa yang meminta.</li>
+            <li>Mereka mencentang lingkarannya saat selesai.</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/16-their-inbox.png" alt="Angka 2 merah, dan dari siapa asalnya." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Angka 2 merah, dan dari siapa asalnya.</figcaption>
+        </figure>
+        <p>Begitu mereka mencentangnya, tugas itu keluar dari daftar Diminta Anda dan masuk ke riwayat kalian berdua. Anda tidak perlu menyegarkan apa pun.</p>
+      </section>
+      <section class="clause" id="nice-to-know">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Baik untuk diketahui</span></h2>
+          <a class="permalink" href="#nice-to-know" aria-label="Tautan ke bagian ini: Baik untuk diketahui"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c8MUmjd2uz0"><span class="icon" aria-hidden="true">&#61886;</span><span>Bisa offline · 30 dtk · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=WZykmM9_vFA"><span class="icon" aria-hidden="true">&#61886;</span><span>Tema dan bahasa · 30 dtk · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=vXxS_p-aVgk"><span class="icon" aria-hidden="true">&#61886;</span><span>Widget layar utama · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Semua ini tidak wajib. Ada di sini saat Anda membutuhkannya.</p>
+          <ul>
+            <li><strong>Nama tampilan</strong> adalah yang dilihat orang lain di grup Anda. Ubah di Setelan lalu ketuk Simpan.</li>
+            <li><strong>Tema</strong> mengubah warna, bentuk, dan huruf seluruh aplikasi — ada tiga puluh dua, masing-masing dengan maskot animasi kecil, dan tiga di antaranya hadir bersama Premium. Ketuk di Setelan untuk melihat semuanya berdampingan, lalu pilih yang paling Anda suka.</li>
+            <li><strong>Bahasa</strong> mengikuti ponsel Anda kecuali Anda memilih salah satu dari dua belas. Bahasa Arab ditulis dari kanan ke kiri, jadi memilihnya akan memulai ulang aplikasi sekali untuk membalik setiap layar.</li>
+            <li><strong>Tombol privasi</strong> menentukan apakah negara Anda dihitung dalam angka “di mana Goodlist digunakan”. Ini memakai zona waktu ponsel Anda, bukan lokasi Anda yang sebenarnya.</li>
+            <li><strong>Premium</strong> menampilkan paket Anda. Ketuk untuk mengganti paket: bulanan bisa beralih ke tahunan atau Seumur hidup, dan tahunan bisa ke Seumur hidup. Seumur hidup tidak pernah diperpanjang atau berakhir, tetapi jika Anda membayar bulanan atau tahunan, batalkan di Google Play atau App Store, tempat Anda berlangganan, agar tidak diperpanjang. Jika Premium Anda dapat sebagai hadiah, paket itu tampil di sini seperti paket lain, dan hadiah berjangka waktu akan berakhir dengan sendirinya. Premium juga menambahkan daftar pintar di layar Tugas, pemberitahuan sebelum alarm (Ingatkan sebelumnya), Statistik saya, dan tiga tema tambahan — yang tadinya gratis tetap gratis. Premium juga menambahkan tugas grup berulang, tombol Selesai dan Diminum di widget, catatan obat, dan suara alarm dari ponsel Anda.</li>
+            <li><strong>Widget di layar utama</strong> (Android). Tekan lama area kosong di layar utama, ketuk Widget, cari Goodlist, lalu seret widget-nya ke layar. Widget menampilkan tugas yang tenggatnya hari ini dan obat hari ini. Ketuk tugas untuk membukanya. Dengan Premium, setiap baris juga punya tombol Selesai atau Diminum yang berfungsi tanpa membuka Goodlist.</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/17-settings.png" alt="Setelan: nama, warna, privasi." width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>Setelan: nama, warna, privasi.</figcaption>
+        </figure>
+          <ul>
+            <li><strong>Ada versi baru?</strong> Di iPhone, saat Goodlist versi baru ada di App Store, sebuah pesan menawarkan <strong>Perbarui</strong>, dan Setelan → Bantuan menampilkan <strong>Pembaruan tersedia</strong>. Keduanya membuka App Store. Di Android, Google Play menawarkan pembaruan di dalam aplikasi, lalu <strong>Mulai ulang</strong> saat sudah siap.</li>
+            <li><strong>Suka Goodlist?</strong> Setelan punya tautan <strong>Beri rating Goodlist</strong> yang membuka halamannya di Google Play atau App Store. Rating di sana membantu orang lain menemukannya.</li>
+            <li><strong>Ceritakan ke teman, atau pakai komputer.</strong> Di ponsel, Setelan punya <strong>Ceritakan ke teman</strong>, yang mengirim tautan Goodlist ke seseorang, dan <strong>Gunakan Goodlist di web</strong>, yang membuka aplikasi yang sama di browser — masuk di sana dari komputer untuk melihat daftarmu.</li>
+            <li><strong>Tidak ada internet? Tetap lanjut.</strong> Tambahkan dan centang tugas seperti biasa. Pesan kecil memberi tahu bahwa Anda offline, dan semuanya tersimpan begitu sinyal kembali.</li>
+            <li><strong>Dua grup, tidak lebih.</strong> Satu grup keluarga dan satu tim kerja, tetapi itu batasnya.</li>
+            <li><strong>Siapa yang bisa menghapus apa.</strong> Hanya orang yang membuat tugas yang bisa menghapusnya. Jika seseorang meminta Anda melakukan sesuatu, Anda bisa menyelesaikan atau membatalkan centangnya, tetapi tidak membuangnya — itu milik mereka.</li>
+            <li><strong>Siapa yang mengatur grup.</strong> Orang yang membuatnya. Orang itu bisa mengganti nama grup, mengeluarkan seseorang, atau menyerahkan tugasnya dengan Jadikan pemilik. Yang lain cukup keluar.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-smart-lists">
+        <p class="part-heading">Goodlist Premium</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Daftar pintar</span></h2>
+          <a class="permalink" href="#premium-smart-lists" aria-label="Tautan ke bagian ini: Premium: Daftar pintar"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=gxI-4A3CMH0"><span class="icon" aria-hidden="true">&#61886;</span><span>Daftar pintar · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Daftar pintar mengelompokkan tugas Anda, sehingga Anda bisa melihat satu jenis saja.</p>
+          <ul>
+            <li>Di layar Tugas, ketuk daftar di baris atas tugas Anda: Terlambat, 7 hari ke depan, Dengan alarm, atau Tanpa tanggal.</li>
+            <li>Ketuk Semua untuk melihat semua tugas lagi.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-remind-before">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Ingatkan sebelumnya</span></h2>
+          <a class="permalink" href="#premium-remind-before" aria-label="Tautan ke bagian ini: Premium: Ingatkan sebelumnya"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=oNOWbQutzXg"><span class="icon" aria-hidden="true">&#61886;</span><span>Pemberitahuan sebelum alarm · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Pengingat lembut sebelum alarm tugas berbunyi, supaya Anda sempat bersiap.</p>
+          <ul>
+            <li>Buka Setelan dan cari Ingatkan sebelumnya, di bagian Alarm.</li>
+            <li>Pilih 10 menit, 1 jam, atau 1 hari sebelumnya. Ini berlaku untuk setiap tugas yang punya alarm. Pilih Mati untuk menghentikannya.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-my-stats">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Statistik saya</span></h2>
+          <a class="permalink" href="#premium-my-stats" aria-label="Tautan ke bagian ini: Premium: Statistik saya"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=HftUM09YhJI"><span class="icon" aria-hidden="true">&#61886;</span><span>Statistik saya · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Statistik saya menunjukkan perkembangan Anda: tugas selesai tiap minggu, rentetan hari Anda, seberapa sering Anda selesai tepat waktu, dan hari terbaik Anda.</p>
+          <ul>
+            <li>Buka Setelan dan ketuk Statistik saya, di bagian Bantuan. Tugas selesai juga punya tautan ke sana.</li>
+            <li>Hanya tugas yang Anda selesaikan sendiri yang dihitung, dan angkanya dihitung di ponsel Anda.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-themes">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Tema tambahan</span></h2>
+          <a class="permalink" href="#premium-themes" aria-label="Tautan ke bagian ini: Premium: Tema tambahan"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=RZdurhUlnTE"><span class="icon" aria-hidden="true">&#61886;</span><span>Tiga tema tambahan · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Premium membawa tiga tema tambahan: Samudra tengah malam, Jeruk senja, dan Kuarsa mawar.</p>
+          <ul>
+            <li>Buka Setelan dan ketuk Tema.</li>
+            <li>Ketuk salah satu dari ketiganya untuk memakainya. Anda bisa ganti ke tema lain kapan saja.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-repeat-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Tugas berulang untuk grup</span></h2>
+          <a class="permalink" href="#premium-repeat-group" aria-label="Tautan ke bagian ini: Premium: Tugas berulang untuk grup"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=mlezZje6VvE"><span class="icon" aria-hidden="true">&#61886;</span><span>Tugas berulang untuk grup · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Minta seseorang di grup Anda melakukan sesuatu berulang kali, seperti “buang sampah setiap Selasa”, cukup sekali minta.</p>
+          <ul>
+            <li>Buat permintaan seperti biasa: pilih orangnya dan beri tanggal.</li>
+            <li>Ketuk Ulangi dan pilih seberapa sering. Setiap kali, tugas itu ke orang yang sama, di grup yang sama. Hanya yang meminta yang perlu Premium.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-widget-buttons">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Selesai dan Diminum di widget (Android)</span></h2>
+          <a class="permalink" href="#premium-widget-buttons" aria-label="Tautan ke bagian ini: Premium: Selesai dan Diminum di widget (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=sPf7oBnRywk"><span class="icon" aria-hidden="true">&#61886;</span><span>Selesai dan Diminum di widget · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Setiap baris di widget Goodlist pada layar utama punya tombol sendiri, jadi Anda bisa mencentang tanpa membuka aplikasi.</p>
+          <ul>
+            <li>Tambahkan widget dulu: tekan lama tempat kosong di layar utama, ketuk Widget, cari Goodlist, lalu seret ke layar.</li>
+            <li>Ketuk Selesai di samping tugas, atau Diminum di samping obat. Langsung tersimpan.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-med-record">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Catatan obat</span></h2>
+          <a class="permalink" href="#premium-med-record" aria-label="Tautan ke bagian ini: Premium: Catatan obat"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=T0fzJuynn8Y"><span class="icon" aria-hidden="true">&#61886;</span><span>Catatan obat untuk dokter · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Catatan jelas tiap dosis, diminum, dilewati, atau terlewat, untuk dibagikan ke dokter atau perawat.</p>
+          <ul>
+            <li>Buka tab Obat, gulir ke paling bawah, lalu ketuk Catatan obat.</li>
+            <li>Pilih 30 atau 90 hari terakhir, lalu ketuk Bagikan sebagai PDF atau Cetak. Catatan dibuat di ponsel Anda, dan tidak ada yang dikirim sampai Anda memilih tujuannya.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-reminders-import">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Impor dari Pengingat (iPhone)</span></h2>
+          <a class="permalink" href="#premium-reminders-import" aria-label="Tautan ke bagian ini: Premium: Impor dari Pengingat (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Salin pengingat yang masih harus Anda kerjakan dari Pengingat Apple ke Goodlist, sebagai tugas Anda sendiri.</p>
+        <ul>
+            <li>Buka Setelan dan cari Impor dari Pengingat.</li>
+            <li>Pilih daftar yang ingin dibawa. Pengingatnya Anda pilih di langkah berikutnya.</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-custom-sounds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Suara alarm sendiri (Android)</span></h2>
+          <a class="permalink" href="#premium-custom-sounds" aria-label="Tautan ke bagian ini: Premium: Suara alarm sendiri (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c6MRKw97zgc"><span class="icon" aria-hidden="true">&#61886;</span><span>Suara alarm Anda sendiri · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Pakai suara apa pun di ponsel Anda untuk alarm dan pengingat obat.</p>
+          <ul>
+            <li>Buka Setelan dan cari Suara alarm.</li>
+            <li>Ketuk Dari ponsel Anda… lalu pilih suara. Obat dan tugas masing-masing bisa punya suara sendiri.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-shopping-lists">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Lebih banyak daftar belanja</span></h2>
+          <a class="permalink" href="#premium-shopping-lists" aria-label="Tautan ke bagian ini: Premium: Lebih banyak daftar belanja"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=o2uowFu9EWo"><span class="icon" aria-hidden="true">&#61886;</span><span>Daftar belanja untuk tiap toko · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Simpan daftar terpisah untuk tiap toko — supermarket, apotek, toko bangunan — masing-masing dibagikan dengan grup atau hanya untuk Anda.</p>
+          <ul>
+            <li>Ketuk nama daftar di atas layar Belanja, lalu Daftar baru.</li>
+            <li>Daftar pertama Anda selalu gratis. Jika Premium berakhir, daftar lainnya tetap bisa dibaca, dan Anda tetap bisa menghapusnya.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-aisle-sort">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Urutkan per lorong</span></h2>
+          <a class="permalink" href="#premium-aisle-sort" aria-label="Tautan ke bagian ini: Premium: Urutkan per lorong"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=6lo0055Tsyc"><span class="icon" aria-hidden="true">&#61886;</span><span>Urutkan per lorong · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Barang dikelompokkan per lorong — buah dan sayur, susu, makanan beku, dan seterusnya — sesuai urutan Anda berjalan di toko.</p>
+          <ul>
+            <li>Ketuk Per lorong di bawah nama daftar untuk menyalakan atau mematikannya.</li>
+            <li>Ada barang di lorong yang salah? Ketuk ⋯ dan pilih yang benar. Daftar akan mengingatnya, untuk semua yang memakainya.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-siri-tasks">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Tambahkan tugas dengan Siri (iPhone)</span></h2>
+          <a class="permalink" href="#premium-siri-tasks" aria-label="Tautan ke bagian ini: Premium: Tambahkan tugas dengan Siri (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Tambahkan tugas tanpa membuka Goodlist: minta ke Siri, dan tugas itu masuk ke daftar tugasmu.</p>
+        <ul>
+            <li>Ucapkan “Tambahkan tugas di Goodlist” ke Siri. Siri lalu menanyakan tugasnya. Sebutkan dalam satu kata atau kalimat, dan tugas itu ditambahkan ke daftar tugasmu.</li>
+            <li>Buka Setelan dan cari Siri untuk melihat semua kalimat, atau buat kalimat Anda sendiri di app Pintasan.</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-second-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Grup kedua</span></h2>
+          <a class="permalink" href="#premium-second-group" aria-label="Tautan ke bagian ini: Premium: Grup kedua"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=Bee04IwUK5M"><span class="icon" aria-hidden="true">&#61886;</span><span>Grup kedua · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Punya dua grup, misalnya satu untuk keluarga dan satu untuk tim.</p>
+          <ul>
+            <li>Buka tab Grup dan ketuk Buat grup.</li>
+            <li>Beri nama, lalu bagikan kode undangannya ke orang-orang yang ingin Anda ajak.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-editable">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Grup tetap bisa diubah</span></h2>
+          <a class="permalink" href="#premium-editable" aria-label="Tautan ke bagian ini: Premium: Grup tetap bisa diubah"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=YuJ2acJKneo"><span class="icon" aria-hidden="true">&#61886;</span><span>Grup yang tetap bisa diedit · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Dengan Premium, setiap grup milik Anda tetap bisa diubah sepenuhnya: anggota bisa saling meminta, dan Anda bisa mengganti namanya serta menambah anggota.</p>
+          <ul>
+            <li>Grup pertama Anda selalu bisa diubah, dengan atau tanpa Premium.</li>
+            <li>Jika Premium berakhir saat Anda punya grup kedua, grup itu jadi hanya-baca: semua orang tetap bisa melihat semuanya, tapi tidak ada yang bisa diubah sampai Anda berlangganan lagi.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-grow-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Grup lebih besar</span></h2>
+          <a class="permalink" href="#premium-grow-group" aria-label="Tautan ke bagian ini: Premium: Grup lebih besar"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=IxU0oqX94D4"><span class="icon" aria-hidden="true">&#61886;</span><span>Grup yang lebih besar · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Di paket gratis, satu grup bisa berisi 5 anggota. Dengan Premium, grup milik Anda bisa sampai 20.</p>
+          <ul>
+            <li>Undang lebih banyak orang seperti biasa: di tab Grup, bagikan kode undangan grup Anda.</li>
+            <li>Hanya pemilik grup yang perlu Premium.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-share-medicine">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Bagikan obat</span></h2>
+          <a class="permalink" href="#premium-share-medicine" aria-label="Tautan ke bagian ini: Premium: Bagikan obat"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EzZG_tQ0jeU"><span class="icon" aria-hidden="true">&#61886;</span><span>Bagikan obat dengan keluarga · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Biarkan keluarga melihat apakah Anda sudah minum obat. Mereka melihat setiap dosis hari ini sebagai Diminum, Dilewati, atau Terlewat, dan mendapat peringatan jika dosis tidak dicatat dalam satu jam.</p>
+          <ul>
+            <li>Saat menambah atau mengubah obat, ketuk Bagikan ke keluarga. Goodlist membuat grup keluarga dan membuka undangan untuk dikirim.</li>
+            <li>Sudah di grup? Pilih grupnya di Siapa yang bisa melihat. Mereka bisa melihat obatnya, tapi tidak bisa mengubah apa pun.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-store-run">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Mau ke toko</span></h2>
+          <a class="permalink" href="#premium-store-run" aria-label="Tautan ke bagian ini: Premium: Mau ke toko"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=66Fm36MXAmQ"><span class="icon" aria-hidden="true">&#61886;</span><span>“Mau ke toko” · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Beri tahu grup bahwa Anda sedang di jalan, agar mereka sempat menambahkan yang diperlukan sebelum Anda tiba.</p>
+          <ul>
+            <li>Di daftar yang dibagikan, ketuk Mau ke toko. Semua anggota grup lainnya mendapat notifikasi.</li>
+            <li>Notifikasi dikirim sekali per daftar setiap 30 menit, dan siapa pun bisa mematikannya di setelan daftar.</li>
+            <li>Jika pemilik daftar punya Premium, semua orang yang dibagikan daftar itu bisa memakainya.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-members-never-pay">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Anggota tidak pernah bayar</span></h2>
+          <a class="permalink" href="#premium-members-never-pay" aria-label="Tautan ke bagian ini: Premium: Anggota tidak pernah bayar"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=UttKdTveep0"><span class="icon" aria-hidden="true">&#61886;</span><span>Anggota tidak pernah membayar · 30 dtk · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> Baca langkah demi langkah</summary>
+          <p>Premium dihitung per pemilik, bukan per orang: hanya pemilik grup yang membutuhkannya.</p>
+          <ul>
+            <li>Orang yang Anda undang bergabung gratis. Tidak ada yang perlu mereka beli.</li>
+            <li>Grup lebih besar, grup kedua, dan grup yang bisa diubah semuanya datang dari Premium milik pemilik.</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="something-wrong">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Jika ada masalah</span></h2>
+          <a class="permalink" href="#something-wrong" aria-label="Tautan ke bagian ini: Jika ada masalah"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>Katanya kode undangan tidak valid.</strong> Periksa setiap karakter dan ketik lagi pelan-pelan. Kode tidak pernah berisi angka nol atau huruf O. Jika masih tidak bisa, minta salinan baru.</p>
+        <p><strong>Katanya grup sudah penuh.</strong> Grup bisa berisi 5 anggota pada paket gratis, atau hingga 20 jika pemiliknya punya Premium. Minta pemilik memberi tempat atau meningkatkan paket, lalu coba kode yang sama lagi.</p>
+        <p><strong>Anda tidak sengaja mengetuk lingkaran.</strong> Ketuk lagi dan tugasnya kembali. Jika Anda sudah keluar dari halaman itu, buka Setelan → Tugas selesai lalu ketuk ↺.</p>
+        <p><strong>Anda tidak bisa melihat tugas teman.</strong> Itu memang benar — Anda tidak seharusnya melihatnya. Anda hanya melihat hal yang secara khusus diminta seseorang kepada Anda.</p>
+        <p><strong>Tab Diminta tidak ada.</strong> Tab itu baru muncul setelah Anda berada di grup. Buka Grup lalu buat atau gabung ke salah satu.</p>
+        <p><strong>Tidak ada tombol mikrofon.</strong> Tidak semua ponsel dan browser bisa mendengarkan. Jika milik Anda tidak bisa, Goodlist menyembunyikan tombolnya alih-alih menampilkan tombol yang tidak berfungsi — semua yang lain tetap berjalan normal, dan Anda selalu bisa mengetik.</p>
+        <p><strong>Alarm atau pengingat obat tidak pernah muncul.</strong> Pertama, pastikan Mode senyap mati (Setelan). Lalu buka Kalender: jika ada yang menghalangi alarm, sebuah kotak di bagian atas memberitahukannya, dengan tombol untuk memperbaikinya (Izinkan alarm, Izinkan alarm tepat waktu, atau Buka setelan). Goodlist harus diizinkan mengirim notifikasi — dan di Android, “Alarm &amp; pengingat” harus aktif agar berbunyi tepat pada menitnya, bukan terlambat beberapa menit. Pengingat juga bisa tertunda jika ponsel sedang mati atau dalam mode tidur nyenyak saat itu.</p>
+        <p><strong>Anda tidak bisa menghapus akun.</strong> Jika Anda pemilik grup yang masih berisi orang lain, Goodlist mencegahnya — kalau tidak, Anda akan menghilangkan grup mereka. Serahkan dengan Jadikan pemilik, atau keluarkan anggota lain terlebih dahulu.</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Hampir tidak ada yang permanen di Goodlist. Apa pun yang Anda centang bisa dibatalkan, dan apa pun yang Anda hapus bisa dikembalikan dari Tugas selesai.</div></div>
+      </section>
+    </article>
+  </div>
+  <section id="download" tabindex="-1" class="closing page-closing" aria-labelledby="closing-heading"><div class="wrap">
+    <h2 id="closing-heading">Siap mencoba Goodlist?</h2>
+    <div class="install">
+      <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=id&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dguide_page">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-lead">Temukan di</span> <span class="store-name">Google Play</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-lead">Unduh di</span> <span class="store-name">App Store</span></span>
+      </a>
+    </div>
+    <p class="closing-note">Bingung di satu langkah? Kirim email ke <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a>, kami akan membantu.</p>
+  </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/id/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="Bantuan dan informasi hukum">
+        <a href="/goodlist/id/guide/" aria-current="page">Panduan</a>
+        <a href="/goodlist/id/legal/privacy/">Privasi</a>
+        <a href="/goodlist/id/legal/terms/">Ketentuan</a>
+        <a href="/goodlist/id/legal/delete-account/">Hapus akun</a>
+        <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="Bahasa">
+      <a href="/goodlist/guide/" lang="en" hreflang="en">English</a>
+      <a href="/goodlist/zh-hans/guide/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/hi/guide/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/es/guide/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/ar/guide/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/guide/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/guide/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/ru/guide/" lang="ru" hreflang="ru">Русский</a>
+      <a href="/goodlist/de/guide/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/guide/" lang="ja" hreflang="ja">日本語</a>
+      <a href="/goodlist/fil/guide/" lang="fil" hreflang="fil">Filipino</a>
+    </nav>
+    <p>Goodlist — ada pertanyaan? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
+</body>
+</html>

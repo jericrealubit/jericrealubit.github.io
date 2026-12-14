@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-Hans" data-theme="dark" data-ambient="calm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
+<title>如何使用 Goodlist · Goodlist</title>
+<meta name="description" content="每一步都配有图片。无需任何经验。 分步讲解，每一步都配有图片。">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/zh-hans/guide/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/guide/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/guide/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/guide/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/guide/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/guide/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/guide/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/guide/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/guide/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/guide/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/guide/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/guide/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/guide/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/guide/">
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
+    }
+  </script>
+
+
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
+  </div>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/zh-hans/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="主菜单">
+        <button class="menu-toggle" type="button" aria-label="菜单" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="/goodlist/zh-hans/#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>屏幕截图</a>
+          <a href="/goodlist/zh-hans/#about"><span class="icon" aria-hidden="true">&#61831;</span>功能介绍</a>
+          <a class="nav-explore" href="/goodlist/zh-hans/#features"><span class="icon" aria-hidden="true">&#61740;</span>功能</a>
+          <a class="nav-pricing" href="/goodlist/zh-hans/#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>价格与隐私</a>
+          <a href="/goodlist/zh-hans/#faq"><span class="icon" aria-hidden="true">&#61826;</span>常见问题</a>
+          <a href="/goodlist/zh-hans/guide/" aria-current="page"><span class="icon" aria-hidden="true">&#61731;</span>指南</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>在浏览器中使用<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="切换到浅色模式" title="切换到浅色模式" data-to-light="切换到浅色模式" data-to-dark="切换到深色模式" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">获取 Goodlist</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="page">
+  <nav class="doc-nav wrap" aria-label="帮助和法律信息页面">
+    <a href="/goodlist/zh-hans/guide/" aria-current="page">指南</a>
+    <a href="/goodlist/zh-hans/legal/privacy/">隐私</a>
+    <a href="/goodlist/zh-hans/legal/terms/">条款</a>
+    <a href="/goodlist/zh-hans/legal/delete-account/">删除账号</a>
+    <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+  </nav>
+  <header class="page-hero wrap">
+    <nav class="breadcrumb" aria-label="面包屑导航"><ol><li><a href="/goodlist/zh-hans/">首页</a></li></ol></nav>
+    <h1>如何使用 Goodlist</h1>
+    <p class="page-lede">每一步都配有图片。无需任何经验。</p>
+    <ul class="page-meta"><li><span class="icon" aria-hidden="true">&#61841;</span><span><strong>20</strong> 个步骤，分 2 部分</span></li><li><span class="icon" aria-hidden="true">&#61887;</span><span><strong>33</strong> 个短视频</span></li></ul>
+    <div class="page-actions"><a class="button button-primary" href="https://www.youtube.com/watch?v=vKfUx3kBkrI"><span class="icon" aria-hidden="true">&#61887;</span> 观看 90 秒导览</a>
+      <a class="button button-alt" href="https://www.youtube.com/playlist?list=PLHeYqAGLIV80"><span class="icon" aria-hidden="true">&#61978;</span> YouTube 上的全部教程</a></div>
+    <p class="hero-note">视频为英文，屏幕上有文字说明。</p>
+  </header>
+  <div class="doc-layout wrap">
+    <div class="doc-toc">
+      <details class="toc">
+        <summary><span class="icon" aria-hidden="true">&#61841;</span> 本页内容</summary>
+        <nav class="toc-nav" aria-label="本页内容">
+          <ol>
+        <li><span class="toc-group">第 1 部分——只有你自己</span><ol>
+          <li><a href="#create-account"><span class="toc-num">1</span><span>创建账号</span></a></li>
+          <li><a href="#log-in"><span class="toc-num">2</span><span>登录</span></a></li>
+          <li><a href="#first-task"><span class="toc-num">3</span><span>添加第一件事</span></a></li>
+          <li><a href="#speak-a-task"><span class="toc-num">4</span><span>用说的代替打字</span></a></li>
+          <li><a href="#drive-mode"><span class="toc-num">5</span><span>开车时添加任务</span></a></li>
+          <li><a href="#your-list"><span class="toc-num">6</span><span>查看你的清单</span></a></li>
+          <li><a href="#tick-off"><span class="toc-num">7</span><span>勾掉一项</span></a></li>
+          <li><a href="#change-task"><span class="toc-num">8</span><span>修改任务</span></a></li>
+          <li><a href="#calendar"><span class="toc-num">9</span><span>在日历上查看一切</span></a></li>
+          <li><a href="#meds"><span class="toc-num">10</span><span>记录一种药品</span></a></li>
+          <li><a href="#shopping"><span class="toc-num">11</span><span>一起写购物清单</span></a></li>
+          <li><a href="#history"><span class="toc-num">12</span><span>找到已完成的事</span></a></li>
+        </ol></li>
+        <li><span class="toc-group">第 2 部分——你和其他人</span><ol>
+          <li><a href="#group-page"><span class="toc-num">13</span><span>打开“群组”页面</span></a></li>
+          <li><a href="#make-group"><span class="toc-num">14</span><span>建立你的群组</span></a></li>
+          <li><a href="#invite-code"><span class="toc-num">15</span><span>分享你的邀请码</span></a></li>
+          <li><a href="#join-code"><span class="toc-num">16</span><span>对方输入邀请码</span></a></li>
+          <li><a href="#join-role"><span class="toc-num">17</span><span>对方选择自己的身份</span></a></li>
+          <li><a href="#two-tabs"><span class="toc-num">18</span><span>你的清单现在分成两部分</span></a></li>
+          <li><a href="#ask-someone"><span class="toc-num">19</span><span>请别人做一件事</span></a></li>
+          <li><a href="#what-they-see"><span class="toc-num">20</span><span>对方看到的样子</span></a></li>
+        </ol></li>
+        <li><a href="#nice-to-know"><span>实用小知识</span></a></li>
+        <li><span class="toc-group">Goodlist Premium</span><ol>
+          <li><a href="#premium-smart-lists"><span>智能列表</span></a></li>
+          <li><a href="#premium-remind-before"><span>提前提醒我</span></a></li>
+          <li><a href="#premium-my-stats"><span>我的统计</span></a></li>
+          <li><a href="#premium-themes"><span>额外主题</span></a></li>
+          <li><a href="#premium-repeat-group"><span>群组的重复家务</span></a></li>
+          <li><a href="#premium-widget-buttons"><span>小组件上的完成和已服用（Android）</span></a></li>
+          <li><a href="#premium-med-record"><span>用药记录</span></a></li>
+          <li><a href="#premium-reminders-import"><span>从提醒事项导入（iPhone）</span></a></li>
+          <li><a href="#premium-custom-sounds"><span>你自己的闹钟铃声（Android）</span></a></li>
+          <li><a href="#premium-shopping-lists"><span>更多购物清单</span></a></li>
+          <li><a href="#premium-aisle-sort"><span>按货架区排序</span></a></li>
+          <li><a href="#premium-siri-tasks"><span>用 Siri 添加任务（iPhone）</span></a></li>
+          <li><a href="#premium-second-group"><span>第二个群组</span></a></li>
+          <li><a href="#premium-editable"><span>群组始终可编辑</span></a></li>
+          <li><a href="#premium-grow-group"><span>更大的群组</span></a></li>
+          <li><a href="#premium-share-medicine"><span>共享药品</span></a></li>
+          <li><a href="#premium-store-run"><span>我要去商店</span></a></li>
+          <li><a href="#premium-members-never-pay"><span>成员永远免费</span></a></li>
+        </ol></li>
+        <li><a href="#something-wrong"><span>遇到问题时</span></a></li>
+          </ol>
+        </nav>
+      </details>
+    </div>
+    <article class="reading prose">
+      <div class="guide-intro">
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>每张图片里，<strong>红色虚线框</strong>准确地告诉你该点哪里，红色数字告诉你先后顺序。诀窍就这么简单——找到红框，点它。</div></div>
+        <p><strong>底部的按钮。</strong> 点一下，页面就会切换——按钮只做这一件事，怎么点都不会弄坏任何东西。开始使用药品、群组和购物（添加药品、加入群组或开始一份购物清单）后，它们才会出现在底部。这三个一次最多显示两个。在此之前，可以从设置中打开。</p>
+        <ul>
+            <li><strong>任务</strong>——你的待办清单。这是主页面。</li>
+            <li><strong>日历</strong>——所有带日期的事项，按月排列。</li>
+            <li><strong>药品</strong>——要吃的药，以及什么时候吃。</li>
+            <li><strong>群组</strong>——和你共享的人。一开始是空的，这很正常。</li>
+            <li><strong>购物</strong>——可以和同住的人共享的购物清单。</li>
+            <li><strong>设置</strong>——你的名字、配色、语言、退出登录，以及历史记录的新位置。</li>
+          </ul>
+      </div>
+      <section class="clause" id="create-account">
+        <p class="part-heading">第 1 部分——只有你自己</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">1</span><span>创建账号</span></h2>
+          <a class="permalink" href="#create-account" aria-label="本节链接：创建账号"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">使用 Goodlist 不需要其他人。你一个人也能用得很好。</p>
+        <p>打开 Goodlist。第一个画面会介绍它能做什么。点按“用邮箱注册”，然后：</p>
+        <ul>
+            <li>在第一个框里输入你的<strong>名字</strong>。这一项可以跳过。</li>
+            <li>在第二个框里输入你的<strong>电子邮箱</strong>。</li>
+            <li>想一个<strong>密码</strong>并输入。点按眼睛图标可查看你输入的内容。至少需要 6 个字母或数字。</li>
+            <li>点按<strong>创建账号</strong>。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/01-create-account.png" alt="填好所有框后，点按绿色按钮。" width="1266" height="2532" loading="eager" decoding="async">
+          <figcaption>填好所有框后，点按绿色按钮。</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>如果显示<strong>请查看邮箱</strong>——去你的邮箱，打开 Goodlist 发来的邮件，点按里面的链接。然后回到应用。</div></div>
+        <p><strong>不想设置密码？</strong>改为点按<strong>使用 Google 继续</strong>或<strong>使用 Facebook 继续</strong>，并在打开的页面上同意。你的名字会从那里带过来——之后可以在“设置”里修改。</p>
+      </section>
+      <section class="clause" id="log-in">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">2</span><span>登录</span></h2>
+          <a class="permalink" href="#log-in" aria-label="本节链接：登录"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>已经有账号了？输入邮箱和密码，然后点按<strong>登录</strong>。只需要登录一次——之后应用会记住你。点按密码框里的<strong>眼睛</strong>图标，可以看到你输入的内容。如果你是用 Google 或 Facebook 注册的，就再点一次那个按钮。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/02-log-in.png" alt="你回来时看到的界面。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>你回来时看到的界面。</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>忘记密码？</strong>点按按钮正下方的“忘记密码？”。Goodlist 会给你发一封邮件，里面有设置新密码的链接。</div></div>
+      </section>
+      <section class="clause" id="first-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">3</span><span>添加第一件事</span></h2>
+          <a class="permalink" href="#first-task" aria-label="本节链接：添加第一件事"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>页面顶部写着<strong>单人模式</strong>。意思就是你一个人在用。清单是空的，因为你还没有添加任何内容。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/03-solo-empty.png" alt="空的清单。一切正常。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>空的清单。一切正常。</figcaption>
+        </figure>
+        <p>底部有一个长长的白色输入框，写着“我想要...”</p>
+        <ul>
+            <li>点按这个输入框。键盘会弹出来。</li>
+            <li>输入你想做的事。什么都行。</li>
+            <li>点按输入框旁边的<strong>绿色圆形箭头</strong>。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/04-first-task.png" alt="输入，然后点按箭头。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>输入，然后点按箭头。</figcaption>
+        </figure>
+        <p>就这样。输入框会自动清空，你可以马上输入下一项。想加多少就加多少。</p>
+      </section>
+      <section class="clause" id="speak-a-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">4</span><span>用说的代替打字</span></h2>
+          <a class="permalink" href="#speak-a-task" aria-label="本节链接：用说的代替打字"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EYqIwY6il4c"><span class="icon" aria-hidden="true">&#61886;</span><span>说出来，不用打字 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>输入框旁边有一个<strong>麦克风</strong>。点按它，把要做的事大声说出来，就不用打字了。</p>
+          <ul>
+            <li>点按<strong>麦克风</strong>。第一次使用时，手机会询问是否允许 Goodlist 使用麦克风——点按<strong>允许</strong>。</li>
+            <li>用你的语言说出想做的事。<strong>“买牛奶。”</strong></li>
+            <li>一个面板会显示它听到的文字，方便你核对。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/18-voice.png" alt="点按麦克风，然后直接说。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>点按麦克风，然后直接说。</figcaption>
+        </figure>
+          <p>如果用英语说，它还能听懂一些命令：</p>
+          <ul>
+            <li><strong>“Add call the vet on Friday”</strong>——创建一项当天截止的任务。</li>
+            <li><strong>“Remind me to take out the bins at 8pm”</strong>——创建一项已开启闹钟的任务，手机会在那个时间响铃。</li>
+            <li><strong>“Finish the laundry”</strong>——帮你把这项标记为完成。</li>
+            <li><strong>“Undo”</strong>——恢复你上一次标记完成的任务。</li>
+            <li><strong>“Delete the milk one”</strong>——先询问你，再删除。</li>
+            <li><strong>“Open history”</strong>——打开另一个页面。</li>
+            <li><strong>“Ask Alex to pick up the kids”</strong>——等你有了群组之后（第 2 部分）。</li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>说的内容不在上面的列表里，或者用的是其他语言？文字会直接填进输入框，你可以读一遍、改正错误，再点按箭头。<strong>在你满意之前，什么都不会保存</strong>。</div></div>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>不会录音。</strong>是你自己的手机把声音转成文字。Goodlist 只会收到文字——从不接收声音——而且只有在那个面板打开时，麦克风才会开启。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="drive-mode">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">5</span><span>开车时添加任务</span></h2>
+          <a class="permalink" href="#drive-mode" aria-label="本节链接：开车时添加任务"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=2mD0mdKilmo"><span class="icon" aria-hidden="true">&#61886;</span><span>驾驶模式：免手动添加任务 · 30 秒 · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>请保持目视前方。</strong>删除以及需要选择的操作，会等你停车后再进行。</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p><strong>驾驶模式</strong>让你无需触碰手机即可添加任务。请在出发前设置好，并把手机放在支架上。</p>
+          <ul>
+            <li>点按任务列表顶部的<strong>汽车</strong>图标（或 设置 → 免提 → 驾驶模式），然后点按<strong>开始聆听</strong>。</li>
+            <li>说<strong>“Hey Goodlist”</strong>再说任务：<strong>“Hey Goodlist，明天5点买牛奶。”</strong></li>
+            <li>添加后会有简短提示音，无需看屏幕。可在屏幕上撤销。</li>
+            <li>要结束，请点按<strong>退出驾驶模式</strong>或说<strong>“Hey Goodlist，停止。”</strong></li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>使用 Google 地图时（Android）：</strong>切换到地图后，一个小小的圆形 Goodlist 按钮会浮在上方。点按它并说出任务，地图会立即回来。第一次使用时，Goodlist 会请你允许“显示在其他应用上层”。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="your-list">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">6</span><span>查看你的清单</span></h2>
+          <a class="permalink" href="#your-list" aria-label="本节链接：查看你的清单"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=lenblACPa7M"><span class="icon" aria-hidden="true">&#61886;</span><span>你的清单 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>每项任务都在自己的一张白色小卡片上。</p>
+          <ul>
+            <li>左边的<strong>空心圆圈</strong>表示还没完成。</li>
+            <li>下方灰色的小字会告诉你更多信息，比如截止日期。</li>
+            <li>带删除线的任务是你已经完成的。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/05-my-list.png" alt="四项任务。最下面那项已完成。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>四项任务。最下面那项已完成。</figcaption>
+        </figure>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>要上下移动任务：</strong>用手指按住任务，然后拖到想要的位置。松手。把重要的放在最上面。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="tick-off">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">7</span><span>勾掉一项</span></h2>
+          <a class="permalink" href="#tick-off" aria-label="本节链接：勾掉一项"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>完成任务有两种方法，效果完全一样：</p>
+        <ul>
+            <li><strong>点按任务左边的圆圈</strong>，或者</li>
+            <li>用手指<strong>把任务向左或向右滑</strong>。后面会出现绿色的 ✓ 完成。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/06-swipe-done.png" alt="向右滑会出现 ✓ 完成。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>向右滑会出现 ✓ 完成。</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>勾错了？</strong>再点一下圆圈，它马上就回来。</div></div>
+      </section>
+      <section class="clause" id="change-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">8</span><span>修改任务</span></h2>
+          <a class="permalink" href="#change-task" aria-label="本节链接：修改任务"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=bck0wnSmDZE"><span class="icon" aria-hidden="true">&#61886;</span><span>闹钟一直响，直到你回应 · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=tCacOAAd0rM"><span class="icon" aria-hidden="true">&#61886;</span><span>重复的任务 · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=5LzRav1OW4U"><span class="icon" aria-hidden="true">&#61886;</span><span>按你的方式设闹钟 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>点按任务的<strong>文字</strong>——不是圆圈——来打开它。在这里可以添加备注、截止日期、开启闹钟，然后点按“保存”。</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/07-task-details.png" alt="备注和截止日期都是可选的。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>备注和截止日期都是可选的。</figcaption>
+        </figure>
+          <p><strong>闹钟</strong>只在任务有截止日期时才会出现——除了在日历上显示这项任务，手机还会在那个准确时间响铃。除非你开启，否则它一直是关闭的。</p>
+          <p>闹钟会一直响，直到你回应：点按<strong>关闭闹钟</strong>、<strong>稍后提醒</strong>或<strong>标记为完成</strong>。打开 Goodlist 时，它在屏幕上响铃；关闭应用时，它会每 5 分钟再响一次，直到你回应——只有一条通知，不会堆成一大堆。应用关闭时，可以提前安排几个小时的响铃；打开应用后会安排更多，最长 12 小时。服药提醒也是这样响，只是用<strong>已服用</strong>代替“标记为完成”。</p>
+          <p>“稍后提醒”默认等待 10 分钟。要修改，打开<strong>设置</strong>，选择<strong>稍后提醒</strong>：5、10、15 或 30 分钟，任务闹钟和服药提醒通用。从下一次“稍后提醒”开始生效。</p>
+          <p>服药提醒和任务闹钟的铃声不同，不用看屏幕也知道是哪个到时间了。要修改，打开<strong>设置</strong>，选择<strong>闹钟铃声</strong>：嘀嘀声、叮咚、闹铃或渐升音。选择铃声时会试听几秒。在你修改之前，服药提醒用嘀嘀声，任务闹钟用叮咚。开通高级版后，选择“来自你的手机…”，即可用手机上的任意闹钟铃声响铃，或添加你自己的铃声。</p>
+          <p>想安静一会儿？在<strong>设置</strong>中开启<strong>静音模式</strong>，并选择时长：直到你关闭、1 小时或 8 小时、到明天早上，或到你选择的时间。开启期间，这部手机上的闹钟和服药提醒仍会以通知显示，但没有声音，之后也不会再响。“任务”“药品”和“日历”页面会提示静音模式已开启，并提供关闭按钮。</p>
+          <p>任务有截止日期后，还会出现<strong>重复</strong>。可以选择<strong>每天</strong>、<strong>每周</strong>、<strong>每两周</strong>、在同一日期或同一星期几（比如第二个周日）的<strong>每月</strong>、<strong>选择星期几</strong>并点按想要的日子，或<strong>选择每月的某一天</strong>——比如 15 日这样的日期，或最后一个周五这样的星期几。接下来几次会显示在日历上；在清单里，你会看到今天的那次，或只看到下一次。开通高级版后，你发出的请求也可以重复：每一次都交给群组里的同一个人。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>修改重复任务。</strong>对其中一次的修改只影响那一次，<strong>仅删除这一次</strong>只会删掉那一天。要修改之后所有的，点按<strong>编辑系列</strong>。要结束重复，在那里点按<strong>停止重复</strong>——今天的和你已完成的都会保留。</div></div>
+          <p><strong>标记为完成</strong>和点按圆圈的效果一样。<strong>删除任务</strong>会把它移到已完成的任务里，你可以从那里找回来。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>不会意外丢失</strong>——如果有未保存的修改就离开，会先问你一声。如果想不做任何修改就离开，点按左上角的“取消”或箭头。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="calendar">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">9</span><span>在日历上查看一切</span></h2>
+          <a class="permalink" href="#calendar" aria-label="本节链接：在日历上查看一切"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=veitdAOklX0"><span class="icon" aria-hidden="true">&#61886;</span><span>你的日历 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>点按底部的<strong>日历</strong>。每项你设了日期的任务都会出现在那一天。</p>
+          <ul>
+            <li>日期下面有<strong>圆点</strong>，表示那天有事到期。</li>
+            <li><strong>红色圆点</strong>表示那天还有没做完的事，而且那天已经过去了。</li>
+            <li>带<strong>圆环</strong>的那天就是今天。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/19-calendar.png" alt="点按任意一天，查看当天的安排。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>点按任意一天，查看当天的安排。</figcaption>
+        </figure>
+          <p>点按某一天，当天的任务就会显示在下方，还有一个输入框可以在同一天再添加一项。</p>
+          <p><strong>要把任务移到另一天：</strong>点按任务上的小日历按钮，再点按你想要的日期。点两下就移好了。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>从未设置日期的任务都集中在最下方的<strong>没有日期</strong>一栏。点按其中一项的日历按钮，就能给它安排日期。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="meds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">10</span><span>记录一种药品</span></h2>
+          <a class="permalink" href="#meds" aria-label="本节链接：记录一种药品"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=x2apQ6px6k4"><span class="icon" aria-hidden="true">&#61886;</span><span>看看妈妈有没有吃药 · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=NRNzlcMiP74"><span class="icon" aria-hidden="true">&#61886;</span><span>用药提醒 · 30 秒 · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div>Goodlist 是提醒和记录工具，不是医疗建议。它不会核对剂量或药物相互作用，提醒也可能没有送达——比如通知被关闭或手机关机时。请始终遵医嘱或药师指导。</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>点底部的<strong>药品</strong>。添加第一种药品之前，还没有这个按钮：先进入<strong>设置</strong>，再点<strong>打开药品</strong>。添加药品、服用频率和时间后，Goodlist 会在每次服药时提醒你并保留记录，之后底部就会出现药品按钮。</p>
+          <ul>
+            <li>点按 <strong>+</strong> 按钮，填写名称、剂量和服用时间。</li>
+            <li>第一次开启提醒时，手机会询问是否允许 Goodlist 发送通知——点按<strong>允许</strong>，否则提醒无法送达。</li>
+            <li>到了服药时间，直接在列表里点按<strong>已服用</strong>或<strong>跳过</strong>。</li>
+            <li>提醒会一直响，直到你点按<strong>已服用</strong>、<strong>稍后提醒</strong>或<strong>关闭闹钟</strong>。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/20-meds.png" alt="今天的服药安排，“已服用”和“跳过”就在旁边。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>今天的服药安排，“已服用”和“跳过”就在旁边。</figcaption>
+        </figure>
+          <p>每种药品都会显示本周服用了几次，日历会把每个过去的日子标记为已服、漏服或跳过。</p>
+          <p><strong>让家人知道你是否吃了药。</strong>添加或编辑药品时，点按<strong>与家人共享</strong>：Goodlist 会创建一个家庭群组，把这种药品与它共享，并打开邀请，方便你发给家人。他们加入后，可以看到今天每一剂是已服用、已跳过还是已漏服，但无法更改任何内容。如果某一剂在服药时间一小时内没有记录，他们的手机会收到提醒，除非他们在药品标签页关闭了<strong>漏服时提醒我</strong>。已经在群组里了？那就在<strong>谁可以查看</strong>下选择它。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>记录和提醒都是免费的。</strong>共享药品、让家人查看并收到提醒，需要 Premium：第一次共享药品或拥有第二个群组时，可享 30 天免费试用，无需绑定银行卡。高级版还会在药品标签页底部加入“用药记录”：把最近 30 或 90 天的每一剂药生成 PDF，分享或打印给医生或照护者。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="shopping">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">11</span><span>一起写购物清单</span></h2>
+          <a class="permalink" href="#shopping" aria-label="本节链接：一起写购物清单"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=PO3_JwrLc_8"><span class="icon" aria-hidden="true">&#61886;</span><span>一起用的购物清单 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>点按底部的<strong>购物</strong>。在你有第一份清单之前，还没有购物按钮：前往<strong>设置</strong>，然后点按<strong>打开购物清单</strong>，再点按<strong>开始一份购物清单</strong>。如果你在某个群组中，清单会立即与它共享，家里每个人都能往里添加。</p>
+          <ul>
+            <li>在底部的输入框里写下需要的东西，或点按麦克风说出来。也可以一次加几样：<strong>牛奶、鸡蛋、面包</strong>。在前面加数字表示数量：<strong>2 牛奶</strong>。</li>
+            <li>在店里，点按物品即可勾掉，它会移到下方的<strong>购物车中</strong>。买完后点按<strong>清空</strong>；<strong>撤销</strong>可以全部恢复。</li>
+            <li>你常买的东西会出现在输入框正上方。点一下就能再加上。</li>
+            <li>滑动物品即可删除，或点按<strong>⋯</strong>修改数量、添加备注或删除。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/21-shopping.png" alt="全家共用一份清单，在店里逐项勾掉。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>全家共用一份清单，在店里逐项勾掉。</figcaption>
+        </figure>
+          <p><strong>大家看到的是同一份清单。</strong>群组里有人添加或勾掉物品时，你的手机上也会同步变化。点按清单名称可切换清单，点按铅笔图标可重命名、改为与其他群组共享，或只留给自己。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>一份购物清单免费，共享与否都一样。</strong>Premium 可以添加更多清单（每家商店一份）、按货架区排序，以及<strong>我要去商店</strong>：告诉群组你已在路上，让他们把需要的东西加上。清单所有者的 Premium 对所有共享对象都有效。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="history">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">12</span><span>找到已完成的事</span></h2>
+          <a class="permalink" href="#history" aria-label="本节链接：找到已完成的事"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=kIBuJt1ZNTo"><span class="icon" aria-hidden="true">&#61886;</span><span>找到已完成的事 · 30 秒 · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>全部删除</strong>会一次清空所有历史记录。它会先询问你，因为这无法撤销。</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>点按底部的<strong>设置</strong>，然后点按<strong>已完成的任务</strong>。你完成或删除的所有事都在这里，最新的在前，并附有日期和时间。</p>
+          <ul>
+            <li>↺ 会把任务放回你的待办清单。</li>
+            <li>🗑 会永久删除它。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/08-history.png" alt="已完成的任务，最新的在最上面。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>已完成的任务，最新的在最上面。</figcaption>
+        </figure>
+        </details>
+      </section>
+      <section class="clause" id="group-page">
+        <p class="part-heading">第 2 部分——你和其他人</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">13</span><span>打开“群组”页面</span></h2>
+          <a class="permalink" href="#group-page" aria-label="本节链接：打开“群组”页面"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">前面的一切照常运作。这一部分只是新增功能。群组是一小群人——你的家人或一个小团队——彼此可以请对方做事。</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>你自己的清单依然私密。</strong>群组里的其他人永远看不到它。别人能看到的，只有你明确请他们做的事。</div></div>
+        <p>点任务列表顶部的<strong>单人模式</strong>（加入群组后，也可以点底部的<strong>群组</strong>）。两个按钮只需用其中一个：</p>
+        <ul>
+            <li><strong>创建群组</strong>——你是第一个人。如果是你来建群，就选这个。</li>
+            <li><strong>加入群组</strong>——有人已经建好了群，并给了你一个邀请码。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/09-group-solo.png" alt="还没有群组的时候。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>还没有群组的时候。</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="make-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">14</span><span>建立你的群组</span></h2>
+          <a class="permalink" href="#make-group" aria-label="本节链接：建立你的群组"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=8YSCJkmb6EA"><span class="icon" aria-hidden="true">&#61886;</span><span>建立你的群组 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <ul>
+            <li><strong>起个名字。</strong>你认得出来就行。</li>
+            <li><strong>家庭还是团队？</strong>选一个。这只会改变下一个列表里的用词。</li>
+            <li><strong>你的角色。</strong>家庭可选父亲、母亲、监护人、孩子、其他。团队可选负责人和成员。</li>
+            <li>点按<strong>创建</strong>。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/10-create-group.png" alt="从上到下共四项。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>从上到下共四项。</figcaption>
+        </figure>
+          <p>群组已经建好，目前只有你一个人。</p>
+        </details>
+      </section>
+      <section class="clause" id="invite-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">15</span><span>分享你的邀请码</span></h2>
+          <a class="permalink" href="#invite-code" aria-label="本节链接：分享你的邀请码"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>你的群组现在有了一个<strong>邀请码</strong>——八位字母和数字。别人要靠它才能加入，没有它谁也进不来。</p>
+        <p>点按<strong>分享</strong>，通过消息或邮件发送。消息里附有一个链接，会在合适的地方打开 Goodlist：手机上打开应用（还没安装就打开它在 Google Play 或 App Store 的页面），电脑上打开网页版。直接把代码念给对方听也一样。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/11-invite-code.png" alt="你的群组邀请码。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>你的群组邀请码。</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>邀请码从不使用数字 0、字母 O、数字 1 或字母 I。这是特意设计的，免得大家看混。</div></div>
+      </section>
+      <section class="clause" id="join-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">16</span><span>对方输入邀请码</span></h2>
+          <a class="permalink" href="#join-code" aria-label="本节链接：对方输入邀请码"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">接下来的两步发生在对方的手机上，而不是你的手机上。</p>
+        <p>如果对方打开你的链接，创建账号后邀请码会自动填好。否则，对方安装 Goodlist，创建自己的账号，然后依次点按<strong>群组</strong>和<strong>加入群组</strong>。输入你给的邀请码，再点按“继续”。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/12-join-code.png" alt="在对方的手机上，不是你的。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>在对方的手机上，不是你的。</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="join-role">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">17</span><span>对方选择自己的身份</span></h2>
+          <a class="permalink" href="#join-role" aria-label="本节链接：对方选择自己的身份"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>应用会显示群组名称，让对方确认没有加错。对方选择自己的角色，然后点按<strong>加入</strong>。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/13-join-role.png" alt="每个人都选择自己的角色。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>每个人都选择自己的角色。</figcaption>
+        </figure>
+        <p>现在你们在同一个群组里了，双方都会在“群组”页面看到对方的名字。</p>
+      </section>
+      <section class="clause" id="two-tabs">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">18</span><span>你的清单现在分成两部分</span></h2>
+          <a class="permalink" href="#two-tabs" aria-label="本节链接：你的清单现在分成两部分"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>回到<strong>任务</strong>。顶部现在有两个词。</p>
+        <ul>
+            <li><strong>个人</strong>——你自己的清单，和以前完全一样。依然私密，依然只属于你。</li>
+            <li><strong>请求</strong>——你和群组成员互相请对方做的事。</li>
+          </ul>
+        <p>最上方的名称也变了：原来显示“单人模式”，现在显示你的群组名称。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/14-requested-tab.png" alt="同一个输入框，换了新提示。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>同一个输入框，换了新提示。</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="ask-someone">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">19</span><span>请别人做一件事</span></h2>
+          <a class="permalink" href="#ask-someone" aria-label="本节链接：请别人做一件事"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=s_j8GbrABfA"><span class="icon" aria-hidden="true">&#61886;</span><span>给家人发一份待办清单 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>点按<strong>请求</strong>，输入你想请对方做的事，再点按绿色箭头。</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/15-request-sent.png" alt="“给 Alex”表示你请的是 Alex。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>“给 Alex”表示你请的是 Alex。</figcaption>
+        </figure>
+          <p>和以前一样，点按它可以添加备注或截止日期。改主意了？打开它并点按<strong>取消请求</strong>。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>群组里不止一位其他成员？</strong>输入框上方会出现一排名字。先点按一个名字，再输入——这样应用才知道你指的是谁。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="what-they-see">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">20</span><span>对方看到的样子</span></h2>
+          <a class="permalink" href="#what-they-see" aria-label="本节链接：对方看到的样子"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>在对方的手机上，同一项任务是这样的：</p>
+        <ul>
+            <li>“任务”按钮上会出现一个<strong>红色数字</strong>——表示对方有多少条新请求。对方看过后它就会消失。</li>
+            <li>任务上写着<strong>来自</strong>和你的名字，对方就知道是谁请的。</li>
+            <li>完成后，对方点按圆圈勾掉它。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/16-their-inbox.png" alt="一个红色的 2，以及请求来自谁。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>一个红色的 2，以及请求来自谁。</figcaption>
+        </figure>
+        <p>对方一勾掉，它就会从你的“请求”清单里消失，进入你们双方的历史记录。你不需要刷新任何东西。</p>
+      </section>
+      <section class="clause" id="nice-to-know">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>实用小知识</span></h2>
+          <a class="permalink" href="#nice-to-know" aria-label="本节链接：实用小知识"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c8MUmjd2uz0"><span class="icon" aria-hidden="true">&#61886;</span><span>离线也能用 · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=WZykmM9_vFA"><span class="icon" aria-hidden="true">&#61886;</span><span>主题和语言 · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=vXxS_p-aVgk"><span class="icon" aria-hidden="true">&#61886;</span><span>主屏幕小组件 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>这些都不是必需的。需要的时候它们就在这里。</p>
+          <ul>
+            <li><strong>显示名称</strong>是群组里其他人看到的名字。在“设置”中修改并点按“保存”。</li>
+            <li><strong>主题</strong>会改变整个应用的配色、形状和字体——共有三十二种，每种都有一个会动的小吉祥物，其中三种随 Premium 提供。在设置里点它就能并排查看全部，挑你看着最舒服的就好。</li>
+            <li><strong>语言</strong>默认跟随手机，除非你从十二种语言中另选一种。阿拉伯语从右向左书写，所以选择它时应用会重启一次，把每个屏幕翻转过来。</li>
+            <li><strong>隐私开关</strong>决定你的国家/地区是否计入“Goodlist 在哪里使用”的统计。它使用手机的时区，从不使用你的实际位置。</li>
+            <li><strong>Premium</strong> 显示你的方案。点按它可以更换方案：按月可以改为按年或终身，按年可以改为终身。终身方案永不续订、永不到期，但如果你之前是按月或按年付费，请在你订阅的 Google Play 或 App Store 中取消，让它停止续订。如果 Premium 是别人送你的礼物，它会像其他方案一样显示在这里，限时礼物到期后会自动结束。Premium 还会带来任务页上的智能列表、闹钟前的提前提醒（提前提醒我）、我的统计和三款额外主题——原本免费的功能依然免费。它还加入了群组重复家务、小组件上的“完成”和“已服用”按钮、用药记录，以及来自手机的闹钟铃声。</li>
+            <li><strong>主屏幕小组件</strong>（Android）。长按主屏幕空白处，点“小组件”，找到 Goodlist，把它的小组件拖到屏幕上。它会显示今天到期的事项和今天的药品。点一个任务即可打开。开通高级版后，每一行还会有“完成”或“已服用”按钮，无需打开 Goodlist。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/17-settings.png" alt="设置：你的名字、配色、隐私。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>设置：你的名字、配色、隐私。</figcaption>
+        </figure>
+          <ul>
+            <li><strong>有新版本？</strong> 在 iPhone 上，App Store 有更新版本的 Goodlist 时，会出现一条消息提供“<strong>更新</strong>”，设置 → 帮助 中也会显示“<strong>有可用更新</strong>”。两者都会打开 App Store。在 Android 上，Google Play 会在应用内提供更新，准备好后显示“<strong>重新启动</strong>”。</li>
+            <li><strong>喜欢 Goodlist 吗？</strong>“设置”里有一个<strong>为 Goodlist 评分</strong>的链接，会带你到它在 Google Play 或 App Store 的页面。在那里评分能帮助更多人找到它。</li>
+            <li><strong>告诉朋友，或在电脑上使用。</strong>在手机上，“设置”里有<strong>告诉朋友</strong>，可以把 Goodlist 的链接发给别人；还有<strong>在网页上使用 Goodlist</strong>，会在浏览器中打开同一个应用——在电脑上登录，就能看到你的清单。</li>
+            <li><strong>没有网络？照常使用。</strong>像平时一样添加和勾掉任务。会有一条小提示告诉你已离线，信号恢复后一切都会保存。</li>
+            <li><strong>最多两个群组。</strong>一个家庭群组加一个工作团队，这就是上限。</li>
+            <li><strong>谁能删除什么。</strong>只有创建任务的人才能删除它。如果有人请你做某件事，你可以完成它或取消完成，但不能删掉——那是对方的任务。</li>
+            <li><strong>谁来管理群组。</strong>创建群组的人。这个人可以重命名群组、移除成员，或用“设为所有者”把职责交给别人。其他人可以直接退出。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-smart-lists">
+        <p class="part-heading">Goodlist Premium</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：智能列表</span></h2>
+          <a class="permalink" href="#premium-smart-lists" aria-label="本节链接：Premium：智能列表"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=gxI-4A3CMH0"><span class="icon" aria-hidden="true">&#61886;</span><span>智能列表 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>智能列表帮你把任务分好类，一次只看一种。</p>
+          <ul>
+            <li>在“任务”页面，点按任务上方那一行里的列表：已逾期、未来 7 天、有闹钟或无日期。</li>
+            <li>点按“全部”可再次看到所有任务。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-remind-before">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：提前提醒我</span></h2>
+          <a class="permalink" href="#premium-remind-before" aria-label="本节链接：Premium：提前提醒我"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=oNOWbQutzXg"><span class="icon" aria-hidden="true">&#61886;</span><span>闹钟前的提醒 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>在任务闹钟响起前温和地提醒你，让你有时间做准备。</p>
+          <ul>
+            <li>打开“设置”，在“闹钟”部分找到“提前提醒我”。</li>
+            <li>选择提前 10 分钟、提前 1 小时或提前 1 天。它适用于每个有闹钟的任务。选择“关闭”即可停用。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-my-stats">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：我的统计</span></h2>
+          <a class="permalink" href="#premium-my-stats" aria-label="本节链接：Premium：我的统计"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=HftUM09YhJI"><span class="icon" aria-hidden="true">&#61886;</span><span>我的统计 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>“我的统计”显示你的进展：每周完成的任务、连续天数、按时完成的比例和你最好的一天。</p>
+          <ul>
+            <li>打开“设置”，在“帮助”部分点按“我的统计”。“已完成的任务”里也有入口。</li>
+            <li>只计算你自己完成的任务，数字都在你的手机上算出。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-themes">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：额外主题</span></h2>
+          <a class="permalink" href="#premium-themes" aria-label="本节链接：Premium：额外主题"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=RZdurhUlnTE"><span class="icon" aria-hidden="true">&#61886;</span><span>三款额外主题 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>Premium 带来三个额外主题：午夜海洋、日落柑橘和玫瑰石英。</p>
+          <ul>
+            <li>打开“设置”，点按“主题”。</li>
+            <li>点按三个中的任意一个即可使用。你随时可以换成其他主题。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-repeat-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：群组的重复家务</span></h2>
+          <a class="permalink" href="#premium-repeat-group" aria-label="本节链接：Premium：群组的重复家务"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=mlezZje6VvE"><span class="icon" aria-hidden="true">&#61886;</span><span>群组重复家务 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>请群组里的某人反复做一件事，比如“每周二倒垃圾”，只需开口一次。</p>
+          <ul>
+            <li>像平常一样发出请求：选择对方并设定日期。</li>
+            <li>点按“重复”并选择频率。每一次都发给同一个人，在同一个群组里。只有发出请求的人需要 Premium。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-widget-buttons">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：小组件上的完成和已服用（Android）</span></h2>
+          <a class="permalink" href="#premium-widget-buttons" aria-label="本节链接：Premium：小组件上的完成和已服用（Android）"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=sPf7oBnRywk"><span class="icon" aria-hidden="true">&#61886;</span><span>小组件上的“完成”和“已服用” · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>主屏幕上 Goodlist 小组件的每一行都有自己的按钮，不用打开应用就能打勾。</p>
+          <ul>
+            <li>先添加小组件：长按主屏幕上的空白处，点按“小组件”，找到 Goodlist 并拖到屏幕上。</li>
+            <li>点按任务旁的“完成”，或药品旁的“已服用”。会立即保存。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-med-record">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：用药记录</span></h2>
+          <a class="permalink" href="#premium-med-record" aria-label="本节链接：Premium：用药记录"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=T0fzJuynn8Y"><span class="icon" aria-hidden="true">&#61886;</span><span>给医生看的用药记录 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>清楚记录每一剂药，已服用、已跳过或已漏服，方便分享给医生或照护者。</p>
+          <ul>
+            <li>打开“药品”标签页，滚动到底部，点按“用药记录”。</li>
+            <li>选择最近 30 天或最近 90 天，然后点按“以 PDF 分享”或“打印”。记录在你的手机上生成，在你选择发送去处之前不会发送任何内容。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-reminders-import">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：从提醒事项导入（iPhone）</span></h2>
+          <a class="permalink" href="#premium-reminders-import" aria-label="本节链接：Premium：从提醒事项导入（iPhone）"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>把 Apple 提醒事项里还没完成的项目，作为你自己的任务复制到 Goodlist。</p>
+        <ul>
+            <li>打开“设置”，找到“从提醒事项导入”。</li>
+            <li>选择要搬过来的列表，下一步再选择具体的提醒事项。</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-custom-sounds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：你自己的闹钟铃声（Android）</span></h2>
+          <a class="permalink" href="#premium-custom-sounds" aria-label="本节链接：Premium：你自己的闹钟铃声（Android）"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c6MRKw97zgc"><span class="icon" aria-hidden="true">&#61886;</span><span>你自己的闹钟铃声 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>用手机上的任何声音作为闹钟和用药提醒。</p>
+          <ul>
+            <li>打开“设置”，找到“闹钟铃声”。</li>
+            <li>点按“来自你的手机…”并选择一个声音。药品和任务可以各用各的铃声。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-shopping-lists">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：更多购物清单</span></h2>
+          <a class="permalink" href="#premium-shopping-lists" aria-label="本节链接：Premium：更多购物清单"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=o2uowFu9EWo"><span class="icon" aria-hidden="true">&#61886;</span><span>每家商店一份购物清单 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>为每家商店单独建一份清单——超市、药店、五金店——每份都可以与群组共享，也可以只给自己。</p>
+          <ul>
+            <li>点按购物页面顶部的清单名称，然后点按新清单。</li>
+            <li>你的第一份清单始终免费。Premium 到期后，其他清单仍可查看，也可以删除。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-aisle-sort">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：按货架区排序</span></h2>
+          <a class="permalink" href="#premium-aisle-sort" aria-label="本节链接：Premium：按货架区排序"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=6lo0055Tsyc"><span class="icon" aria-hidden="true">&#61886;</span><span>按货架区排序 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>物品会按货架区自动归类——蔬果、乳品、冷冻食品等——顺序与你逛商店的路线一致。</p>
+          <ul>
+            <li>点按清单名称下方的按货架区即可开启或关闭。</li>
+            <li>某样东西放错了区？点按 ⋯ 选择正确的货架区。清单会记住，对所有使用者生效。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-siri-tasks">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：用 Siri 添加任务（iPhone）</span></h2>
+          <a class="permalink" href="#premium-siri-tasks" aria-label="本节链接：Premium：用 Siri 添加任务（iPhone）"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>不用打开 Goodlist 也能添加任务：告诉 Siri，任务就会加到你的任务里。</p>
+        <ul>
+            <li>对 Siri 说“在Goodlist中添加任务”。Siri 会问任务是什么。用一个词或一句话回答，就会加到你的任务里。</li>
+            <li>打开“设置”，找到“Siri”，可以查看所有说法，或在“快捷指令”App 里自定义说法。</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-second-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：第二个群组</span></h2>
+          <a class="permalink" href="#premium-second-group" aria-label="本节链接：Premium：第二个群组"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=Bee04IwUK5M"><span class="icon" aria-hidden="true">&#61886;</span><span>第二个群组 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>拥有两个群组，比如一个给家人，一个给团队。</p>
+          <ul>
+            <li>打开“群组”标签页，点按“创建群组”。</li>
+            <li>给它起个名字，然后把邀请码分享给你想邀请的人。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-editable">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：群组始终可编辑</span></h2>
+          <a class="permalink" href="#premium-editable" aria-label="本节链接：Premium：群组始终可编辑"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=YuJ2acJKneo"><span class="icon" aria-hidden="true">&#61886;</span><span>始终可编辑的群组 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>有了 Premium，你拥有的每个群组都完全可编辑：成员可以互相发出请求，你也可以重命名群组、添加新成员。</p>
+          <ul>
+            <li>无论有没有 Premium，你的第一个群组都始终可编辑。</li>
+            <li>如果你拥有第二个群组时 Premium 到期，该群组会变为只读：大家仍能看到所有内容，但在你重新订阅之前无法做任何更改。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-grow-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：更大的群组</span></h2>
+          <a class="permalink" href="#premium-grow-group" aria-label="本节链接：Premium：更大的群组"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=IxU0oqX94D4"><span class="icon" aria-hidden="true">&#61886;</span><span>更大的群组 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>免费方案下一个群组最多 5 名成员。有了 Premium，你拥有的群组可以扩大到 20 人。</p>
+          <ul>
+            <li>照常邀请更多人：在“群组”标签页分享你群组的邀请码。</li>
+            <li>只有群组的所有者需要 Premium。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-share-medicine">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：共享药品</span></h2>
+          <a class="permalink" href="#premium-share-medicine" aria-label="本节链接：Premium：共享药品"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EzZG_tQ0jeU"><span class="icon" aria-hidden="true">&#61886;</span><span>与家人共享药品 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>让家人知道你有没有吃药。他们会看到今天每一剂药是已服用、已跳过还是已漏服；如果一小时内没有记录，他们会收到提醒。</p>
+          <ul>
+            <li>添加或编辑药品时，点按“与家人共享”。Goodlist 会创建一个家庭群组，并打开邀请供你发送。</li>
+            <li>已经在群组里了？改为在“谁可以查看”中选择它。他们可以看到这个药品，但不能做任何更改。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-store-run">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：我要去商店</span></h2>
+          <a class="permalink" href="#premium-store-run" aria-label="本节链接：Premium：我要去商店"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=66Fm36MXAmQ"><span class="icon" aria-hidden="true">&#61886;</span><span>“我要去商店” · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>告诉群组你正在路上，让他们在你到店前把需要的东西加上。</p>
+          <ul>
+            <li>在共享清单中点按我要去商店。群组中的其他人都会收到通知。</li>
+            <li>每份清单每 30 分钟最多发送一次，任何人都可以在清单设置中关闭这些提醒。</li>
+            <li>如果清单所有者有 Premium，所有共享对象都能使用。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-members-never-pay">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：成员永远免费</span></h2>
+          <a class="permalink" href="#premium-members-never-pay" aria-label="本节链接：Premium：成员永远免费"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=UttKdTveep0"><span class="icon" aria-hidden="true">&#61886;</span><span>成员永远不用付费 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 阅读分步说明</summary>
+          <p>Premium 按所有者计算，而不是按人计算：只有群组的所有者需要它。</p>
+          <ul>
+            <li>你邀请的人免费加入，不需要购买任何东西。</li>
+            <li>更大的群组、第二个群组和可编辑的群组，都来自所有者的 Premium。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="something-wrong">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>遇到问题时</span></h2>
+          <a class="permalink" href="#something-wrong" aria-label="本节链接：遇到问题时"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>提示邀请码无效。</strong>逐个检查每个字符，再慢慢重新输入一遍。邀请码里从来没有数字 0 或字母 O。如果还是不行，请对方重新发一次。</p>
+        <p><strong>提示群组已满。</strong>免费方案下一个群组最多 5 名成员，所有者有 Premium 时最多 20 名。请所有者腾出位置或升级，然后再用同一个邀请码试一次。</p>
+        <p><strong>不小心点了圆圈。</strong>再点一下，它就回来了。如果你已经离开了那个页面，前往“设置 → 已完成的任务”并点按 ↺。</p>
+        <p><strong>看不到朋友的任务。</strong>这是正常的——本来就看不到。你只能看到别人明确请你做的事。</p>
+        <p><strong>没有“请求”标签。</strong>只有加入群组后才会出现。前往“群组”，创建或加入一个群组。</p>
+        <p><strong>没有麦克风按钮。</strong>并不是每部手机、每个网页浏览器都能听声音。如果你的设备不支持，Goodlist 会隐藏这个按钮，而不是提供一个用不了的按钮——其他一切照常，你随时可以打字。</p>
+        <p><strong>闹钟或服药提醒没有出现。</strong>先确认静音模式已关闭（设置）。然后打开“日历”：如果有什么在阻止闹钟，顶部会有提示框说明，并提供修复按钮（允许闹钟、允许精确闹钟或打开设置）。Goodlist 需要获得发送通知的权限——在 Android 上，还需要开启“闹钟和提醒”，才能准时到分钟响起，而不是晚几分钟。如果当时手机关机或处于深度休眠，提醒也可能延迟。</p>
+        <p><strong>无法删除账号。</strong>如果你是一个仍有其他成员的群组的所有者，Goodlist 会阻止你——否则你会把他们的群组一起带走。先用“设为所有者”把群组交出去，或先移除其他成员。</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Goodlist 里几乎没有什么是不可挽回的。勾掉的都能取消，删除的也能从已完成的任务里找回来。</div></div>
+      </section>
+    </article>
+  </div>
+  <section id="download" tabindex="-1" class="closing page-closing" aria-labelledby="closing-heading"><div class="wrap">
+    <h2 id="closing-heading">想试试 Goodlist 吗？</h2>
+    <div class="install">
+      <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=zh_CN&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dguide_page">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-lead">在</span> <span class="store-name">Google Play</span> <span class="store-lead">上获取</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-lead">在</span> <span class="store-name">App Store</span> <span class="store-lead">下载</span></span>
+      </a>
+    </div>
+    <p class="closing-note">卡在某一步了？发邮件到 <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a>，我们来帮你。</p>
+  </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/zh-hans/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="帮助与法律信息">
+        <a href="/goodlist/zh-hans/guide/" aria-current="page">指南</a>
+        <a href="/goodlist/zh-hans/legal/privacy/">隐私</a>
+        <a href="/goodlist/zh-hans/legal/terms/">条款</a>
+        <a href="/goodlist/zh-hans/legal/delete-account/">删除账号</a>
+        <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="语言">
+      <a href="/goodlist/guide/" lang="en" hreflang="en">English</a>
+      <a href="/goodlist/hi/guide/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/es/guide/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/ar/guide/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/guide/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/guide/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/ru/guide/" lang="ru" hreflang="ru">Русский</a>
+      <a href="/goodlist/id/guide/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/guide/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/guide/" lang="ja" hreflang="ja">日本語</a>
+      <a href="/goodlist/fil/guide/" lang="fil" hreflang="fil">Filipino</a>
+    </nav>
+    <p>Goodlist — 有问题？ <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
+</body>
+</html>

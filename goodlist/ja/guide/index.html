@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="ja" data-theme="dark" data-ambient="calm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
+<title>Goodlist の使い方 · Goodlist</title>
+<meta name="description" content="すべての手順に画像付き。経験は不要です。 ステップごとに画像付きで説明するガイドです。">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/ja/guide/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/guide/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/guide/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/guide/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/guide/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/guide/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/guide/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/guide/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/guide/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/guide/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/guide/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/guide/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/guide/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/guide/">
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
+    }
+  </script>
+
+
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
+  </div>
+  <a class="skip" href="#main">コンテンツへスキップ</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/ja/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="メインメニュー">
+        <button class="menu-toggle" type="button" aria-label="メニュー" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="/goodlist/ja/#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>スクリーンショット</a>
+          <a href="/goodlist/ja/#about"><span class="icon" aria-hidden="true">&#61831;</span>できること</a>
+          <a class="nav-explore" href="/goodlist/ja/#features"><span class="icon" aria-hidden="true">&#61740;</span>主な機能</a>
+          <a class="nav-pricing" href="/goodlist/ja/#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>料金とプライバシー</a>
+          <a href="/goodlist/ja/#faq"><span class="icon" aria-hidden="true">&#61826;</span>よくある質問</a>
+          <a href="/goodlist/ja/guide/" aria-current="page"><span class="icon" aria-hidden="true">&#61731;</span>ガイド</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>ブラウザで使う<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="ライトモードに切り替え" title="ライトモードに切り替え" data-to-light="ライトモードに切り替え" data-to-dark="ダークモードに切り替え" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">Goodlist を入手</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="page">
+  <nav class="doc-nav wrap" aria-label="ヘルプと法的情報のページ">
+    <a href="/goodlist/ja/guide/" aria-current="page">ガイド</a>
+    <a href="/goodlist/ja/legal/privacy/">プライバシー</a>
+    <a href="/goodlist/ja/legal/terms/">利用規約</a>
+    <a href="/goodlist/ja/legal/delete-account/">アカウント削除</a>
+    <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+  </nav>
+  <header class="page-hero wrap">
+    <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="/goodlist/ja/">ホーム</a></li></ol></nav>
+    <h1>Goodlist の使い方</h1>
+    <p class="page-lede">すべての手順に画像付き。経験は不要です。</p>
+    <ul class="page-meta"><li><span class="icon" aria-hidden="true">&#61841;</span><span><strong>20</strong> ステップ・2 パート</span></li><li><span class="icon" aria-hidden="true">&#61887;</span><span>短い動画 <strong>33</strong> 本</span></li></ul>
+    <div class="page-actions"><a class="button button-primary" href="https://www.youtube.com/watch?v=vKfUx3kBkrI"><span class="icon" aria-hidden="true">&#61887;</span> 90 秒のツアーを見る</a>
+      <a class="button button-alt" href="https://www.youtube.com/playlist?list=PLHeYqAGLIV80"><span class="icon" aria-hidden="true">&#61978;</span> YouTube のチュートリアル一覧</a></div>
+    <p class="hero-note">動画は英語で、画面に文字が表示されます。</p>
+  </header>
+  <div class="doc-layout wrap">
+    <div class="doc-toc">
+      <details class="toc">
+        <summary><span class="icon" aria-hidden="true">&#61841;</span> このページの内容</summary>
+        <nav class="toc-nav" aria-label="このページの内容">
+          <ol>
+        <li><span class="toc-group">パート1 — ひとりで使う</span><ol>
+          <li><a href="#create-account"><span class="toc-num">1</span><span>アカウントを作る</span></a></li>
+          <li><a href="#log-in"><span class="toc-num">2</span><span>ログインする</span></a></li>
+          <li><a href="#first-task"><span class="toc-num">3</span><span>最初のタスクを追加する</span></a></li>
+          <li><a href="#speak-a-task"><span class="toc-num">4</span><span>入力する代わりに話す</span></a></li>
+          <li><a href="#drive-mode"><span class="toc-num">5</span><span>運転中にタスクを追加</span></a></li>
+          <li><a href="#your-list"><span class="toc-num">6</span><span>リストを見る</span></a></li>
+          <li><a href="#tick-off"><span class="toc-num">7</span><span>完了にする</span></a></li>
+          <li><a href="#change-task"><span class="toc-num">8</span><span>タスクを変更する</span></a></li>
+          <li><a href="#calendar"><span class="toc-num">9</span><span>カレンダーで全体を見る</span></a></li>
+          <li><a href="#meds"><span class="toc-num">10</span><span>お薬を管理する</span></a></li>
+          <li><a href="#shopping"><span class="toc-num">11</span><span>みんなで買い物リストを作る</span></a></li>
+          <li><a href="#history"><span class="toc-num">12</span><span>終わったものを見つける</span></a></li>
+        </ol></li>
+        <li><span class="toc-group">パート2 — ほかの人と使う</span><ol>
+          <li><a href="#group-page"><span class="toc-num">13</span><span>グループのページを開く</span></a></li>
+          <li><a href="#make-group"><span class="toc-num">14</span><span>グループを作る</span></a></li>
+          <li><a href="#invite-code"><span class="toc-num">15</span><span>コードを伝える</span></a></li>
+          <li><a href="#join-code"><span class="toc-num">16</span><span>相手がコードを入力する</span></a></li>
+          <li><a href="#join-role"><span class="toc-num">17</span><span>相手が役割を選ぶ</span></a></li>
+          <li><a href="#two-tabs"><span class="toc-num">18</span><span>リストが2つに分かれる</span></a></li>
+          <li><a href="#ask-someone"><span class="toc-num">19</span><span>誰かに頼む</span></a></li>
+          <li><a href="#what-they-see"><span class="toc-num">20</span><span>相手に見えるもの</span></a></li>
+        </ol></li>
+        <li><a href="#nice-to-know"><span>知っておくと便利</span></a></li>
+        <li><span class="toc-group">Goodlist Premium</span><ol>
+          <li><a href="#premium-smart-lists"><span>スマートリスト</span></a></li>
+          <li><a href="#premium-remind-before"><span>事前に知らせる</span></a></li>
+          <li><a href="#premium-my-stats"><span>マイ統計</span></a></li>
+          <li><a href="#premium-themes"><span>追加のテーマ</span></a></li>
+          <li><a href="#premium-repeat-group"><span>グループの繰り返し家事</span></a></li>
+          <li><a href="#premium-widget-buttons"><span>ウィジェットの完了・服用済みボタン（Android）</span></a></li>
+          <li><a href="#premium-med-record"><span>お薬の記録</span></a></li>
+          <li><a href="#premium-reminders-import"><span>リマインダーから読み込む（iPhone）</span></a></li>
+          <li><a href="#premium-custom-sounds"><span>自分のアラーム音（Android）</span></a></li>
+          <li><a href="#premium-shopping-lists"><span>買い物リストを増やす</span></a></li>
+          <li><a href="#premium-aisle-sort"><span>売り場ごとに並べる</span></a></li>
+          <li><a href="#premium-siri-tasks"><span>Siriでタスクを追加（iPhone）</span></a></li>
+          <li><a href="#premium-second-group"><span>2つ目のグループ</span></a></li>
+          <li><a href="#premium-editable"><span>グループをずっと編集可能に</span></a></li>
+          <li><a href="#premium-grow-group"><span>もっと大きなグループ</span></a></li>
+          <li><a href="#premium-share-medicine"><span>お薬を共有</span></a></li>
+          <li><a href="#premium-store-run"><span>これから買い物</span></a></li>
+          <li><a href="#premium-members-never-pay"><span>メンバーは無料</span></a></li>
+        </ol></li>
+        <li><a href="#something-wrong"><span>うまくいかないとき</span></a></li>
+          </ol>
+        </nav>
+      </details>
+    </div>
+    <article class="reading prose">
+      <div class="guide-intro">
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>どの画像でも、<strong>赤い点線の枠</strong>がタップする場所を、赤い数字が順番を示しています。コツはそれだけ — 赤い枠を見つけて、タップしましょう。</div></div>
+        <p><strong>下のボタン。</strong> どれかをタップするとページが切り替わります。ボタンの役割はそれだけで、タップして何かが壊れることはありません。お薬・グループ・買い物は、使い始めると（お薬を追加する、グループに参加する、買い物リストを始める）そこに表示されます。同時に表示できるのは 3 つのうち 2 つです。それまでは設定から開けます。</p>
+        <ul>
+            <li><strong>タスク</strong> — やることのリスト。ここがメインのページです。</li>
+            <li><strong>カレンダー</strong> — 日付のあるものすべてを月ごとに表示します。</li>
+            <li><strong>お薬</strong> — 飲むお薬と、その時間。</li>
+            <li><strong>グループ</strong> — 共有する相手。最初は空ですが、それで大丈夫です。</li>
+            <li><strong>買い物</strong> — 一緒に暮らす人と共有できる買い物リスト。</li>
+            <li><strong>設定</strong> — 名前、色、言語、ログアウト、そして履歴の新しい場所。</li>
+          </ul>
+      </div>
+      <section class="clause" id="create-account">
+        <p class="part-heading">パート1 — ひとりで使う</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">1</span><span>アカウントを作る</span></h2>
+          <a class="permalink" href="#create-account" aria-label="このセクションへのリンク：アカウントを作る"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Goodlist を使うのに、ほかの人は必要ありません。ひとりでもしっかり使えます。</p>
+        <p>Goodlist を開きます。最初の画面で何ができるかがわかります。「メールで登録」をタップして、次を入力します。</p>
+        <ul>
+            <li>1つ目の欄に<strong>名前</strong>を入力します。ここは飛ばしてもかまいません。</li>
+            <li>2つ目の欄に<strong>メールアドレス</strong>を入力します。</li>
+            <li><strong>パスワード</strong>を決めて入力します。目のアイコンをタップすると入力内容を確認できます。6文字以上の英数字にしてください。</li>
+            <li><strong>アカウントを作成</strong>をタップします。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/01-create-account.png" alt="欄を埋めたら、緑のボタンをタップします。" width="1266" height="2532" loading="eager" decoding="async">
+          <figcaption>欄を埋めたら、緑のボタンをタップします。</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>メールを確認して</strong>と表示されたら — メールを開き、Goodlist からのメッセージにあるリンクをタップしてください。そのあとアプリに戻ります。</div></div>
+        <p><strong>パスワードを作りたくない場合は？</strong>代わりに<strong>Google で続ける</strong>か<strong>Facebook で続ける</strong>をタップし、開いたページで許可してください。名前はそこから引き継がれます — あとで設定から変更できます。</p>
+      </section>
+      <section class="clause" id="log-in">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">2</span><span>ログインする</span></h2>
+          <a class="permalink" href="#log-in" aria-label="このセクションへのリンク：ログインする"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>アカウントをお持ちですか？メールアドレスとパスワードを入力して<strong>ログイン</strong>をタップします。これは1回だけでOK — 次からはアプリが覚えています。パスワード欄の<strong>目のアイコン</strong>をタップすると、入力した内容を確認できます。Google や Facebook で登録した場合は、もう一度そのボタンをタップしてください。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/02-log-in.png" alt="戻ってきたときに表示される画面。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>戻ってきたときに表示される画面。</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>パスワードを忘れたら？</strong>ボタンのすぐ下にある「パスワードをお忘れですか？」をタップします。新しいパスワードを作るためのリンクがメールで届きます。</div></div>
+      </section>
+      <section class="clause" id="first-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">3</span><span>最初のタスクを追加する</span></h2>
+          <a class="permalink" href="#first-task" aria-label="このセクションへのリンク：最初のタスクを追加する"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>ページの上に<strong>ひとりモード</strong>と表示されています。ひとりで使っている、という意味です。まだ何も入れていないので、リストは空です。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/03-solo-empty.png" alt="空のリスト。問題ありません。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>空のリスト。問題ありません。</figcaption>
+        </figure>
+        <p>画面下に「やりたいこと...」と書かれた長い白い入力欄があります。</p>
+        <ul>
+            <li>その欄をタップします。キーボードが出てきます。</li>
+            <li>やりたいことを入力します。何でもかまいません。</li>
+            <li>欄の横にある<strong>丸い緑の矢印</strong>をタップします。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/04-first-task.png" alt="入力して、矢印をタップ。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>入力して、矢印をタップ。</figcaption>
+        </figure>
+        <p>これで完了です。欄は自動で空になるので、すぐに次を入力できます。好きなだけ追加しましょう。</p>
+      </section>
+      <section class="clause" id="speak-a-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">4</span><span>入力する代わりに話す</span></h2>
+          <a class="permalink" href="#speak-a-task" aria-label="このセクションへのリンク：入力する代わりに話す"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EYqIwY6il4c"><span class="icon" aria-hidden="true">&#61886;</span><span>入力せずに話す · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>入力欄の横に<strong>マイク</strong>があります。タップして、入力する代わりにタスクを声に出して言いましょう。</p>
+          <ul>
+            <li><strong>マイク</strong>をタップします。初回は、Goodlist がマイクを使ってよいかスマートフォンが確認するので、<strong>許可</strong>をタップします。</li>
+            <li>やりたいことを、あなたの言語で話します。<strong>「牛乳を買う」</strong></li>
+            <li>聞き取った言葉がパネルに表示されるので、確認できます。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/18-voice.png" alt="マイクをタップして、話すだけ。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>マイクをタップして、話すだけ。</figcaption>
+        </figure>
+          <p>英語で話すと、次のようなコマンドも理解します：</p>
+          <ul>
+            <li><strong>“Add call the vet on Friday”</strong> — その日が期限のタスクを作ります。</li>
+            <li><strong>“Remind me to take out the bins at 8pm”</strong> — アラームがオンになったタスクを作り、その時刻にスマートフォンが鳴ります。</li>
+            <li><strong>“Finish the laundry”</strong> — そのタスクを完了にします。</li>
+            <li><strong>“Undo”</strong> — 最後に完了にしたものを元に戻します。</li>
+            <li><strong>“Delete the milk one”</strong> — 確認してから削除します。</li>
+            <li><strong>“Open history”</strong> — 別のページを開きます。</li>
+            <li><strong>“Ask Alex to pick up the kids”</strong> — グループができたら使えます（パート2）。</li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>このリストにないことや、ほかの言語で話した場合は？言葉がそのまま入力欄に入るので、読んで、間違いを直して、矢印をタップしてください。<strong>納得するまで何も保存されません</strong>。</div></div>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>録音はされません。</strong>声を文字にするのは、あなた自身のスマートフォンです。Goodlist が受け取るのは文字だけで、音声は一切受け取りません。マイクがオンになるのは、そのパネルが開いている間だけです。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="drive-mode">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">5</span><span>運転中にタスクを追加</span></h2>
+          <a class="permalink" href="#drive-mode" aria-label="このセクションへのリンク：運転中にタスクを追加"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=2mD0mdKilmo"><span class="icon" aria-hidden="true">&#61886;</span><span>運転モード：ハンズフリーで追加 · 30 秒 · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>視線は道路に。</strong>削除や選択が必要な操作は、駐車してから行えます。</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p><strong>運転モード</strong>なら、スマートフォンに触れずにタスクを追加できます。運転前に、スマートフォンをホルダーに置いて準備してください。</p>
+          <ul>
+            <li>タスク一覧の上の<strong>車</strong>をタップ（または 設定 → ハンズフリー → 運転モード）し、<strong>聞き取りを開始</strong>をタップします。</li>
+            <li><strong>「Hey Goodlist」</strong>と言ってからタスクを話します：<strong>「Hey Goodlist、明日5時に牛乳を買う」</strong></li>
+            <li>追加されると短い音が鳴るので、画面を見る必要はありません。取り消しは画面から行えます。</li>
+            <li>終了するには<strong>運転モードを終了</strong>をタップするか、<strong>「Hey Goodlist、ストップ」</strong>と言います。</li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Google マップ使用時（Android）：</strong>地図に切り替えると、Goodlist の小さな丸いボタンが上に浮かびます。タップしてタスクを話すと、すぐに地図に戻ります。初回は「他のアプリの上に重ねて表示」の許可を求められます。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="your-list">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">6</span><span>リストを見る</span></h2>
+          <a class="permalink" href="#your-list" aria-label="このセクションへのリンク：リストを見る"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=lenblACPa7M"><span class="icon" aria-hidden="true">&#61886;</span><span>あなたのリスト · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>タスクは1つずつ、小さな白いカードに表示されます。</p>
+          <ul>
+            <li>左の<strong>空の丸</strong>は、まだ終わっていないという意味です。</li>
+            <li>下の小さなグレーの文字は、期限などの補足情報です。</li>
+            <li>取り消し線が引かれたタスクは、もう終わったものです。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/05-my-list.png" alt="4つのタスク。いちばん下は完了済み。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>4つのタスク。いちばん下は完了済み。</figcaption>
+        </figure>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>タスクを上下に動かすには：</strong>指で押したまま、好きな場所へスライドして離します。大事なものを上に置きましょう。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="tick-off">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">7</span><span>完了にする</span></h2>
+          <a class="permalink" href="#tick-off" aria-label="このセクションへのリンク：完了にする"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>タスクを完了にする方法は2つあり、どちらもまったく同じ結果になります：</p>
+        <ul>
+            <li>タスクの左にある<strong>丸をタップ</strong>する、または</li>
+            <li>指で<strong>タスクを左右どちらかにスライド</strong>する。後ろに緑の ✓ 完了 が出てきます。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/06-swipe-done.png" alt="右にスライドすると ✓ 完了 が表示されます。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>右にスライドすると ✓ 完了 が表示されます。</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>違うものを完了にしてしまったら？</strong>もう一度丸をタップすれば、すぐに戻ります。</div></div>
+      </section>
+      <section class="clause" id="change-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">8</span><span>タスクを変更する</span></h2>
+          <a class="permalink" href="#change-task" aria-label="このセクションへのリンク：タスクを変更する"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=bck0wnSmDZE"><span class="icon" aria-hidden="true">&#61886;</span><span>応答するまで鳴り続けるアラーム · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=tCacOAAd0rM"><span class="icon" aria-hidden="true">&#61886;</span><span>くり返すタスク · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=5LzRav1OW4U"><span class="icon" aria-hidden="true">&#61886;</span><span>思い通りのアラーム · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>丸ではなく、タスクの<strong>文字</strong>をタップすると開きます。ここでメモや期限を追加したり、アラームをオンにしたりして、保存をタップします。</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/07-task-details.png" alt="メモと期限は任意です。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>メモと期限は任意です。</figcaption>
+        </figure>
+          <p><strong>アラーム</strong>は、タスクに期限があるときだけ表示されます — カレンダーに表示されるのに加えて、ちょうどその時刻にスマートフォンが鳴ります。オンにしない限りオフのままです。</p>
+          <p>アラームは応答するまで鳴り続けます：<strong>アラームを止める</strong>、<strong>スヌーズ</strong>、<strong>完了にする</strong>のいずれかをタップします。Goodlist を開いているときは画面上で鳴り、閉じているときは応答するまで5分ごとに鳴り直します — 通知が山のように溜まることはなく、1件の通知です。閉じたままなら2時間ほど先まで鳴らす準備をし、アプリを開くと最大12時間先まで準備します。お薬のリマインダーも同じように鳴り、「完了にする」の代わりに<strong>服用済み</strong>が表示されます。</p>
+          <p>スヌーズは標準で10分です。変更するには<strong>設定</strong>を開いて<strong>スヌーズ</strong>を選びます：5、10、15、30分から選べ、タスクのアラームにもお薬のリマインダーにも共通です。次のスヌーズから反映されます。</p>
+          <p>お薬のリマインダーとタスクのアラームは違う音で鳴るので、画面を見なくてもどちらか分かります。変更するには<strong>設定</strong>を開いて<strong>アラーム音</strong>を選びます：ビープ、チャイム、ベル、上昇音から選べます。選ぶと数秒間再生されます。変更するまでは、お薬はビープ、タスクはチャイムで鳴ります。プレミアムなら「スマートフォンから…」を選んで、スマートフォンのアラーム音や自分で追加した音で鳴らせます。</p>
+          <p>しばらく静かにしたいときは？<strong>設定</strong>で<strong>サイレントモード</strong>をオンにして、期間を選びます：オフにするまで、1時間または8時間、明日の朝まで、または指定した時刻まで。オンの間も、このスマートフォンのアラームとお薬のリマインダーは通知として表示されますが、音は鳴らず、あとで鳴ることもありません。タスク、お薬、カレンダーにはサイレントモード中であることが表示され、オフにするボタンもあります。</p>
+          <p><strong>繰り返す</strong>も、タスクに期限があると表示されます。<strong>毎日</strong>、<strong>毎週</strong>、<strong>2週間ごと</strong>、同じ日付または同じ曜日（第2日曜日など）の<strong>毎月</strong>、<strong>曜日を選ぶ</strong>で好きな曜日をタップ、または<strong>毎月の日を選ぶ</strong> — 15日のような日付か、最終金曜日のような曜日 — から選びます。この先の分はカレンダーに表示され、リストには今日の分か次の1件だけが表示されます。プレミアムなら、自分が出した依頼もくり返せます。毎回、グループの同じ人に届きます。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>繰り返しタスクを変更するとき。</strong>1件を編集しても、変わるのはその1件だけです。<strong>この1件を削除</strong>はその日の分だけを消します。この先のすべてを変えるには<strong>シリーズを編集</strong>をタップします。終わりにするには、そこで<strong>繰り返しを停止</strong>をタップします — 今日の分と完了済みのものは残ります。</div></div>
+          <p><strong>完了にする</strong>は丸をタップするのと同じです。<strong>タスクを削除</strong>は完了したタスクに移します。そこから元に戻せます。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>うっかり失うことはありません</strong> — 保存していない変更があるまま戻ろうとすると、先に確認されます。何も変えずに戻るには、左上のキャンセルか矢印をタップします。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="calendar">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">9</span><span>カレンダーで全体を見る</span></h2>
+          <a class="permalink" href="#calendar" aria-label="このセクションへのリンク：カレンダーで全体を見る"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=veitdAOklX0"><span class="icon" aria-hidden="true">&#61886;</span><span>カレンダー · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>画面下の<strong>カレンダー</strong>をタップします。日付を設定したタスクは、すべてその日に表示されます。</p>
+          <ul>
+            <li>日付の下の<strong>点</strong>は、その日に期限のものがあるという意味です。</li>
+            <li><strong>赤い点</strong>は、その日に終わっていないものがあり、しかもその日がもう過ぎているという意味です。</li>
+            <li><strong>輪</strong>で囲まれた日が今日です。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/19-calendar.png" alt="日付をタップすると、その日の予定が見られます。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>日付をタップすると、その日の予定が見られます。</figcaption>
+        </figure>
+          <p>日付をタップすると下にその日のタスクが表示され、同じ日にもう1つ追加する欄もあります。</p>
+          <p><strong>タスクを別の日に移すには：</strong>タスクの小さなカレンダーボタンをタップし、移したい日をタップします。2回のタップで完了です。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>日付を設定していないタスクは、下の<strong>日付なし</strong>にまとめられています。そのカレンダーボタンをタップすれば、日付を設定できます。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="meds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">10</span><span>お薬を管理する</span></h2>
+          <a class="permalink" href="#meds" aria-label="このセクションへのリンク：お薬を管理する"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=x2apQ6px6k4"><span class="icon" aria-hidden="true">&#61886;</span><span>母が薬を飲んだか確認する · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=NRNzlcMiP74"><span class="icon" aria-hidden="true">&#61886;</span><span>お薬のリマインダー · 30 秒 · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div>Goodlist はリマインダーと記録のためのもので、医療上の助言ではありません。用量や飲み合わせは確認しません。また、通知がオフだったりスマートフォンの電源が切れていたりすると、リマインダーが届かないことがあります。必ず医師や薬剤師の指示に従ってください。</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>下の<strong>お薬</strong>をタップします。最初のお薬を追加するまでは、このボタンはまだありません。<strong>設定</strong>から<strong>お薬を開く</strong>をタップしてください。お薬、飲む頻度、時刻を追加すると、Goodlistが毎回の服用時刻にお知らせして記録を残します。それ以降は、下にお薬ボタンが表示されます。</p>
+          <ul>
+            <li><strong>+</strong> ボタンをタップして、名前、用量、飲む時刻を入力します。</li>
+            <li>初めてリマインダーをオンにすると、Goodlist が通知を送ってよいかスマートフォンが確認します — <strong>許可</strong>をタップしないとリマインダーが届きません。</li>
+            <li>服用の時間になったら、リストから直接<strong>服用済み</strong>か<strong>スキップ</strong>をタップします。</li>
+            <li>リマインダーは、<strong>服用済み</strong>、<strong>スヌーズ</strong>、<strong>アラームを止める</strong>のいずれかをタップするまで鳴り続けます。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/20-meds.png" alt="今日の服用分。服用済みとスキップがすぐ横に。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>今日の服用分。服用済みとスキップがすぐ横に。</figcaption>
+        </figure>
+          <p>お薬ごとに今週の服用回数が表示され、カレンダーには過ぎた日ごとに服用・飲み忘れ・スキップの印が付きます。</p>
+          <p><strong>飲んだかどうかを家族に見てもらう。</strong>お薬を追加・編集するときに<strong>家族と共有</strong>をタップすると、Goodlist が家族のグループを作り、お薬をそのグループと共有して、家族に送る招待を開きます。家族が参加すると、今日の服用がそれぞれ服用済み・スキップ・飲み忘れのどれなのかが見えますが、何も変更はできません。時刻から 1 時間以内に記録がないと、家族のスマートフォンにお知らせが届きます（家族がお薬タブで<strong>飲み忘れを知らせる</strong>をオフにしていない場合）。すでにグループに入っている場合は、<strong>公開範囲</strong>でそのグループを選びます。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>記録とリマインダーは無料です。</strong>お薬を共有して、家族に見てもらったりお知らせを受け取ってもらったりするには Premium が必要です：初めて共有するとき、または2つ目のグループを持つときに、30日間の無料体験（カード不要）が始まります。プレミアムでは、お薬タブの一番下に「お薬の記録」も加わります。過去30日または90日の服用をすべて PDF にして、医師や介護者に共有・印刷できます。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="shopping">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">11</span><span>みんなで買い物リストを作る</span></h2>
+          <a class="permalink" href="#shopping" aria-label="このセクションへのリンク：みんなで買い物リストを作る"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=PO3_JwrLc_8"><span class="icon" aria-hidden="true">&#61886;</span><span>みんなの買い物リスト · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>下の <strong>買い物</strong> をタップします。最初のリストを作るまでは買い物ボタンはまだありません。<strong>設定</strong> を開き、<strong>買い物リストを開く</strong> から <strong>買い物リストを始める</strong> をタップしてください。グループに入っていれば、リストはすぐにグループと共有され、家族の誰でも追加できます。</p>
+          <ul>
+            <li>下の欄に必要なものを入力するか、マイクをタップして話しかけます。まとめて追加もできます：<strong>牛乳、卵、パン</strong>。前に数字を付けると数量になります：<strong>2 牛乳</strong>。</li>
+            <li>お店では、品目をタップしてチェックします。チェックしたものは下の <strong>カートの中</strong> に移ります。買い終わったら <strong>空にする</strong> をタップ。<strong>元に戻す</strong> で全部戻せます。</li>
+            <li>よく買うものは欄のすぐ上に出てきます。タップすればもう一度追加できます。</li>
+            <li>品目をスワイプすると削除できます。<strong>⋯</strong> をタップすると、数量の変更、メモの追加、削除ができます。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/21-shopping.png" alt="家族みんなで 1 つのリスト。お店でチェックします。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>家族みんなで 1 つのリスト。お店でチェックします。</figcaption>
+        </figure>
+          <p><strong>みんなが同じリストを見ています。</strong> グループの誰かが追加したりチェックしたりすると、あなたのスマホでも変わります。リスト名をタップするとリストを切り替えられ、鉛筆のアイコンで名前の変更、別のグループとの共有、自分だけにすることができます。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>買い物リスト 1 つは無料です（共有してもしなくても）。</strong> Premium ではリストを増やせて（お店ごとに 1 つ）、売り場ごとに並べ替えられ、<strong>これから買い物</strong> でお店に向かうことをグループに知らせて、必要なものを追加してもらえます。リストの持ち主の Premium は、共有している全員に適用されます。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="history">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">12</span><span>終わったものを見つける</span></h2>
+          <a class="permalink" href="#history" aria-label="このセクションへのリンク：終わったものを見つける"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=kIBuJt1ZNTo"><span class="icon" aria-hidden="true">&#61886;</span><span>完了したことを探す · 30 秒 · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>すべて削除</strong>は履歴を一度に空にします。元に戻せないので、先に確認されます。</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>画面下の<strong>設定</strong>をタップし、<strong>完了したタスク</strong>をタップします。終わったものや削除したものはすべてここにあり、新しい順に、日時とともに表示されます。</p>
+          <ul>
+            <li>↺ はタスクをやることリストに戻します。</li>
+            <li>🗑 は完全に削除します。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/08-history.png" alt="完了したタスク。新しいものが上。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>完了したタスク。新しいものが上。</figcaption>
+        </figure>
+        </details>
+      </section>
+      <section class="clause" id="group-page">
+        <p class="part-heading">パート2 — ほかの人と使う</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">13</span><span>グループのページを開く</span></h2>
+          <a class="permalink" href="#group-page" aria-label="このセクションへのリンク：グループのページを開く"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">ここまでの機能はすべてそのまま使えます。このパートは機能が増えるだけです。グループとは、家族や小さなチームなど、お互いに頼みごとができる少人数の集まりです。</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>自分のリストは非公開のままです。</strong>グループのほかの人が見ることは一切ありません。ほかの人に見えるのは、あなたがはっきり頼んだことだけです。</div></div>
+        <p>タスクリストの上にある<strong>ひとりモード</strong>をタップします（グループに参加した後は、下の<strong>グループ</strong>でも開けます）。使うのは2つのボタンのどちらか1つだけです：</p>
+        <ul>
+            <li><strong>グループを作成</strong> — あなたが最初のメンバー。自分で立ち上げるときはこちら。</li>
+            <li><strong>グループに参加</strong> — 誰かがすでに作っていて、コードをもらったときはこちら。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/09-group-solo.png" alt="グループを作る前。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>グループを作る前。</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="make-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">14</span><span>グループを作る</span></h2>
+          <a class="permalink" href="#make-group" aria-label="このセクションへのリンク：グループを作る"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=8YSCJkmb6EA"><span class="icon" aria-hidden="true">&#61886;</span><span>グループを作る · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <ul>
+            <li><strong>名前を付けます。</strong>自分でわかる名前なら何でもOKです。</li>
+            <li><strong>家族かチームか？</strong>どちらかを選びます。次のリストの言葉が変わるだけです。</li>
+            <li><strong>あなたの役割。</strong>家族なら父、母、保護者、子ども、その他。チームならリーダーとメンバーです。</li>
+            <li><strong>作成</strong>をタップします。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/10-create-group.png" alt="上から順に4つ。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>上から順に4つ。</figcaption>
+        </figure>
+          <p>グループができました。今はあなただけがメンバーです。</p>
+        </details>
+      </section>
+      <section class="clause" id="invite-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">15</span><span>コードを伝える</span></h2>
+          <a class="permalink" href="#invite-code" aria-label="このセクションへのリンク：コードを伝える"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>グループには<strong>コード</strong>ができました — 8文字の英数字です。これを使って参加でき、コードがないと誰も入れません。</p>
+        <p><strong>共有</strong>をタップすると、メッセージやメールで送れます。メッセージには Goodlist を開くリンクが入っています（スマートフォンではアプリ、まだなければ Google Play か App Store のページ、パソコンでは Web 版が開きます）。コードを読み上げて伝えてもかまいません。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/11-invite-code.png" alt="グループの招待コード。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>グループの招待コード。</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>コードにはゼロ、英字のO、数字の1、英字のIは使われません。見間違えないよう、わざとそうしています。</div></div>
+      </section>
+      <section class="clause" id="join-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">16</span><span>相手がコードを入力する</span></h2>
+          <a class="permalink" href="#join-code" aria-label="このセクションへのリンク：相手がコードを入力する"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">次の2つの手順は、あなたではなく相手のスマートフォンで行います。</p>
+        <p>相手がリンクを開けば、アカウントを作ったあとにコードが自動で入力されます。リンクがない場合は、相手は Goodlist をインストールして自分のアカウントを作り、<strong>グループ</strong>、<strong>グループに参加</strong>の順にタップします。あなたが伝えたコードを入力して、続けるをタップします。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/12-join-code.png" alt="あなたではなく、相手のスマートフォンで。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>あなたではなく、相手のスマートフォンで。</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="join-role">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">17</span><span>相手が役割を選ぶ</span></h2>
+          <a class="permalink" href="#join-role" aria-label="このセクションへのリンク：相手が役割を選ぶ"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>正しいグループだとわかるように、アプリにグループ名が表示されます。相手は自分の役割を選んで<strong>参加</strong>をタップします。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/13-join-role.png" alt="役割はそれぞれが自分で選びます。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>役割はそれぞれが自分で選びます。</figcaption>
+        </figure>
+        <p>これで同じグループになりました。グループのページに、お互いの名前が表示されます。</p>
+      </section>
+      <section class="clause" id="two-tabs">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">18</span><span>リストが2つに分かれる</span></h2>
+          <a class="permalink" href="#two-tabs" aria-label="このセクションへのリンク：リストが2つに分かれる"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>タスク</strong>に戻ります。上に2つの言葉が表示されるようになりました。</p>
+        <ul>
+            <li><strong>個人</strong> — これまでどおりの自分のリスト。非公開で、あなただけのものです。</li>
+            <li><strong>依頼</strong> — あなたとグループがお互いに頼んだこと。</li>
+          </ul>
+        <p>いちばん上の名前も変わりました：ひとりモードの代わりに、グループ名が表示されます。</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/14-requested-tab.png" alt="同じ入力欄で、表示が新しくなります。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>同じ入力欄で、表示が新しくなります。</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="ask-someone">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">19</span><span>誰かに頼む</span></h2>
+          <a class="permalink" href="#ask-someone" aria-label="このセクションへのリンク：誰かに頼む"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=s_j8GbrABfA"><span class="icon" aria-hidden="true">&#61886;</span><span>家族に ToDo リストを送る · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p><strong>依頼</strong>をタップし、頼みたいことを入力して、緑の矢印をタップします。</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/15-request-sent.png" alt="「Alexへ」は Alex に頼んだという意味です。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>「Alexへ」は Alex に頼んだという意味です。</figcaption>
+        </figure>
+          <p>これまでと同じように、タップするとメモや期限を追加できます。気が変わったら、開いて<strong>依頼を取り消す</strong>をタップします。</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>グループにほかのメンバーが2人以上いる場合は？</strong>入力欄の上に名前が並びます。先に名前をタップしてから入力すると、誰に頼むのかがアプリに伝わります。</div></div>
+        </details>
+      </section>
+      <section class="clause" id="what-they-see">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">20</span><span>相手に見えるもの</span></h2>
+          <a class="permalink" href="#what-they-see" aria-label="このセクションへのリンク：相手に見えるもの"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>相手のスマートフォンでは、同じタスクがこう見えます：</p>
+        <ul>
+            <li>タスクのボタンに<strong>赤い数字</strong>が表示されます — 新しい依頼の数です。見ると消えます。</li>
+            <li>タスクには<strong>から</strong>とあなたの名前が表示され、誰からの依頼かがわかります。</li>
+            <li>終わったら、相手が丸をタップします。</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/16-their-inbox.png" alt="赤い2と、誰からの依頼か。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>赤い2と、誰からの依頼か。</figcaption>
+        </figure>
+        <p>相手が完了にした瞬間、あなたの依頼リストから消え、2人の履歴に入ります。更新の操作は必要ありません。</p>
+      </section>
+      <section class="clause" id="nice-to-know">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>知っておくと便利</span></h2>
+          <a class="permalink" href="#nice-to-know" aria-label="このセクションへのリンク：知っておくと便利"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c8MUmjd2uz0"><span class="icon" aria-hidden="true">&#61886;</span><span>オフラインでも使える · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=WZykmM9_vFA"><span class="icon" aria-hidden="true">&#61886;</span><span>テーマと言語 · 30 秒 · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=vXxS_p-aVgk"><span class="icon" aria-hidden="true">&#61886;</span><span>ホーム画面ウィジェット · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>どれも必須ではありません。使いたいときのためにあります。</p>
+          <ul>
+            <li><strong>表示名</strong>は、グループのほかの人に見える名前です。設定で変更して保存をタップします。</li>
+            <li><strong>テーマ</strong>はアプリ全体の色・形・書体を変えます — 32種類あり、それぞれに動く小さなマスコットがいます（うち3つは Premium で使えます）。設定でタップすると全部を並べて見比べられるので、見ていて好きなものを選びましょう。</li>
+            <li><strong>言語</strong>は、12言語から選ばない限りスマートフォンの言語に合わせます。アラビア語は右から左に書くので、選ぶとすべての画面を反転させるためにアプリが1回再起動します。</li>
+            <li><strong>プライバシーのスイッチ</strong>は、「Goodlist が使われている場所」の数にあなたの国を含めるかどうかを決めます。使うのはスマートフォンのタイムゾーンで、実際の位置情報は使いません。</li>
+            <li><strong>Premium</strong>には、あなたのプランが表示されます。タップするとプランを変更できます：月額は年額か買い切りに、年額は買い切りに切り替えられます。買い切りは更新も終了もしませんが、月額や年額で支払っていた場合は、更新されないよう、登録した Google Play か App Store で解約してください。Premium をプレゼントされた場合もほかのプランと同じようにここに表示され、期間限定のプレゼントは自動で終了します。Premium では、タスク画面のスマートリスト、アラーム前のお知らせ（事前に知らせる）、マイ統計、3つの追加テーマも使えます。無料だった機能はこれからも無料です。ほかにも、グループのくり返し家事、ウィジェットの「完了」「服用済み」ボタン、お薬の記録、スマートフォンのアラーム音が使えます。</li>
+            <li><strong>ホーム画面のウィジェット</strong>(Android)。ホーム画面の空いているところを長押しして「ウィジェット」をタップし、Goodlist のウィジェットを画面にドラッグします。今日が期限のタスクと今日のお薬が表示されます。タスクをタップすると開きます。プレミアムなら、各行に「完了」または「服用済み」ボタンがあり、Goodlist を開かずに記録できます。</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/17-settings.png" alt="設定：名前、色、プライバシー。" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>設定：名前、色、プライバシー。</figcaption>
+        </figure>
+          <ul>
+            <li><strong>新しいバージョン？</strong> iPhone では、App Store に新しい Goodlist があると、メッセージに「<strong>アップデート</strong>」が表示され、設定 → ヘルプ に「<strong>アップデートがあります</strong>」が出ます。どちらも App Store を開きます。Android では、Google Play がアプリ内でアップデートを案内し、準備ができたら「<strong>再起動</strong>」が出ます。</li>
+            <li><strong>Goodlist は気に入りましたか？</strong>設定の<strong>Goodlist を評価する</strong>から Google Play か App Store のページを開けます。そこでの評価は、ほかの人が見つける助けになります。</li>
+            <li><strong>友だちに紹介、パソコンでも。</strong>スマートフォンの設定には、Goodlist のリンクを送る<strong>友だちに教える</strong>と、同じアプリをブラウザで開く<strong>Web 版 Goodlist を使う</strong>があります。パソコンでそこからサインインすれば、自分のリストが見られます。</li>
+            <li><strong>インターネットがなくても大丈夫。</strong>いつもどおりタスクを追加して完了にできます。オフラインであることが小さく表示され、電波が戻るとすべて保存されます。</li>
+            <li><strong>グループは2つまで。</strong>家族のグループと仕事のチーム、それが上限です。</li>
+            <li><strong>誰が何を削除できるか。</strong>タスクを削除できるのは作った人だけです。誰かに頼まれたことは、完了にしたり元に戻したりはできますが、捨てることはできません — それは相手のものだからです。</li>
+            <li><strong>グループの管理者は誰か。</strong>作った人です。その人はグループ名の変更、メンバーを外すこと、「オーナーにする」で役目を譲ることができます。ほかの人は退出するだけです。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-smart-lists">
+        <p class="part-heading">Goodlist Premium</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：スマートリスト</span></h2>
+          <a class="permalink" href="#premium-smart-lists" aria-label="このセクションへのリンク：Premium：スマートリスト"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=gxI-4A3CMH0"><span class="icon" aria-hidden="true">&#61886;</span><span>スマートリスト · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>スマートリストはタスクを自動で分けて、1種類ずつ見られるようにします。</p>
+          <ul>
+            <li>タスク画面で、タスクの上の列にあるリストをタップします：期限切れ、今後7日間、アラームあり、日付なし。</li>
+            <li>すべてをタップすると、すべてのタスクに戻ります。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-remind-before">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：事前に知らせる</span></h2>
+          <a class="permalink" href="#premium-remind-before" aria-label="このセクションへのリンク：Premium：事前に知らせる"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=oNOWbQutzXg"><span class="icon" aria-hidden="true">&#61886;</span><span>アラーム前のお知らせ · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>タスクのアラームが鳴る前にそっとお知らせするので、準備の時間がとれます。</p>
+          <ul>
+            <li>設定を開き、アラームの項目にある「事前に知らせる」を探します。</li>
+            <li>10分前、1時間前、1日前から選びます。アラームのあるすべてのタスクに使われます。やめるときはオフを選びます。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-my-stats">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：マイ統計</span></h2>
+          <a class="permalink" href="#premium-my-stats" aria-label="このセクションへのリンク：Premium：マイ統計"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=HftUM09YhJI"><span class="icon" aria-hidden="true">&#61886;</span><span>マイ統計 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>マイ統計では、毎週完了したタスク、連続日数、期限内に終えた割合、いちばんの日がわかります。</p>
+          <ul>
+            <li>設定を開き、ヘルプの項目にある「マイ統計」をタップします。「完了したタスク」からも開けます。</li>
+            <li>数えるのはあなた自身が完了したタスクだけで、計算はスマートフォンの中で行われます。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-themes">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：追加のテーマ</span></h2>
+          <a class="permalink" href="#premium-themes" aria-label="このセクションへのリンク：Premium：追加のテーマ"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=RZdurhUlnTE"><span class="icon" aria-hidden="true">&#61886;</span><span>3つの追加テーマ · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>Premium には3つの追加テーマがあります：ミッドナイト・オーシャン、サンセット・シトラス、ローズクォーツ。</p>
+          <ul>
+            <li>設定を開き、テーマをタップします。</li>
+            <li>3つのどれかをタップすると使えます。いつでも別のテーマに切り替えられます。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-repeat-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：グループの繰り返し家事</span></h2>
+          <a class="permalink" href="#premium-repeat-group" aria-label="このセクションへのリンク：Premium：グループの繰り返し家事"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=mlezZje6VvE"><span class="icon" aria-hidden="true">&#61886;</span><span>グループのくり返し家事 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>「毎週火曜日にゴミを出す」のように、グループの誰かに繰り返しお願いすることが、一度頼むだけでできます。</p>
+          <ul>
+            <li>いつもどおりお願いを作ります：相手を選び、期日を設定します。</li>
+            <li>「繰り返す」をタップして頻度を選びます。毎回、同じグループの同じ人に届きます。Premium が必要なのはお願いする人だけです。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-widget-buttons">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：ウィジェットの完了・服用済みボタン（Android）</span></h2>
+          <a class="permalink" href="#premium-widget-buttons" aria-label="このセクションへのリンク：Premium：ウィジェットの完了・服用済みボタン（Android）"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=sPf7oBnRywk"><span class="icon" aria-hidden="true">&#61886;</span><span>ウィジェットで「完了」「服用済み」 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>ホーム画面の Goodlist ウィジェットの各行にボタンがつき、アプリを開かずにチェックできます。</p>
+          <ul>
+            <li>まずウィジェットを追加します：ホーム画面の空いている場所を長押しし、ウィジェットをタップ、Goodlist を探して画面にドラッグします。</li>
+            <li>タスクの横の「完了」か、お薬の横の「服用済み」をタップします。すぐに保存されます。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-med-record">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：お薬の記録</span></h2>
+          <a class="permalink" href="#premium-med-record" aria-label="このセクションへのリンク：Premium：お薬の記録"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=T0fzJuynn8Y"><span class="icon" aria-hidden="true">&#61886;</span><span>医師に渡せるお薬の記録 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>服用済み、スキップ、飲み忘れのすべての服用をまとめた記録を、医師や介護者に見せられます。</p>
+          <ul>
+            <li>お薬タブを開き、いちばん下までスクロールして「お薬の記録」をタップします。</li>
+            <li>過去30日か過去90日を選び、「PDF で共有」か「印刷」をタップします。記録はスマートフォンの中で作られ、あなたが送り先を選ぶまでどこにも送られません。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-reminders-import">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：リマインダーから読み込む（iPhone）</span></h2>
+          <a class="permalink" href="#premium-reminders-import" aria-label="このセクションへのリンク：Premium：リマインダーから読み込む（iPhone）"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Apple のリマインダーに残っている未完了の項目を、自分のタスクとして Goodlist にコピーします。</p>
+        <ul>
+            <li>設定を開き、リマインダーから読み込むを探します。</li>
+            <li>移すリストを選んでください。リマインダーは次で選びます。</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-custom-sounds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：自分のアラーム音（Android）</span></h2>
+          <a class="permalink" href="#premium-custom-sounds" aria-label="このセクションへのリンク：Premium：自分のアラーム音（Android）"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c6MRKw97zgc"><span class="icon" aria-hidden="true">&#61886;</span><span>自分のアラーム音 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>スマートフォンにある好きな音を、アラームやお薬のリマインダーに使えます。</p>
+          <ul>
+            <li>設定を開き、アラーム音を探します。</li>
+            <li>「スマートフォンから…」をタップして音を選びます。お薬とタスクで別々の音にできます。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-shopping-lists">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：買い物リストを増やす</span></h2>
+          <a class="permalink" href="#premium-shopping-lists" aria-label="このセクションへのリンク：Premium：買い物リストを増やす"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=o2uowFu9EWo"><span class="icon" aria-hidden="true">&#61886;</span><span>お店ごとの買い物リスト · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>スーパー、薬局、ホームセンターなど、お店ごとにリストを分けられます。それぞれグループと共有することも、自分だけにすることもできます。</p>
+          <ul>
+            <li>買い物画面の上にあるリスト名をタップし、新しいリストをタップします。</li>
+            <li>最初のリストはいつでも無料です。Premium が終わっても、ほかのリストは閲覧でき、削除もできます。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-aisle-sort">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：売り場ごとに並べる</span></h2>
+          <a class="permalink" href="#premium-aisle-sort" aria-label="このセクションへのリンク：Premium：売り場ごとに並べる"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=6lo0055Tsyc"><span class="icon" aria-hidden="true">&#61886;</span><span>売り場順に並べる · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>品目が売り場ごと（青果、乳製品、冷凍食品など）に、お店を回る順にまとまります。</p>
+          <ul>
+            <li>リスト名の下の売り場ごとをタップすると、オン・オフを切り替えられます。</li>
+            <li>違う売り場に入っていたら、⋯ をタップして正しい売り場を選びます。リストが覚えて、使っている全員に反映されます。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-siri-tasks">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：Siriでタスクを追加（iPhone）</span></h2>
+          <a class="permalink" href="#premium-siri-tasks" aria-label="このセクションへのリンク：Premium：Siriでタスクを追加（iPhone）"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Goodlistを開かずにタスクを追加できます。Siriに頼むと、タスクに入ります。</p>
+        <ul>
+            <li>Siriに「Goodlistにタスクを追加」と話しかけます。Siriがタスクの内容を聞いてきます。ひと言でも文章でも答えれば、タスクに追加されます。</li>
+            <li>設定を開いてSiriを探すと、すべてのフレーズを確認したり、ショートカットAppで自分だけのフレーズを作ったりできます。</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-second-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：2つ目のグループ</span></h2>
+          <a class="permalink" href="#premium-second-group" aria-label="このセクションへのリンク：Premium：2つ目のグループ"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=Bee04IwUK5M"><span class="icon" aria-hidden="true">&#61886;</span><span>2つ目のグループ · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>家族用とチーム用のように、グループを2つ持てます。</p>
+          <ul>
+            <li>グループタブを開き、「グループを作成」をタップします。</li>
+            <li>名前をつけて、入ってほしい人に招待コードを送ります。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-editable">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：グループをずっと編集可能に</span></h2>
+          <a class="permalink" href="#premium-editable" aria-label="このセクションへのリンク：Premium：グループをずっと編集可能に"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=YuJ2acJKneo"><span class="icon" aria-hidden="true">&#61886;</span><span>編集できるままのグループ · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>Premium があれば、あなたのグループはすべて編集できます：メンバー同士でお願いができ、名前の変更やメンバーの追加もできます。</p>
+          <ul>
+            <li>最初のグループは Premium がなくてもいつでも編集できます。</li>
+            <li>2つ目のグループがあるときに Premium が終わると、そのグループは閲覧のみになります：みんな内容は見られますが、もう一度登録するまで何も変えられません。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-grow-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：もっと大きなグループ</span></h2>
+          <a class="permalink" href="#premium-grow-group" aria-label="このセクションへのリンク：Premium：もっと大きなグループ"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=IxU0oqX94D4"><span class="icon" aria-hidden="true">&#61886;</span><span>大きなグループ · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>無料プランでは1つのグループは5人までです。Premium なら、あなたのグループを20人まで増やせます。</p>
+          <ul>
+            <li>いつもどおり招待します：グループタブで、グループの招待コードを共有します。</li>
+            <li>Premium が必要なのはグループのオーナーだけです。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-share-medicine">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：お薬を共有</span></h2>
+          <a class="permalink" href="#premium-share-medicine" aria-label="このセクションへのリンク：Premium：お薬を共有"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EzZG_tQ0jeU"><span class="icon" aria-hidden="true">&#61886;</span><span>お薬を家族と共有 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>お薬を飲んだかどうかを家族が確認できます。今日の服用ごとに服用済み・スキップ・飲み忘れが表示され、1時間以内に記録がないと通知が届きます。</p>
+          <ul>
+            <li>お薬を追加または編集するときに「家族と共有」をタップします。Goodlist が家族グループを作り、送るための招待を開きます。</li>
+            <li>すでにグループに入っているなら、「公開範囲」でそのグループを選びます。家族はお薬を見られますが、変更はできません。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-store-run">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：これから買い物</span></h2>
+          <a class="permalink" href="#premium-store-run" aria-label="このセクションへのリンク：Premium：これから買い物"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=66Fm36MXAmQ"><span class="icon" aria-hidden="true">&#61886;</span><span>「これから買い物」 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>お店に向かうことをグループに知らせて、着く前に必要なものを追加してもらいましょう。</p>
+          <ul>
+            <li>共有しているリストで これから買い物 をタップします。グループのほかの全員に通知が届きます。</li>
+            <li>通知はリストごとに 30 分に 1 回までです。この通知は誰でもリストの設定でオフにできます。</li>
+            <li>リストの持ち主が Premium なら、共有している全員が使えます。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-members-never-pay">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium：メンバーは無料</span></h2>
+          <a class="permalink" href="#premium-members-never-pay" aria-label="このセクションへのリンク：Premium：メンバーは無料"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=UttKdTveep0"><span class="icon" aria-hidden="true">&#61886;</span><span>メンバーは支払い不要 · 30 秒 · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> 手順を読む</summary>
+          <p>Premium は1人ずつではなくオーナーごとです：必要なのはグループのオーナーだけです。</p>
+          <ul>
+            <li>招待された人は無料で参加できます。買うものは何もありません。</li>
+            <li>大きなグループ、2つ目のグループ、編集できるグループは、すべてオーナーの Premium によるものです。</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="something-wrong">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>うまくいかないとき</span></h2>
+          <a class="permalink" href="#something-wrong" aria-label="このセクションへのリンク：うまくいかないとき"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>招待コードが無効と表示される。</strong>1文字ずつ確認して、ゆっくり入力し直してください。コードにはゼロや英字のOはありません。それでもだめなら、コードをもう一度送ってもらいましょう。</p>
+        <p><strong>グループが満員と表示される。</strong>グループのメンバーは無料プランで5人まで、オーナーが Premium なら最大20人までです。オーナーに枠を空けるかアップグレードしてもらい、同じコードでもう一度試してください。</p>
+        <p><strong>間違えて丸をタップしてしまった。</strong>もう一度タップすれば戻ります。すでにページを離れていたら、設定 → 完了したタスク を開いて ↺ をタップします。</p>
+        <p><strong>友だちのタスクが見えない。</strong>それで正しいのです — 見えない仕組みです。あなたに見えるのは、あなたがはっきり頼まれたことだけです。</p>
+        <p><strong>依頼タブがない。</strong>グループに入ると表示されます。グループを開いて、作成するか参加してください。</p>
+        <p><strong>マイクのボタンがない。</strong>音声を聞き取れないスマートフォンやブラウザもあります。その場合、Goodlist は使えないボタンを出す代わりにボタンを隠します — それ以外はすべていつもどおり使え、いつでも入力できます。</p>
+        <p><strong>アラームやお薬のリマインダーが来なかった。</strong>まず、サイレントモードがオフになっているか確認します（設定）。次にカレンダーを開きます：アラームを妨げているものがあれば、上に表示され、直すためのボタン（アラームを許可、正確なアラームを許可、設定を開く）があります。Goodlist には通知の許可が必要です — Android では、数分遅れずに時間ぴったりに鳴るよう「アラームとリマインダー」もオンにしてください。その時刻にスマートフォンの電源が切れていたり、深いスリープ状態だったりすると、リマインダーが遅れることもあります。</p>
+        <p><strong>アカウントを削除できない。</strong>ほかの人がまだいるグループのオーナーだと、Goodlist は削除させません — 削除すると、その人たちのグループがなくなってしまうからです。「オーナーにする」で譲るか、先にほかのメンバーを外してください。</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Goodlist では、ほとんどのことが取り消せます。完了にしたものは元に戻せますし、削除したものも完了したタスクから元に戻せます。</div></div>
+      </section>
+    </article>
+  </div>
+  <section id="download" tabindex="-1" class="closing page-closing" aria-labelledby="closing-heading"><div class="wrap">
+    <h2 id="closing-heading">Goodlist を試してみませんか？</h2>
+    <div class="install">
+      <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=ja_JP&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dguide_page">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-name">Google Play</span> <span class="store-lead">で手に入れよう</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-name">App Store</span> <span class="store-lead">からダウンロード</span></span>
+      </a>
+    </div>
+    <p class="closing-note">うまく進めないときは、<a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a> までメールしてください。お手伝いします。</p>
+  </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/ja/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="ヘルプと規約">
+        <a href="/goodlist/ja/guide/" aria-current="page">ガイド</a>
+        <a href="/goodlist/ja/legal/privacy/">プライバシー</a>
+        <a href="/goodlist/ja/legal/terms/">利用規約</a>
+        <a href="/goodlist/ja/legal/delete-account/">アカウント削除</a>
+        <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="言語">
+      <a href="/goodlist/guide/" lang="en" hreflang="en">English</a>
+      <a href="/goodlist/zh-hans/guide/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/hi/guide/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/es/guide/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/ar/guide/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/guide/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/guide/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/ru/guide/" lang="ru" hreflang="ru">Русский</a>
+      <a href="/goodlist/id/guide/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/guide/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/fil/guide/" lang="fil" hreflang="fil">Filipino</a>
+    </nav>
+    <p>Goodlist — お問い合わせ： <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
+</body>
+</html>

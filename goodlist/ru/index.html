@@ -1,32 +1,41 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-theme="dark" data-ambient="calm">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
 <title>Goodlist: задачи и будильники</title>
 <meta name="description" content="Напоминания о лекарствах, задачи и будильники, которые звонят до вашего ответа.">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
-<link rel="canonical" href="https://jericrealubit.github.io/goodlist/ru/">
-<link rel="alternate" hreflang="en" href="https://jericrealubit.github.io/goodlist/">
-<link rel="alternate" hreflang="zh-Hans" href="https://jericrealubit.github.io/goodlist/zh-hans/">
-<link rel="alternate" hreflang="hi" href="https://jericrealubit.github.io/goodlist/hi/">
-<link rel="alternate" hreflang="es" href="https://jericrealubit.github.io/goodlist/es/">
-<link rel="alternate" hreflang="ar" href="https://jericrealubit.github.io/goodlist/ar/">
-<link rel="alternate" hreflang="fr" href="https://jericrealubit.github.io/goodlist/fr/">
-<link rel="alternate" hreflang="pt-BR" href="https://jericrealubit.github.io/goodlist/pt-br/">
-<link rel="alternate" hreflang="ru" href="https://jericrealubit.github.io/goodlist/ru/">
-<link rel="alternate" hreflang="id" href="https://jericrealubit.github.io/goodlist/id/">
-<link rel="alternate" hreflang="de" href="https://jericrealubit.github.io/goodlist/de/">
-<link rel="alternate" hreflang="ja" href="https://jericrealubit.github.io/goodlist/ja/">
-<link rel="alternate" hreflang="fil" href="https://jericrealubit.github.io/goodlist/fil/">
-<link rel="alternate" hreflang="x-default" href="https://jericrealubit.github.io/goodlist/">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/ru/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Goodlist">
 <meta property="og:title" content="Goodlist: задачи и будильники">
 <meta property="og:description" content="Напоминания о лекарствах, задачи и будильники, которые звонят до вашего ответа.">
-<meta property="og:url" content="https://jericrealubit.github.io/goodlist/ru/">
-<meta property="og:image" content="https://jericrealubit.github.io/goodlist/assets/og-image.png">
+<meta property="og:url" content="https://goodlist.au/ru/">
+<meta property="og:image" content="https://goodlist.au/assets/og-image.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta property="og:locale" content="ru_RU">
@@ -42,299 +51,100 @@
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="tl_PH">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Goodlist","alternateName":"Goodlist: задачи и будильники","description":"Напоминания о лекарствах, задачи и будильники, которые звонят до вашего ответа.","url":"https://jericrealubit.github.io/goodlist/ru/","inLanguage":"ru","operatingSystem":"Android","applicationCategory":"ProductivityApplication","downloadUrl":"https://play.google.com/store/apps/details?id=com.goodlist.app&hl=ru_RU","image":"https://jericrealubit.github.io/goodlist/assets/og-image.png","screenshot":["https://jericrealubit.github.io/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/01-todo-list.png","https://jericrealubit.github.io/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/02-alarms.png","https://jericrealubit.github.io/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/03-medicines.png","https://jericrealubit.github.io/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/04-voice.png","https://jericrealubit.github.io/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/05-calendar.png","https://jericrealubit.github.io/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/06-repeating-tasks.png","https://jericrealubit.github.io/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/07-groups.png","https://jericrealubit.github.io/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/08-themes.png"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Goodlist бесплатный?","acceptedAnswer":{"@type":"Answer","text":"Да. Ваши задачи, будильники, напоминания о лекарствах и одна группа до 5 человек бесплатны и без рекламы. Premium необязателен: он добавляет вам умные списки, «Мою статистику», журнал приёма лекарств для печати и не только, а группе — вторую группу, общие лекарства и группы до 20 человек. Каждый новый аккаунт получает 30 дней Premium без карты."}},{"@type":"Question","name":"Есть ли приложение для iPhone?","acceptedAnswer":{"@type":"Answer","text":"Пока нет. Родные и коллеги с iPhone или компьютером могут пользоваться Goodlist на app.goodlist.au с тем же аккаунтом: вступать в вашу группу, видеть и отправлять задачи. Будильникам и напоминаниям о лекарствах нужно приложение для Android: браузер не умеет их планировать."}},{"@type":"Question","name":"Что делать, если будильник не звонит?","acceptedAnswer":{"@type":"Answer","text":"Проверьте в Настройках, что Беззвучный режим выключен. Затем откройте Календарь: если какая-то настройка телефона мешает будильникам, вверху появится сообщение с кнопкой, чтобы это исправить. Goodlist нужно разрешение на уведомления, а на Android — включённый параметр «Будильники и напоминания». Некоторые телефоны также останавливают фоновые приложения ради экономии батареи; если ваш так делает, разрешите Goodlist работать без ограничений батареи."}},{"@type":"Question","name":"Как делиться задачами с семьёй?","acceptedAnswer":{"@type":"Answer","text":"Создайте группу, Семья или Команда, на вкладке Группа и нажмите Поделиться на её карточке, чтобы отправить приглашение. Когда родные вступят, вы сможете отправлять друг другу Запросы — с именем того, кто попросил. Ваши личные задачи остаются личными."}},{"@type":"Question","name":"Что происходит с моими данными?","acceptedAnswer":{"@type":"Answer","text":"Goodlist не показывает рекламу, не отслеживает вас в рекламных целях и не продаёт ваши данные. Вы можете удалить аккаунт и все свои данные в любой момент прямо в Настройках. Подробности — в Политике конфиденциальности (на английском)."}}]}</script>
-<style>
-  :root {
-    color-scheme: light dark;
-    --bg: #fbfbfa;
-    --surface: #ffffff;
-    --sunk: #f1f3f6;
-    --text: #14181f;
-    --muted: #5b6472;
-    --border: #e2e5ea;
-    --brand: #072655;
-    --brand-ink: #072655;
-    --accent: #2e9e4f;
-    --danger: #b23a2c;
-    --danger-bg: #fdf3f1;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0b0f17;
-      --surface: #111826;
-      --sunk: #0e1420;
-      --text: #e7e9ed;
-      --muted: #9aa3b2;
-      --border: #262b36;
-      --brand: #5c8ae6;
-      --brand-ink: #e7e9ed;
-      --accent: #4cb86b;
-      --danger: #e4685d;
-      --danger-bg: #21150f;
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Goodlist","alternateName":"Goodlist: задачи и будильники","description":"Напоминания о лекарствах, задачи и будильники, которые звонят до вашего ответа.","url":"https://goodlist.au/ru/","inLanguage":"ru","operatingSystem":"Android, iOS","applicationCategory":"ProductivityApplication","downloadUrl":"https://play.google.com/store/apps/details?id=com.goodlist.app&hl=ru_RU","image":"https://goodlist.au/assets/og-image.png","screenshot":["https://goodlist.au/play-store/listings/ru-RU/images/phoneScreenshots/01-todo-list.png","https://goodlist.au/play-store/listings/ru-RU/images/phoneScreenshots/02-alarms.png","https://goodlist.au/play-store/listings/ru-RU/images/phoneScreenshots/03-medicines.png","https://goodlist.au/play-store/listings/ru-RU/images/phoneScreenshots/04-voice.png","https://goodlist.au/play-store/listings/ru-RU/images/phoneScreenshots/05-calendar.png","https://goodlist.au/play-store/listings/ru-RU/images/phoneScreenshots/06-repeating-tasks.png","https://goodlist.au/play-store/listings/ru-RU/images/phoneScreenshots/07-groups.png","https://goodlist.au/play-store/listings/ru-RU/images/phoneScreenshots/08-themes.png"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Goodlist бесплатный?","acceptedAnswer":{"@type":"Answer","text":"Да. Ваши задачи, будильники, напоминания о лекарствах и одна группа до 5 человек бесплатны и без рекламы. Premium необязателен: он добавляет вам умные списки, «Мою статистику», журнал приёма лекарств для печати и не только, а группе — вторую группу, общие лекарства и группы до 20 человек. Каждый новый аккаунт получает 30 дней Premium без карты."}},{"@type":"Question","name":"Есть ли приложение для iPhone?","acceptedAnswer":{"@type":"Answer","text":"Да. Скачайте Goodlist в App Store и войдите с тем же аккаунтом: ваши задачи, лекарства и группы уже там, а будильники и напоминания о лекарствах звонят и на iPhone. На компьютере пользуйтесь Goodlist на app.goodlist.au."}},{"@type":"Question","name":"Что делать, если будильник не звонит?","acceptedAnswer":{"@type":"Answer","text":"Проверьте в Настройках, что Беззвучный режим выключен. Затем откройте Календарь: если какая-то настройка телефона мешает будильникам, вверху появится сообщение с кнопкой, чтобы это исправить. Goodlist нужно разрешение на уведомления, а на Android — включённый параметр «Будильники и напоминания». Некоторые телефоны также останавливают фоновые приложения ради экономии батареи; если ваш так делает, разрешите Goodlist работать без ограничений батареи."}},{"@type":"Question","name":"Как делиться задачами с семьёй?","acceptedAnswer":{"@type":"Answer","text":"Создайте группу, Семья или Команда, на вкладке Группа и нажмите Поделиться на её карточке, чтобы отправить приглашение. Когда родные вступят, вы сможете отправлять друг другу Запросы — с именем того, кто попросил. Ваши личные задачи остаются личными."}},{"@type":"Question","name":"Что происходит с моими данными?","acceptedAnswer":{"@type":"Answer","text":"Goodlist не показывает рекламу, не отслеживает вас в рекламных целях и не продаёт ваши данные. Вы можете удалить аккаунт и все свои данные в любой момент прямо в Настройках. Подробности — в Политике конфиденциальности."}}]}</script>
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
     }
-  }
+  </script>
 
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: var(--brand); }
-  a:focus-visible, summary:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-    border-radius: 3px;
-  }
-
-  header.top {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    background: color-mix(in srgb, var(--bg) 92%, transparent);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--border);
-  }
-  .top-inner {
-    max-width: 940px;
-    margin: 0 auto;
-    padding: 12px 20px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-inline-end: auto;
-    text-decoration: none;
-    color: inherit;
-  }
-  .mark {
-    width: 30px;
-    height: 30px;
-    border-radius: 8px;
-    background: #072655;
-    display: grid;
-    place-items: center;
-    flex-shrink: 0;
-  }
-  .mark svg { width: 17px; height: 17px; }
-  .brand b { font-size: 15px; letter-spacing: -0.01em; }
-  nav.docs { display: flex; gap: 4px; flex-wrap: wrap; }
-  nav.docs a {
-    font-size: 14px;
-    font-weight: 600;
-    text-decoration: none;
-    color: var(--muted);
-    padding: 6px 12px;
-    border-radius: 999px;
-  }
-  nav.docs a:hover { color: var(--text); background: var(--sunk); }
-  nav.docs a[aria-current="page"] { color: var(--brand-ink); background: var(--sunk); }
-
-  main { max-width: 940px; margin: 0 auto; padding: 40px 20px 80px; }
-
-  .hero { margin-bottom: 36px; }
-  .hero h1 {
-    font-size: clamp(28px, 5vw, 36px);
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    margin: 0 0 8px;
-  }
-  .hero p { margin: 0 0 14px; color: var(--muted); max-width: 60ch; }
-  .stamp {
-    display: inline-block;
-    font-size: 13px;
-    color: var(--muted);
-    background: var(--sunk);
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 4px 12px;
-  }
-  .stamp b { color: var(--text); }
-
-  .layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 44px; align-items: start; }
-
-  .toc { position: sticky; top: 76px; display: flex; flex-direction: column; }
-  .toc-label {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-bottom: 10px;
-  }
-  .toc a {
-    font-size: 13.5px;
-    line-height: 1.4;
-    color: var(--muted);
-    text-decoration: none;
-    padding: 5px 0 5px 12px;
-    border-left: 2px solid var(--border);
-  }
-  .toc a:hover { color: var(--text); border-left-color: var(--accent); }
-  /* After the .toc rules above, not before them: at equal specificity the
-     later declaration wins, so hoisting this to the .layout block left the
-     sidebar visible on phones. */
-  @media (max-width: 760px) {
-    .layout { grid-template-columns: 1fr; gap: 0; }
-    .toc { display: none; }
-  }
-
-  article { max-width: 68ch; }
-  section { scroll-margin-top: 84px; }
-  section + section { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--border); }
-  h2 { font-size: 20px; letter-spacing: -0.01em; margin: 0 0 10px; }
-  h2 .num { color: var(--muted); font-weight: 500; margin-right: 8px; }
-  p { margin: 12px 0; }
-  p.lead { color: var(--muted); font-size: 15px; }
-  ul { margin: 12px 0; padding-inline-start: 22px; }
-  li { margin: 6px 0; }
-  strong { font-weight: 650; }
-
-  .callout {
-    margin: 16px 0;
-    padding: 14px 16px;
-    font-size: 15px;
-    background: var(--sunk);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--brand);
-    border-radius: 10px;
-  }
-  .callout.warn { background: var(--danger-bg); border-left-color: var(--danger); }
-
-  .cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 28px; }
-  .card {
-    display: block;
-    padding: 20px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    text-decoration: none;
-    color: inherit;
-  }
-  .card:hover { border-color: var(--accent); }
-  .card b { display: block; font-size: 16px; margin-bottom: 6px; }
-  .card span { color: var(--muted); font-size: 14px; }
-
-  footer {
-    max-width: 940px;
-    margin: 0 auto;
-    padding: 24px 20px 60px;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 14px;
-  }
-
-  .landing .hero { margin-bottom: 28px; }
-  .landing .hero h1 { max-width: 22ch; }
-  .hero-lede { font-size: 18px; line-height: 1.5; max-width: 52ch; }
-  .landing .hero p.hero-lede { color: var(--text); }
-  .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin: 22px 0 12px; }
-  .play-badge { display: inline-block; line-height: 0; border-radius: 10px; }
-  .play-badge img { height: 60px; width: auto; }
-  .play-button, .app-store-button {
-    display: inline-block;
-    padding: 12px 22px;
-    border-radius: 12px;
-    background: #000;
-    color: #fff;
-    font-weight: 650;
-    text-decoration: none;
-  }
-  .play-button:hover, .app-store-button:hover { background: #222; }
-  .web-link { font-weight: 600; }
-  .landing .hero p.note { font-size: 14px; max-width: 62ch; }
-
-  .shots {
-    display: flex;
-    gap: 14px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    list-style: none;
-    margin: 0;
-    padding: 4px 2px 16px;
-  }
-  .shots li { flex: 0 0 auto; margin: 0; scroll-snap-align: start; }
-  .shots img {
-    display: block;
-    width: 200px;
-    height: auto;
-    border-radius: 16px;
-    border: 1px solid var(--border);
-    background: var(--sunk);
-  }
-  @media (min-width: 760px) { .shots img { width: 216px; } }
-
-  .landing section > p, .landing section > details { max-width: 70ch; }
-  .features { columns: 2 300px; column-gap: 36px; }
-  .features li { break-inside: avoid; }
-  details.faq { border-bottom: 1px solid var(--border); padding: 12px 0; }
-  details.faq summary { cursor: pointer; font-weight: 650; }
-  details.faq p { margin: 8px 0 4px; color: var(--muted); }
-
-  .langs ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
-  .langs li { margin: 0; }
-  .langs a {
-    display: inline-block;
-    padding: 6px 14px;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    font-size: 14px;
-    text-decoration: none;
-  }
-  .langs a:hover { border-color: var(--accent); }
-  .langs a[aria-current="page"] { background: var(--sunk); color: var(--text); }
-  footer p { margin: 6px 0 0; font-size: 12px; }
-</style>
+<link rel="preload" href="/goodlist/assets/showcase/fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
 </head>
 <body>
-<header class="top">
-  <div class="top-inner">
-    <a class="brand" href="/goodlist/ru/">
-      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" fill="#fff" fill-opacity=".14"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <b>Goodlist</b>
-    </a>
-    <nav class="docs" aria-label="Main">
-        <a href="/goodlist/guide/">Руководство</a>
-        <a href="/goodlist/legal/privacy/">Конфиденциальность</a>
-        <a href="/goodlist/legal/terms/">Условия</a>
-        <a href="/goodlist/legal/delete-account/">Удалить аккаунт</a>
-    </nav>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
   </div>
-</header>
-<main class="landing">
-  <div class="hero">
-    <h1>Goodlist: задачи и будильники</h1>
-    <p class="hero-lede">Напоминания о лекарствах, задачи и будильники, которые звонят до вашего ответа.</p>
-    <div class="cta">
-      <a class="play-button" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=ru_RU&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dru_landing">Доступно в Google Play</a>
-      <a class="web-link" href="https://app.goodlist.au">Открыть в браузере</a>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/ru/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <button class="menu-toggle" type="button" aria-label="Меню" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>Скриншоты</a>
+          <a href="#about"><span class="icon" aria-hidden="true">&#61831;</span>Что умеет</a>
+          <a class="nav-explore" href="#features"><span class="icon" aria-hidden="true">&#61740;</span>Возможности</a>
+          <a class="nav-pricing" href="#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>Цена и конфиденциальность</a>
+          <a href="#faq"><span class="icon" aria-hidden="true">&#61826;</span>Вопросы и ответы</a>
+          <a href="/goodlist/ru/guide/"><span class="icon" aria-hidden="true">&#61731;</span>Руководство</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>Открыть в браузере<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Включить светлую тему" title="Включить светлую тему" data-to-light="Включить светлую тему" data-to-dark="Включить тёмную тему" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">Скачать Goodlist</a>
+      </div>
     </div>
-    <p class="note">Для телефонов на Android. На iPhone или компьютере пользуйтесь веб-версией на app.goodlist.au с тем же аккаунтом. Будильникам и напоминаниям нужно приложение для Android.</p>
-  </div>
+  </header>
+  <main id="main" class="page">
+  <section class="page-hero page-split wrap" aria-labelledby="headline">
+    <div id="download" tabindex="-1">
+      <h1 id="headline">Goodlist: задачи и будильники</h1>
+      <p class="page-lede">Напоминания о лекарствах, задачи и будильники, которые звонят до вашего ответа.</p>
+      <div class="page-install">
+        <div class="install">
+        <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=ru_RU&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dru_landing">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-lead">Доступно в</span> <span class="store-name">Google Play</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-lead">Загрузите в</span> <span class="store-name">App Store</span></span>
+      </a>
+      </div>
+        <a class="web-link" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span> Открыть в браузере</a>
+        <p class="platform-note">Для телефонов на Android и iPhone. На компьютере пользуйтесь веб-версией на app.goodlist.au с тем же аккаунтом. Будильники и напоминания звонят в приложениях для телефона.</p>
+      </div>
+    </div>
+    <div class="shot-stage">
+      <div class="orbit" aria-hidden="true"></div>
+      <img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/01-todo-list.png" alt="Ваши дела — это просто. Добавьте задачу за секунды. Проведите вправо, когда готово." width="1080" height="1920" fetchpriority="high" decoding="async">
+      <img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/02-alarms.png" alt="Звонит, пока вы не ответите. Выключите, отложите или отметьте задачу выполненной." width="1080" height="1920" decoding="async">
+    </div>
+  </section>
 
-  <section aria-labelledby="screenshots">
+  <section class="page-section wrap" aria-labelledby="screenshots">
     <h2 id="screenshots">Скриншоты</h2>
-    <ul class="shots">
-      <li><img src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/01-todo-list.png" alt="Ваши дела — это просто. Добавьте задачу за секунды. Проведите вправо, когда готово." width="1080" height="1920" decoding="async"></li>
-      <li><img src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/02-alarms.png" alt="Звонит, пока вы не ответите. Выключите, отложите или отметьте задачу выполненной." width="1080" height="1920" decoding="async"></li>
-      <li><img src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/03-medicines.png" alt="Напоминания, которые не замолкают. Напоминание о каждой дозе. Одно нажатие — и она отмечена." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/04-voice.png" alt="Просто скажите. Говорите на своём языке — и это станет задачей." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/05-calendar.png" alt="Видно, что и когда. Точка на каждом занятом дне. Перенос задачи в два нажатия." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/06-repeating-tasks.png" alt="Создайте раз — она повторится. Каждый день, неделю или месяц — или в выбранные дни." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/07-groups.png" alt="Делитесь задачами с семьёй или командой. Пригласите по коду. В каждом запросе видно, кто попросил." width="1080" height="1920" loading="lazy" decoding="async"></li>
-      <li><img src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/08-themes.png" alt="Сделайте под себя. 32 темы, у каждой свой анимированный талисман." width="1080" height="1920" loading="lazy" decoding="async"></li>
+    <ul class="shot-rail" role="list" tabindex="0" aria-labelledby="screenshots">
+      <li><img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/01-todo-list.png" alt="Ваши дела — это просто. Добавьте задачу за секунды. Проведите вправо, когда готово." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/02-alarms.png" alt="Звонит, пока вы не ответите. Выключите, отложите или отметьте задачу выполненной." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/03-medicines.png" alt="Напоминания, которые не замолкают. Напоминание о каждой дозе. Одно нажатие — и она отмечена." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/04-voice.png" alt="Просто скажите. Говорите на своём языке — и это станет задачей." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/05-calendar.png" alt="Видно, что и когда. Точка на каждом занятом дне. Перенос задачи в два нажатия." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/06-repeating-tasks.png" alt="Создайте раз — она повторится. Каждый день, неделю или месяц — или в выбранные дни." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/07-groups.png" alt="Делитесь задачами с семьёй или командой. Пригласите по коду. В каждом запросе видно, кто попросил." width="1080" height="1920" loading="lazy" decoding="async"></li>
+      <li><img class="shot-card" src="/goodlist/play-store/listings/ru-RU/images/phoneScreenshots/08-themes.png" alt="Сделайте под себя. 32 темы, у каждой свой анимированный талисман." width="1080" height="1920" loading="lazy" decoding="async"></li>
     </ul>
   </section>
 
-  <section aria-labelledby="about">
+  <section class="page-section wrap prose" aria-labelledby="about">
     <h2 id="about">Что умеет</h2>
     <p>Goodlist — личный список дел с будильниками, которые звонят, пока вы не ответите, и напоминаниями о лекарствах, чтобы не пропустить приём. Он прост с первого дня, растёт вместе с вами и говорит на 12 языках.</p>
     <p>Зарегистрируйтесь и добавляйте задачи за секунды — без группы и настроек. Каждая новая задача по умолчанию видна только вам.</p>
@@ -343,94 +153,88 @@
     <p>Добавьте лекарство — и Goodlist напомнит о каждом приёме, пока вы не ответите. Если нужно, задайте разное время по дням: например, 4:10 в будни и 9:00 в выходные. Отмечайте каждый приём как принятый или пропущенный одним касанием и следите за статистикой недели. Это напоминание и дневник, а не медицинский совет.</p>
     <p>Отличайте таблетку от дела, не глядя: напоминания о лекарствах и будильники задач звучат по-разному. Выберите звук для каждого в настройках — Писк, Перезвон, Звонок или Нарастающий — и сначала прослушайте.</p>
     <p>Goodlist говорит на вашем языке: English, Español, Português, Français, Deutsch, Русский, العربية, हिन्दी, Bahasa Indonesia, Filipino, 日本語 и 简体中文. Он следует языку телефона, или выберите другой в настройках. На арабском каждый экран идёт справа налево.</p>
-    <p>Когда захотите, создайте группу или вступите в неё — «Семья» или «Команда» — по коду приглашения и просите друг друга о задачах: всегда видно, кто о чём попросил. С iPhone или компьютера можно присоединиться на goodlist.expo.app. Ваши личные задачи останутся как были.</p>
+    <p>Когда захотите, создайте группу или вступите в неё — «Семья» или «Команда» — по коду приглашения и просите друг друга о задачах: всегда видно, кто о чём попросил. С iPhone или компьютера можно присоединиться на app.goodlist.au. Ваши личные задачи останутся как были.</p>
   </section>
 
-  <section aria-labelledby="features">
-    <h2 id="features">ВОЗМОЖНОСТИ</h2>
-    <ul class="features">
-      <li>Личные задачи с заметками, сроками и календарём</li>
-      <li>Режим «За рулём»: скажите «Hey Goodlist» и задачу — без рук, с плавающей кнопкой поверх Google Карт</li>
-      <li>Список покупок для всей семьи — обновляется, как только кто-то что-то добавит (один список бесплатно)</li>
-      <li>Перенос задачи на другой день в два касания</li>
-      <li>Повторяющиеся задачи — каждый день, неделю, две недели, месяц или в выбранные дни</li>
-      <li>Будильник для любой задачи — точно в срок</li>
-      <li>Будильники звонят до ответа, а без ответа — снова каждые 5 минут</li>
-      <li>Выберите, на сколько откладывать: 5, 10, 15 или 30 минут</li>
-      <li>Разные звуки для лекарств и задач</li>
-      <li>Календарь предупредит, если настройка телефона помешает будильнику</li>
-      <li>Беззвучный режим — без звука на час, восемь часов, до утра или до выбранного времени</li>
-      <li>Напоминание о каждом приёме с кнопками «Принято» и «Отложить» прямо в уведомлении</li>
-      <li>Журнал всех приёмов и статистика недели</li>
-      <li>Поделитесь лекарством с группой, чтобы все видели расписание</li>
-      <li>32 темы — светлые, тёмные и яркие, у каждой свой анимированный талисман (3 — в Premium)</li>
-      <li>Работает офлайн и синхронизируется, когда вы снова в сети</li>
-      <li>История всех выполненных задач</li>
-      <li>Обновления в реальном времени на всех устройствах</li>
-      <li>Удалите аккаунт и все данные в любой момент прямо в настройках</li>
-      <li>Есть веб-версия на goodlist.expo.app с тем же аккаунтом (будильники и напоминания работают только на телефоне — браузер не может их запланировать)</li>
+  <section class="page-section wrap" aria-labelledby="features">
+    <h2 id="features">Возможности</h2>
+    <div class="panel">
+    <ul class="tick-list">
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Личные задачи с заметками, сроками и календарём</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Режим «За рулём»: скажите «Hey Goodlist» и задачу — без рук, с плавающей кнопкой поверх Google Карт</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Список покупок для всей семьи — обновляется, как только кто-то что-то добавит (один список бесплатно)</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Перенос задачи на другой день в два касания</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Повторяющиеся задачи — каждый день, неделю, две недели, месяц или в выбранные дни</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Будильник для любой задачи — точно в срок</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Будильники звонят до ответа, а без ответа — снова каждые 5 минут</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Выберите, на сколько откладывать: 5, 10, 15 или 30 минут</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Разные звуки для лекарств и задач</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Календарь предупредит, если настройка телефона помешает будильнику</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Беззвучный режим — без звука на час, восемь часов, до утра или до выбранного времени</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Напоминание о каждом приёме с кнопками «Принято» и «Отложить» прямо в уведомлении</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Журнал всех приёмов и статистика недели</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Поделитесь лекарством с группой, чтобы все видели расписание</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>32 темы — светлые, тёмные и яркие, у каждой свой анимированный талисман (3 — в Premium)</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Работает офлайн и синхронизируется, когда вы снова в сети</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>История всех выполненных задач</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Обновления в реальном времени на всех устройствах</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Удалите аккаунт и все данные в любой момент прямо в настройках</span></li>
+      <li><span class="icon" aria-hidden="true">&#61739;</span><span>Есть веб-версия на app.goodlist.au с тем же аккаунтом (будильники и напоминания работают только на телефоне — браузер не может их запланировать)</span></li>
     </ul>
+    </div>
   </section>
 
-  <section aria-labelledby="pricing">
+  <section class="page-section wrap prose" aria-labelledby="pricing">
     <h2 id="pricing">Цена и конфиденциальность</h2>
     <p>Goodlist бесплатен. Каждый новый аккаунт получает 30 дней Premium, без карты. Premium — ежемесячно, ежегодно или разовой покупкой «навсегда» — добавляет умные списки, «Мою статистику», напоминания заранее, журнал приёма лекарств для печати, звуки будильника с телефона и кнопки на виджете; для групп — вторую группу, общие лекарства и до 20 участников. Чаевые поддерживают приложение, но ничего не открывают.</p>
     <p>Goodlist не показывает рекламу, не отслеживает вас в рекламных целях и не продаёт ваши данные. Подробности — в нашей Политике конфиденциальности (на английском).</p>
   </section>
 
-  <section aria-labelledby="faq">
+  <section class="page-section wrap" aria-labelledby="faq">
     <h2 id="faq">Вопросы и ответы</h2>
-    <details class="faq">
-      <summary>Goodlist бесплатный?</summary>
-      <p>Да. Ваши задачи, будильники, напоминания о лекарствах и одна группа до 5 человек бесплатны и без рекламы. Premium необязателен: он добавляет вам умные списки, «Мою статистику», журнал приёма лекарств для печати и не только, а группе — вторую группу, общие лекарства и группы до 20 человек. Каждый новый аккаунт получает 30 дней Premium без карты.</p>
-    </details>
-    <details class="faq">
-      <summary>Есть ли приложение для iPhone?</summary>
-      <p>Пока нет. Родные и коллеги с iPhone или компьютером могут пользоваться Goodlist на app.goodlist.au с тем же аккаунтом: вступать в вашу группу, видеть и отправлять задачи. Будильникам и напоминаниям о лекарствах нужно приложение для Android: браузер не умеет их планировать.</p>
-    </details>
-    <details class="faq">
-      <summary>Что делать, если будильник не звонит?</summary>
-      <p>Проверьте в Настройках, что Беззвучный режим выключен. Затем откройте Календарь: если какая-то настройка телефона мешает будильникам, вверху появится сообщение с кнопкой, чтобы это исправить. Goodlist нужно разрешение на уведомления, а на Android — включённый параметр «Будильники и напоминания». Некоторые телефоны также останавливают фоновые приложения ради экономии батареи; если ваш так делает, разрешите Goodlist работать без ограничений батареи.</p>
-    </details>
-    <details class="faq">
-      <summary>Как делиться задачами с семьёй?</summary>
-      <p>Создайте группу, Семья или Команда, на вкладке Группа и нажмите Поделиться на её карточке, чтобы отправить приглашение. Когда родные вступят, вы сможете отправлять друг другу Запросы — с именем того, кто попросил. Ваши личные задачи остаются личными.</p>
-    </details>
-    <details class="faq">
-      <summary>Что происходит с моими данными?</summary>
-      <p>Goodlist не показывает рекламу, не отслеживает вас в рекламных целях и не продаёт ваши данные. Вы можете удалить аккаунт и все свои данные в любой момент прямо в Настройках. Подробности — в Политике конфиденциальности (на английском).</p>
-    </details>
-  </section>
-
-  <section aria-labelledby="help">
-    <h2 id="help">Помощь и правовая информация</h2>
-    <div class="cards">
-      <a class="card" href="/goodlist/guide/"><b>Как пользоваться Goodlist</b><span>Пошаговое руководство с картинкой к каждому шагу (на английском).</span></a>
-      <a class="card" href="/goodlist/legal/"><b>Правовая информация и конфиденциальность</b><span>Политика конфиденциальности, условия использования и удаление аккаунта (на английском).</span></a>
+    <div class="questions">
+      <details><summary>Goodlist бесплатный?</summary><p>Да. Ваши задачи, будильники, напоминания о лекарствах и одна группа до 5 человек бесплатны и без рекламы. Premium необязателен: он добавляет вам умные списки, «Мою статистику», журнал приёма лекарств для печати и не только, а группе — вторую группу, общие лекарства и группы до 20 человек. Каждый новый аккаунт получает 30 дней Premium без карты.</p></details>
+      <details><summary>Есть ли приложение для iPhone?</summary><p>Да. Скачайте Goodlist в App Store и войдите с тем же аккаунтом: ваши задачи, лекарства и группы уже там, а будильники и напоминания о лекарствах звонят и на iPhone. На компьютере пользуйтесь Goodlist на app.goodlist.au.</p></details>
+      <details><summary>Что делать, если будильник не звонит?</summary><p>Проверьте в Настройках, что Беззвучный режим выключен. Затем откройте Календарь: если какая-то настройка телефона мешает будильникам, вверху появится сообщение с кнопкой, чтобы это исправить. Goodlist нужно разрешение на уведомления, а на Android — включённый параметр «Будильники и напоминания». Некоторые телефоны также останавливают фоновые приложения ради экономии батареи; если ваш так делает, разрешите Goodlist работать без ограничений батареи.</p></details>
+      <details><summary>Как делиться задачами с семьёй?</summary><p>Создайте группу, Семья или Команда, на вкладке Группа и нажмите Поделиться на её карточке, чтобы отправить приглашение. Когда родные вступят, вы сможете отправлять друг другу Запросы — с именем того, кто попросил. Ваши личные задачи остаются личными.</p></details>
+      <details><summary>Что происходит с моими данными?</summary><p>Goodlist не показывает рекламу, не отслеживает вас в рекламных целях и не продаёт ваши данные. Вы можете удалить аккаунт и все свои данные в любой момент прямо в Настройках. Подробности — в Политике конфиденциальности.</p></details>
     </div>
   </section>
 
-  <section class="langs" aria-labelledby="languages">
-    <h2 id="languages">Языки</h2>
-    <ul>
-      <li><a href="/goodlist/" hreflang="en" lang="en">English</a></li>
-      <li><a href="/goodlist/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
-      <li><a href="/goodlist/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
-      <li><a href="/goodlist/es/" hreflang="es" lang="es">Español</a></li>
-      <li><a href="/goodlist/ar/" hreflang="ar" lang="ar">العربية</a></li>
-      <li><a href="/goodlist/fr/" hreflang="fr" lang="fr">Français</a></li>
-      <li><a href="/goodlist/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
-      <li><a href="/goodlist/ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
-      <li><a href="/goodlist/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
-      <li><a href="/goodlist/de/" hreflang="de" lang="de">Deutsch</a></li>
-      <li><a href="/goodlist/ja/" hreflang="ja" lang="ja">日本語</a></li>
-      <li><a href="/goodlist/fil/" hreflang="fil" lang="fil">Filipino</a></li>
+  <section class="page-section wrap" aria-labelledby="help">
+    <h2 id="help">Помощь и правовая информация</h2>
+    <ul class="doc-cards" role="list">
+      <li><a class="doc-card" href="/goodlist/ru/guide/"><span class="doc-card-icon"><span class="icon" aria-hidden="true">&#61731;</span></span><strong>Как пользоваться Goodlist</strong><span>Пошаговое руководство с картинкой к каждому шагу.</span></a></li>
+      <li><a class="doc-card" href="/goodlist/ru/legal/"><span class="doc-card-icon"><span class="icon" aria-hidden="true">&#61910;</span></span><strong>Правовая информация и конфиденциальность</strong><span>Политика конфиденциальности, условия использования и удаление аккаунта.</span></a></li>
     </ul>
   </section>
-</main>
-<footer>
-  Goodlist — вопросы? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a>
-  <p lang="en">Google Play is a trademark of Google LLC.</p>
-</footer>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/ru/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="Помощь и правовая информация">
+        <a href="/goodlist/ru/guide/">Руководство</a>
+        <a href="/goodlist/ru/legal/privacy/">Конфиденциальность</a>
+        <a href="/goodlist/ru/legal/terms/">Условия</a>
+        <a href="/goodlist/ru/legal/delete-account/">Удалить аккаунт</a>
+        <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="Языки">
+      <a href="/goodlist/" lang="en" hreflang="en">English</a>
+      <a href="/goodlist/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/hi/" lang="hi" hreflang="hi">हिन्दी</a>
+      <a href="/goodlist/es/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/ar/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/" lang="ja" hreflang="ja">日本語</a>
+      <a href="/goodlist/fil/" lang="fil" hreflang="fil">Filipino</a>
+    </nav>
+    <p>Goodlist — вопросы? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
 </body>
 </html>

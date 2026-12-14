@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="hi" data-theme="dark" data-ambient="calm">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1525">
+<title>Goodlist कैसे इस्तेमाल करें · Goodlist</title>
+<meta name="description" content="हर चरण के साथ एक तस्वीर। किसी अनुभव की ज़रूरत नहीं। हर कदम की तस्वीर के साथ आसान गाइड।">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="/goodlist/assets/favicon.png">
+<script>
+    try {
+      if (JSON.parse(localStorage.getItem('goodlist-site-appearance-v1'))?.theme === 'light') {
+        document.documentElement.dataset.theme = 'light';
+        document.querySelector('meta[name="theme-color"]').content = '#f4f8f7';
+      }
+    } catch { /* Dark is the default when storage is unavailable. */ }
+  </script>
+<link rel="canonical" href="https://goodlist.au/hi/guide/">
+<link rel="alternate" hreflang="en" href="https://goodlist.au/guide/">
+<link rel="alternate" hreflang="zh-Hans" href="https://goodlist.au/zh-hans/guide/">
+<link rel="alternate" hreflang="hi" href="https://goodlist.au/hi/guide/">
+<link rel="alternate" hreflang="es" href="https://goodlist.au/es/guide/">
+<link rel="alternate" hreflang="ar" href="https://goodlist.au/ar/guide/">
+<link rel="alternate" hreflang="fr" href="https://goodlist.au/fr/guide/">
+<link rel="alternate" hreflang="pt-BR" href="https://goodlist.au/pt-br/guide/">
+<link rel="alternate" hreflang="ru" href="https://goodlist.au/ru/guide/">
+<link rel="alternate" hreflang="id" href="https://goodlist.au/id/guide/">
+<link rel="alternate" hreflang="de" href="https://goodlist.au/de/guide/">
+<link rel="alternate" hreflang="ja" href="https://goodlist.au/ja/guide/">
+<link rel="alternate" hreflang="fil" href="https://goodlist.au/fil/guide/">
+<link rel="alternate" hreflang="x-default" href="https://goodlist.au/guide/">
+<script>
+    if (/iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) {
+      document.documentElement.dataset.platform = 'ios';
+      document.addEventListener('DOMContentLoaded', () => {
+        for (const link of document.querySelectorAll(':is(.store-button, .store-badge)[data-store="app-store"]')) link.parentElement.prepend(link);
+      });
+    }
+  </script>
+
+
+<link rel="stylesheet" href="/goodlist/assets/showcase/momentum.css">
+<link rel="stylesheet" href="/goodlist/assets/showcase/pages.css">
+<script src="/goodlist/assets/showcase/living.js" defer></script>
+<script src="/goodlist/assets/showcase/pages.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-scene ambient-aurora"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-geometric"><i></i><i></i><i></i></div>
+    <div class="ambient-scene ambient-nebula"><i></i><i></i><i></i></div>
+  </div>
+  <a class="skip" href="#main">सामग्री पर जाएं</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/goodlist/hi/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav class="main-nav" aria-label="मुख्य मेन्यू">
+        <button class="menu-toggle" type="button" aria-label="मेन्यू" aria-controls="main-links" aria-expanded="false" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/><path d="M5 5l14 14M19 5 5 19"/>
+          </svg>
+        </button>
+        <div id="main-links" class="main-links">
+          <a class="nav-start" href="/goodlist/hi/#screenshots"><span class="icon" aria-hidden="true">&#61829;</span>स्क्रीनशॉट</a>
+          <a href="/goodlist/hi/#about"><span class="icon" aria-hidden="true">&#61831;</span>यह क्या करता है</a>
+          <a class="nav-explore" href="/goodlist/hi/#features"><span class="icon" aria-hidden="true">&#61740;</span>सुविधाएं</a>
+          <a class="nav-pricing" href="/goodlist/hi/#pricing"><svg class="explorer-crown" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7.5 7.5 11 12 5l4.5 6 5-3.5-2 11h-15l-2-11Z"/><path d="M5 21h14"/></svg>कीमत और निजता</a>
+          <a href="/goodlist/hi/#faq"><span class="icon" aria-hidden="true">&#61826;</span>अक्सर पूछे जाने वाले सवाल</a>
+          <a href="/goodlist/hi/guide/" aria-current="page"><span class="icon" aria-hidden="true">&#61731;</span>गाइड</a>
+          <a class="nav-web" href="https://app.goodlist.au"><span class="icon" aria-hidden="true">&#61862;</span>ब्राउज़र में इस्तेमाल करें<span class="icon" aria-hidden="true">&#61719;</span></a>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="लाइट मोड पर जाएं" title="लाइट मोड पर जाएं" data-to-light="लाइट मोड पर जाएं" data-to-dark="डार्क मोड पर जाएं" hidden>
+          <span class="theme-toggle-sun"><span class="icon" aria-hidden="true">&#61927;</span></span>
+          <span class="theme-toggle-moon"><span class="icon" aria-hidden="true">&#61863;</span></span>
+        </button>
+        <a class="header-install" href="#download">Goodlist पाएं</a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="page">
+  <nav class="doc-nav wrap" aria-label="मदद और कानूनी पेज">
+    <a href="/goodlist/hi/guide/" aria-current="page">गाइड</a>
+    <a href="/goodlist/hi/legal/privacy/">निजता</a>
+    <a href="/goodlist/hi/legal/terms/">शर्तें</a>
+    <a href="/goodlist/hi/legal/delete-account/">खाता मिटाएं</a>
+    <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+  </nav>
+  <header class="page-hero wrap">
+    <nav class="breadcrumb" aria-label="ब्रेडक्रंब"><ol><li><a href="/goodlist/hi/">होम</a></li></ol></nav>
+    <h1>Goodlist कैसे इस्तेमाल करें</h1>
+    <p class="page-lede">हर चरण के साथ एक तस्वीर। किसी अनुभव की ज़रूरत नहीं।</p>
+    <ul class="page-meta"><li><span class="icon" aria-hidden="true">&#61841;</span><span>2 भागों में <strong>20</strong> कदम</span></li><li><span class="icon" aria-hidden="true">&#61887;</span><span><strong>33</strong> छोटे वीडियो</span></li></ul>
+    <div class="page-actions"><a class="button button-primary" href="https://www.youtube.com/watch?v=vKfUx3kBkrI"><span class="icon" aria-hidden="true">&#61887;</span> 90 सेकंड का टूर देखें</a>
+      <a class="button button-alt" href="https://www.youtube.com/playlist?list=PLHeYqAGLIV80"><span class="icon" aria-hidden="true">&#61978;</span> YouTube पर सारे ट्यूटोरियल</a></div>
+    <p class="hero-note">वीडियो अंग्रेज़ी में हैं, स्क्रीन पर लिखे शब्दों के साथ।</p>
+  </header>
+  <div class="doc-layout wrap">
+    <div class="doc-toc">
+      <details class="toc">
+        <summary><span class="icon" aria-hidden="true">&#61841;</span> इस पेज पर</summary>
+        <nav class="toc-nav" aria-label="इस पेज पर">
+          <ol>
+        <li><span class="toc-group">भाग 1 — सिर्फ़ आप</span><ol>
+          <li><a href="#create-account"><span class="toc-num">1</span><span>अपना खाता बनाएं</span></a></li>
+          <li><a href="#log-in"><span class="toc-num">2</span><span>लॉग इन करें</span></a></li>
+          <li><a href="#first-task"><span class="toc-num">3</span><span>अपना पहला काम जोड़ें</span></a></li>
+          <li><a href="#speak-a-task"><span class="toc-num">4</span><span>टाइप करने के बजाय बोलें</span></a></li>
+          <li><a href="#drive-mode"><span class="toc-num">5</span><span>गाड़ी चलाते हुए टास्क जोड़ें</span></a></li>
+          <li><a href="#your-list"><span class="toc-num">6</span><span>अपनी सूची देखें</span></a></li>
+          <li><a href="#tick-off"><span class="toc-num">7</span><span>किसी काम पर निशान लगाएं</span></a></li>
+          <li><a href="#change-task"><span class="toc-num">8</span><span>टास्क बदलें</span></a></li>
+          <li><a href="#calendar"><span class="toc-num">9</span><span>सब कुछ कैलेंडर में देखें</span></a></li>
+          <li><a href="#meds"><span class="toc-num">10</span><span>दवा का हिसाब रखें</span></a></li>
+          <li><a href="#shopping"><span class="toc-num">11</span><span>मिलकर शॉपिंग लिस्ट बनाएं</span></a></li>
+          <li><a href="#history"><span class="toc-num">12</span><span>पूरे किए काम ढूंढें</span></a></li>
+        </ol></li>
+        <li><span class="toc-group">भाग 2 — आप और दूसरे लोग</span><ol>
+          <li><a href="#group-page"><span class="toc-num">13</span><span>ग्रुप पेज खोलें</span></a></li>
+          <li><a href="#make-group"><span class="toc-num">14</span><span>अपना ग्रुप बनाएं</span></a></li>
+          <li><a href="#invite-code"><span class="toc-num">15</span><span>अपना कोड दें</span></a></li>
+          <li><a href="#join-code"><span class="toc-num">16</span><span>वे कोड डालते हैं</span></a></li>
+          <li><a href="#join-role"><span class="toc-num">17</span><span>वे अपनी भूमिका चुनते हैं</span></a></li>
+          <li><a href="#two-tabs"><span class="toc-num">18</span><span>अब आपकी सूची के दो हिस्से हैं</span></a></li>
+          <li><a href="#ask-someone"><span class="toc-num">19</span><span>किसी से कोई काम करने को कहें</span></a></li>
+          <li><a href="#what-they-see"><span class="toc-num">20</span><span>उन्हें क्या दिखता है</span></a></li>
+        </ol></li>
+        <li><a href="#nice-to-know"><span>जानना अच्छा है</span></a></li>
+        <li><span class="toc-group">Goodlist Premium</span><ol>
+          <li><a href="#premium-smart-lists"><span>स्मार्ट सूचियाँ</span></a></li>
+          <li><a href="#premium-remind-before"><span>पहले से याद दिलाएँ</span></a></li>
+          <li><a href="#premium-my-stats"><span>मेरे आँकड़े</span></a></li>
+          <li><a href="#premium-themes"><span>अतिरिक्त थीम</span></a></li>
+          <li><a href="#premium-repeat-group"><span>ग्रुप के लिए दोहराए जाने वाले काम</span></a></li>
+          <li><a href="#premium-widget-buttons"><span>विजेट पर हो गया और ले ली (Android)</span></a></li>
+          <li><a href="#premium-med-record"><span>दवा रिकॉर्ड</span></a></li>
+          <li><a href="#premium-reminders-import"><span>रिमाइंडर से इम्पोर्ट करें (iPhone)</span></a></li>
+          <li><a href="#premium-custom-sounds"><span>अपनी अलार्म की आवाज़ें (Android)</span></a></li>
+          <li><a href="#premium-shopping-lists"><span>ज़्यादा शॉपिंग लिस्ट</span></a></li>
+          <li><a href="#premium-aisle-sort"><span>सेक्शन के हिसाब से</span></a></li>
+          <li><a href="#premium-siri-tasks"><span>Siri से टास्क जोड़ें (iPhone)</span></a></li>
+          <li><a href="#premium-second-group"><span>दूसरा ग्रुप</span></a></li>
+          <li><a href="#premium-editable"><span>ग्रुप हमेशा बदले जा सकें</span></a></li>
+          <li><a href="#premium-grow-group"><span>बड़े ग्रुप</span></a></li>
+          <li><a href="#premium-share-medicine"><span>दवा शेयर करें</span></a></li>
+          <li><a href="#premium-store-run"><span>दुकान जा रहा हूं</span></a></li>
+          <li><a href="#premium-members-never-pay"><span>सदस्य कभी पैसे नहीं देते</span></a></li>
+        </ol></li>
+        <li><a href="#something-wrong"><span>अगर कुछ गड़बड़ हो</span></a></li>
+          </ol>
+        </nav>
+      </details>
+    </div>
+    <article class="reading prose">
+      <div class="guide-intro">
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>हर तस्वीर में <strong>लाल बिंदुओं वाला बॉक्स</strong> ठीक-ठीक दिखाता है कि कहां टैप करना है, और लाल अंक क्रम बताता है। बस इतनी-सी बात है — लाल बॉक्स ढूंढें, उस पर टैप करें।</div></div>
+        <p><strong>नीचे के बटन।</strong> किसी एक पर टैप करें और पेज बदल जाता है — ये बस इतना ही करते हैं, और इन्हें टैप करने से कुछ भी ख़राब नहीं होता। दवाएं, ग्रुप और शॉपिंग वहां तब दिखते हैं जब आप इनका इस्तेमाल करते हैं: कोई दवा जोड़ें, किसी ग्रुप में शामिल हों या शॉपिंग लिस्ट शुरू करें। एक बार में इन तीन में से दो की जगह है। तब तक इन्हें सेटिंग से खोलें।</p>
+        <ul>
+            <li><strong>टास्क</strong> — आपके करने वाले कामों की सूची। यही मुख्य पेज है।</li>
+            <li><strong>कैलेंडर</strong> — जिस भी चीज़ की तारीख़ है, महीने के हिसाब से।</li>
+            <li><strong>दवाएं</strong> — लेने वाली दवाएं, और कब लेनी हैं।</li>
+            <li><strong>ग्रुप</strong> — वे लोग जिनके साथ आप शेयर करते हैं। शुरू में ख़ाली रहता है, और यह ठीक है।</li>
+            <li><strong>शॉपिंग</strong> — एक शॉपिंग लिस्ट, जिसे आप साथ रहने वालों के साथ शेयर कर सकते हैं।</li>
+            <li><strong>सेटिंग</strong> — आपका नाम, रंग, भाषा, साइन आउट, और इतिहास अब कहां मिलता है।</li>
+          </ul>
+      </div>
+      <section class="clause" id="create-account">
+        <p class="part-heading">भाग 1 — सिर्फ़ आप</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">1</span><span>अपना खाता बनाएं</span></h2>
+          <a class="permalink" href="#create-account" aria-label="इस हिस्से का लिंक: अपना खाता बनाएं"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">Goodlist इस्तेमाल करने के लिए आपको किसी और की ज़रूरत नहीं। यह अकेले भी पूरी तरह काम करता है।</p>
+        <p>Goodlist खोलें। पहली स्क्रीन बताती है कि यह क्या करता है। ईमेल से साइन अप करें पर टैप करें, फिर:</p>
+        <ul>
+            <li>पहले बॉक्स में अपना <strong>नाम</strong> लिखें। इसे छोड़ भी सकते हैं।</li>
+            <li>दूसरे बॉक्स में अपना <strong>ईमेल</strong> लिखें।</li>
+            <li>एक <strong>पासवर्ड</strong> बनाएं और उसे लिखें। जो लिखा है उसे देखने के लिए आँख वाले आइकन पर टैप करें। इसमें कम से कम 6 अक्षर या अंक होने चाहिए।</li>
+            <li><strong>खाता बनाएं</strong> पर टैप करें।</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/01-create-account.png" alt="बॉक्स भर जाने के बाद हरे बटन पर टैप करें।" width="1266" height="2532" loading="eager" decoding="async">
+          <figcaption>बॉक्स भर जाने के बाद हरे बटन पर टैप करें।</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>अगर लिखा आए <strong>अपना ईमेल देखें</strong> — तो अपना ईमेल खोलें, Goodlist का संदेश खोलें, और उसमें दिए लिंक पर टैप करें। फिर ऐप में वापस आएं।</div></div>
+        <p><strong>पासवर्ड नहीं बनाना चाहते?</strong> इसके बजाय <strong>Google से जारी रखें</strong> या <strong>Facebook से जारी रखें</strong> पर टैप करें, और जो पेज खुले उस पर हां कहें। आपका नाम वहीं से आ जाएगा — आप उसे बाद में सेटिंग में बदल सकते हैं।</p>
+      </section>
+      <section class="clause" id="log-in">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">2</span><span>लॉग इन करें</span></h2>
+          <a class="permalink" href="#log-in" aria-label="इस हिस्से का लिंक: लॉग इन करें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>पहले से खाता है? अपना ईमेल और पासवर्ड लिखें, फिर <strong>लॉग इन करें</strong> पर टैप करें। यह सिर्फ़ एक बार करना होता है — उसके बाद ऐप आपको याद रखता है। आपने क्या लिखा, यह देखने के लिए पासवर्ड बॉक्स में <strong>आंख</strong> पर टैप करें। अगर आप Google या Facebook से जुड़े थे, तो उसी बटन पर फिर से टैप करें।</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/02-log-in.png" alt="वापस आने पर दिखने वाली स्क्रीन।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>वापस आने पर दिखने वाली स्क्रीन।</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>पासवर्ड भूल गए?</strong> बटन के ठीक नीचे पासवर्ड भूल गए? पर टैप करें। Goodlist आपको नया पासवर्ड बनाने का लिंक ईमेल करेगा।</div></div>
+      </section>
+      <section class="clause" id="first-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">3</span><span>अपना पहला काम जोड़ें</span></h2>
+          <a class="permalink" href="#first-task" aria-label="इस हिस्से का लिंक: अपना पहला काम जोड़ें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>पेज के ऊपर <strong>अकेले मोड</strong> लिखा है। इसका मतलब बस इतना है कि आप अकेले इस्तेमाल कर रहे हैं। सूची ख़ाली है क्योंकि आपने अभी उसमें कुछ नहीं डाला है।</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/03-solo-empty.png" alt="एक ख़ाली सूची। कुछ भी गड़बड़ नहीं है।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>एक ख़ाली सूची। कुछ भी गड़बड़ नहीं है।</figcaption>
+        </figure>
+        <p>नीचे एक लंबा सफ़ेद बॉक्स है जिसमें लिखा है मुझे करना है...</p>
+        <ul>
+            <li>उस बॉक्स पर टैप करें। कीबोर्ड खुल जाएगा।</li>
+            <li>जो काम करना है, लिखें। कुछ भी।</li>
+            <li>बॉक्स के पास <strong>गोल हरे तीर</strong> पर टैप करें।</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/04-first-task.png" alt="लिखें, फिर तीर पर टैप करें।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>लिखें, फिर तीर पर टैप करें।</figcaption>
+        </figure>
+        <p>बस इतना ही। बॉक्स अपने आप ख़ाली हो जाता है ताकि आप तुरंत अगला लिख सकें। जितने चाहें जोड़ें।</p>
+      </section>
+      <section class="clause" id="speak-a-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">4</span><span>टाइप करने के बजाय बोलें</span></h2>
+          <a class="permalink" href="#speak-a-task" aria-label="इस हिस्से का लिंक: टाइप करने के बजाय बोलें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EYqIwY6il4c"><span class="icon" aria-hidden="true">&#61886;</span><span>लिखने के बजाय बोलें · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>टाइप करने वाले बॉक्स के पास एक <strong>माइक्रोफ़ोन</strong> है। उस पर टैप करें और टाइप करने के बजाय काम को ज़ोर से बोलें।</p>
+          <ul>
+            <li><strong>माइक्रोफ़ोन</strong> पर टैप करें। पहली बार आपका फ़ोन पूछेगा कि क्या Goodlist इसे इस्तेमाल कर सकता है — <strong>अनुमति दें</strong> पर टैप करें।</li>
+            <li>जो करना है, अपनी भाषा में बोलें। <strong>“दूध ख़रीदना है.”</strong></li>
+            <li>एक पैनल वे शब्द दिखाता है जो उसने सुने, ताकि आप जांच सकें।</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/18-voice.png" alt="माइक्रोफ़ोन पर टैप करें, फिर बस बोलें।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>माइक्रोफ़ोन पर टैप करें, फिर बस बोलें।</figcaption>
+        </figure>
+          <p>अगर आप अंग्रेज़ी में बोलें, तो यह कुछ निर्देश भी समझता है:</p>
+          <ul>
+            <li><strong>“Add call the vet on Friday”</strong> — उस दिन की तारीख़ वाला टास्क बनाता है।</li>
+            <li><strong>“Remind me to take out the bins at 8pm”</strong> — अलार्म चालू करके टास्क बनाता है, ताकि उस समय आपका फ़ोन बजे।</li>
+            <li><strong>“Finish the laundry”</strong> — उसे आपके लिए पूरा मार्क कर देता है।</li>
+            <li><strong>“Undo”</strong> — आख़िरी बार पूरा किया गया वापस ले आता है।</li>
+            <li><strong>“Delete the milk one”</strong> — पहले पूछता है, फिर मिटाता है।</li>
+            <li><strong>“Open history”</strong> — दूसरे पेज पर ले जाता है।</li>
+            <li><strong>“Ask Alex to pick up the kids”</strong> — जब आपका ग्रुप बन जाए (भाग 2)।</li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>कुछ ऐसा बोला जो इस सूची में नहीं है, या किसी और भाषा में? शब्द सीधे टाइप करने वाले बॉक्स में आ जाते हैं, ताकि आप उन्हें पढ़ सकें, गलती ठीक कर सकें, और तीर पर टैप कर सकें। <strong>जब तक आप संतुष्ट न हों, कुछ सेव नहीं होता</strong>.</div></div>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>कुछ भी रिकॉर्ड नहीं होता।</strong> आपकी आवाज़ को शब्दों में आपका अपना फ़ोन बदलता है। Goodlist को सिर्फ़ शब्द मिलते हैं — आवाज़ कभी नहीं — और माइक्रोफ़ोन सिर्फ़ तब चालू रहता है जब वह पैनल खुला हो।</div></div>
+        </details>
+      </section>
+      <section class="clause" id="drive-mode">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">5</span><span>गाड़ी चलाते हुए टास्क जोड़ें</span></h2>
+          <a class="permalink" href="#drive-mode" aria-label="इस हिस्से का लिंक: गाड़ी चलाते हुए टास्क जोड़ें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=2mD0mdKilmo"><span class="icon" aria-hidden="true">&#61886;</span><span>ड्राइव मोड: बिना हाथ लगाए काम जोड़ें · 30 सेकंड · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>नज़र सड़क पर रखें।</strong> हटाना और जिसमें चुनना पड़े, वह सब पार्क करने के बाद होता है।</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p><strong>ड्राइव मोड</strong> से आप फ़ोन छुए बिना टास्क जोड़ सकते हैं। गाड़ी चलाने से पहले इसे सेट करें, फ़ोन को होल्डर में रखकर।</p>
+          <ul>
+            <li>अपने टास्क के ऊपर <strong>कार</strong> पर टैप करें (या सेटिंग्स → हैंड्स-फ़्री → ड्राइव मोड), फिर <strong>सुनना शुरू करें</strong> पर।</li>
+            <li><strong>“Hey Goodlist”</strong> बोलें और फिर अपना टास्क: <strong>“Hey Goodlist, कल 5 बजे दूध खरीदना।”</strong></li>
+            <li>टास्क जुड़ने पर एक छोटी आवाज़ आती है, इसलिए देखने की ज़रूरत नहीं। स्क्रीन से इसे वापस ले सकते हैं।</li>
+            <li>ख़त्म करने के लिए <strong>ड्राइव मोड बंद करें</strong> पर टैप करें या बोलें <strong>“Hey Goodlist, रुको।”</strong></li>
+          </ul>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>Google Maps के साथ (Android):</strong> मैप पर जाएँ, तो Goodlist का एक छोटा गोल बटन ऊपर तैरता रहता है। उस पर टैप करें, टास्क बोलें, और मैप तुरंत वापस आ जाता है। पहली बार Goodlist “दूसरे ऐप्स के ऊपर दिखाएँ” की अनुमति माँगता है।</div></div>
+        </details>
+      </section>
+      <section class="clause" id="your-list">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">6</span><span>अपनी सूची देखें</span></h2>
+          <a class="permalink" href="#your-list" aria-label="इस हिस्से का लिंक: अपनी सूची देखें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=lenblACPa7M"><span class="icon" aria-hidden="true">&#61886;</span><span>आपकी सूची · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>हर टास्क अपने छोटे सफ़ेद कार्ड पर होता है।</p>
+          <ul>
+            <li>बाईं ओर का <strong>ख़ाली गोला</strong> बताता है कि काम अभी नहीं हुआ।</li>
+            <li>नीचे छोटा स्लेटी लेख अतिरिक्त बातें बताता है, जैसे तारीख़।</li>
+            <li>जिस टास्क पर लकीर खिंची है, वह आप पूरा कर चुके हैं।</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/05-my-list.png" alt="चार टास्क। सबसे नीचे वाला पूरा हो चुका है।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>चार टास्क। सबसे नीचे वाला पूरा हो चुका है।</figcaption>
+        </figure>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>टास्क को ऊपर या नीचे ले जाने के लिए:</strong> उस पर उंगली दबाकर रखें, और जहां चाहें वहां खिसकाएं। छोड़ दें। ज़रूरी काम ऊपर रखें।</div></div>
+        </details>
+      </section>
+      <section class="clause" id="tick-off">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">7</span><span>किसी काम पर निशान लगाएं</span></h2>
+          <a class="permalink" href="#tick-off" aria-label="इस हिस्से का लिंक: किसी काम पर निशान लगाएं"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>टास्क पूरा करने के दो तरीके हैं, और दोनों बिलकुल एक जैसा काम करते हैं:</p>
+        <ul>
+            <li>टास्क के बाईं ओर <strong>गोले पर टैप करें</strong>, या</li>
+            <li>उंगली से <strong>टास्क को बाईं या दाईं ओर खिसकाएं</strong>. उसके पीछे हरा ✓ हो गया दिखता है।</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/06-swipe-done.png" alt="दाईं ओर खिसकाने पर ✓ हो गया दिखता है।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>दाईं ओर खिसकाने पर ✓ हो गया दिखता है।</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>गलत पर निशान लग गया?</strong> गोले पर फिर से टैप करें। वह तुरंत वापस आ जाता है।</div></div>
+      </section>
+      <section class="clause" id="change-task">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">8</span><span>टास्क बदलें</span></h2>
+          <a class="permalink" href="#change-task" aria-label="इस हिस्से का लिंक: टास्क बदलें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=bck0wnSmDZE"><span class="icon" aria-hidden="true">&#61886;</span><span>अलार्म जो तब तक बजते हैं जब तक आप जवाब न दें · 30 सेकंड · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=tCacOAAd0rM"><span class="icon" aria-hidden="true">&#61886;</span><span>दोहराए जाने वाले काम · 30 सेकंड · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=5LzRav1OW4U"><span class="icon" aria-hidden="true">&#61886;</span><span>आपके हिसाब से अलार्म · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>टास्क खोलने के लिए उसके <strong>शब्दों</strong> पर टैप करें — गोले पर नहीं। यहां आप नोट, तारीख़ जोड़ सकते हैं, अलार्म चालू कर सकते हैं, और सेव करें पर टैप कर सकते हैं।</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/07-task-details.png" alt="नोट और तारीख़ वैकल्पिक हैं।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>नोट और तारीख़ वैकल्पिक हैं।</figcaption>
+        </figure>
+          <p><strong>अलार्म</strong> तभी दिखता है जब टास्क की तारीख़ हो — यह ठीक उसी समय आपका फ़ोन बजाता है, साथ ही टास्क कैलेंडर में भी दिखता है। जब तक आप चालू न करें, यह बंद रहता है।</p>
+          <p>अलार्म तब तक बजता है जब तक आप जवाब न दें: <strong>अलार्म बंद करें</strong>, <strong>स्नूज़</strong>, या <strong>पूरा हुआ मार्क करें</strong> पर टैप करें। Goodlist खुला हो तो यह स्क्रीन पर बजता है; बंद हो तो जवाब देने तक हर 5 मिनट में फिर से बजता है — एक ही सूचना के रूप में, ढेर सारी नहीं। बंद रहने पर यह कुछ घंटों तक के लिए बजना तैयार रखता है; खोलने पर और ज़्यादा, 12 घंटे तक। दवा रिमाइंडर भी ऐसे ही बजते हैं, बस पूरा हुआ मार्क करें की जगह <strong>ले ली</strong> होता है।</p>
+          <p>स्नूज़ पहले से 10 मिनट रुकता है। इसे बदलने के लिए <strong>सेटिंग</strong> खोलें और <strong>स्नूज़</strong> चुनें: 5, 10, 15 या 30 मिनट, टास्क अलार्म और दवा रिमाइंडर दोनों के लिए। यह अगली बार स्नूज़ करने से लागू होता है।</p>
+          <p>दवा रिमाइंडर और टास्क अलार्म अलग-अलग आवाज़ में बजते हैं, ताकि आप बिना देखे जान सकें कि किसका समय हुआ है। इन्हें बदलने के लिए <strong>सेटिंग</strong> खोलें और <strong>अलार्म की आवाज़ें</strong> चुनें: बीप, झंकार, घंटी या चढ़ती धुन। आवाज़ चुनने पर उसके कुछ सेकंड बजते हैं। जब तक आप न बदलें, दवाएं बीप से और टास्क झंकार से बजते हैं। Premium के साथ, आपके फ़ोन से… चुनें और फ़ोन के किसी भी अलार्म साउंड से बजाएँ, या अपना जोड़ें।</p>
+          <p>थोड़ी देर शांति चाहिए? <strong>सेटिंग</strong> में <strong>साइलेंट मोड</strong> चालू करें और चुनें कितनी देर के लिए: जब तक आप बंद न करें, 1 या 8 घंटे के लिए, कल सुबह तक, या आपके चुने समय तक। इसके चालू रहते इस फ़ोन पर अलार्म और दवा रिमाइंडर सूचना के रूप में तो दिखते हैं, लेकिन बिना आवाज़ के, और बाद में नहीं बजते। टास्क, दवाएं और कैलेंडर में याद दिलाया जाता है कि साइलेंट मोड चालू है, साथ में उसे बंद करने का बटन होता है।</p>
+          <p>टास्क की तारीख़ होने पर <strong>दोहराएं</strong> भी दिखता है। <strong>हर दिन</strong>, <strong>हर हफ़्ते</strong>, <strong>हर 2 हफ़्ते</strong>, उसी तारीख़ या उसी वार (जैसे दूसरा रविवार) पर <strong>हर महीने</strong>, <strong>हफ़्ते के दिन चुनें</strong> और मनचाहे दिनों पर टैप करें, या <strong>हर महीने का एक दिन चुनें</strong> — जैसे 15 तारीख़, या जैसे आख़िरी शुक्रवार। अगले कुछ कैलेंडर पर दिखते हैं; आपकी सूची में आज वाला, या सिर्फ़ अगला दिखता है। Premium के साथ, आपकी बनाई रिक्वेस्ट भी दोहराई जा सकती है: हर बार यह ग्रुप में उसी व्यक्ति को जाएगी।</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>दोहराने वाला टास्क बदलना।</strong> किसी एक में किया गया बदलाव सिर्फ़ उसी को बदलता है, और <strong>सिर्फ़ इसे मिटाएं</strong> सिर्फ़ उस दिन वाला हटाता है। आगे आने वाले सभी को बदलने के लिए <strong>सीरीज़ बदलें</strong> पर टैप करें। इसे ख़त्म करने के लिए वहां <strong>दोहराना बंद करें</strong> पर टैप करें — आज वाला और जो आप पूरा कर चुके हैं, वे रहेंगे।</div></div>
+          <p><strong>पूरा मार्क करें</strong> गोले पर टैप करने जैसा ही है। <strong>टास्क मिटाएं</strong> उसे पूरे हुए टास्क में ले जाता है, जहां से आप उसे वापस ला सकते हैं।</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>गलती से कुछ नहीं खोता</strong> — बिना सहेजे बदलावों के साथ निकलने पर पहले पूछा जाता है। कुछ बदले बिना निकलने के लिए ऊपर बाईं ओर रद्द करें या तीर पर टैप करें।</div></div>
+        </details>
+      </section>
+      <section class="clause" id="calendar">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">9</span><span>सब कुछ कैलेंडर में देखें</span></h2>
+          <a class="permalink" href="#calendar" aria-label="इस हिस्से का लिंक: सब कुछ कैलेंडर में देखें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=veitdAOklX0"><span class="icon" aria-hidden="true">&#61886;</span><span>आपका कैलेंडर · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>नीचे <strong>कैलेंडर</strong> पर टैप करें। जिस टास्क को भी आपने कोई दिन दिया है, वह उसी दिन दिखता है।</p>
+          <ul>
+            <li>तारीख़ के नीचे <strong>बिंदु</strong> का मतलब है उस दिन कुछ तय है।</li>
+            <li><strong>लाल बिंदु</strong> का मतलब है उस दिन कुछ अभी बाकी है, और वह दिन बीत चुका है।</li>
+            <li>जिस दिन के चारों ओर <strong>घेरा</strong> है, वह आज है।</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/19-calendar.png" alt="किसी भी दिन पर टैप करके देखें कि उसमें क्या है।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>किसी भी दिन पर टैप करके देखें कि उसमें क्या है।</figcaption>
+        </figure>
+          <p>किसी दिन पर टैप करें और उसके टास्क नीचे दिखेंगे, साथ में उसी दिन एक और जोड़ने का बॉक्स।</p>
+          <p><strong>टास्क को किसी दूसरे दिन ले जाने के लिए:</strong> टास्क पर छोटे कैलेंडर बटन पर टैप करें, फिर मनचाहे दिन पर टैप करें। दो टैप, और काम हो गया।</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>जिन टास्क को आपने कोई दिन नहीं दिया, वे नीचे <strong>बिना तारीख़</strong> में इकट्ठा रहते हैं। उनमें से किसी को किसी दिन पर रखने के लिए उसके कैलेंडर बटन पर टैप करें।</div></div>
+        </details>
+      </section>
+      <section class="clause" id="meds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">10</span><span>दवा का हिसाब रखें</span></h2>
+          <a class="permalink" href="#meds" aria-label="इस हिस्से का लिंक: दवा का हिसाब रखें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=x2apQ6px6k4"><span class="icon" aria-hidden="true">&#61886;</span><span>देखें कि माँ ने दवा ली या नहीं · 30 सेकंड · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=NRNzlcMiP74"><span class="icon" aria-hidden="true">&#61886;</span><span>दवा की याद · 30 सेकंड · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div>Goodlist एक रिमाइंडर और रिकॉर्ड है, डॉक्टरी सलाह नहीं। यह खुराक या दवाओं के आपसी असर की जांच नहीं करता, और कभी-कभी रिमाइंडर नहीं पहुंचता — जैसे अगर सूचनाएं बंद हों या फ़ोन बंद हो। हमेशा अपने डॉक्टर या फ़ार्मासिस्ट की बात मानें।</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>नीचे <strong>दवाएं</strong> पर टैप करें। पहली दवा जोड़ने से पहले यह बटन नहीं होता: <strong>सेटिंग</strong> में जाएं, फिर <strong>दवाएं खोलें</strong> पर टैप करें। दवा, उसे कितनी बार लेते हैं और किस समय — यह जोड़ें। Goodlist हर खुराक पर याद दिलाता है और रिकॉर्ड रखता है, और उसके बाद दवाएं बटन नीचे दिखने लगता है।</p>
+          <ul>
+            <li><strong>+</strong> बटन पर टैप करें और नाम, खुराक, और लेने के समय भरें।</li>
+            <li>पहली बार रिमाइंडर चालू करने पर आपका फ़ोन पूछेगा कि क्या Goodlist सूचनाएं भेज सकता है — <strong>अनुमति दें</strong> पर टैप करें, वरना रिमाइंडर नहीं आ पाएगा।</li>
+            <li>जब खुराक का समय हो, सूची में ही <strong>ले ली</strong> या <strong>छोड़ें</strong> पर टैप करें।</li>
+            <li>रिमाइंडर तब तक बजता है जब तक आप <strong>ले ली</strong>, <strong>स्नूज़</strong> या <strong>अलार्म बंद करें</strong> पर टैप न करें।</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/20-meds.png" alt="आज की खुराकें, ले ली और छोड़ें वहीं पर।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>आज की खुराकें, ले ली और छोड़ें वहीं पर।</figcaption>
+        </figure>
+          <p>हर दवा दिखाती है कि इस हफ़्ते की कितनी खुराकें आपने लीं, और कैलेंडर हर बीते दिन पर ली गई, छूटी या छोड़ी का निशान लगाता है।</p>
+          <p><strong>परिवार देख सके कि आपने दवा ली या नहीं।</strong> दवा जोड़ते या बदलते समय <strong>परिवार के साथ शेयर करें</strong> पर टैप करें: Goodlist एक परिवार ग्रुप बनाता है, दवा उसके साथ शेयर करता है और उन्हें भेजने के लिए न्योता खोल देता है। जुड़ने के बाद वे आज की हर खुराक को ले ली, छोड़ी या छूट गई के रूप में देखते हैं, पर कुछ बदल नहीं सकते। अगर कोई खुराक अपने समय के एक घंटे में दर्ज न हो, तो उनके फ़ोन पर सूचना आती है, जब तक कि वे अपने दवाएं टैब पर <strong>छूटी खुराक पर मुझे बताएँ</strong> बंद न कर दें। पहले से किसी ग्रुप में हैं? तो <strong>कौन देख सकता है</strong> में वह ग्रुप चुनें।</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>हिसाब रखना और रिमाइंडर मुफ़्त हैं।</strong> दवा शेयर करने के लिए, ताकि परिवार उसे देख सके और सूचनाएँ पा सके, Premium चाहिए: पहली बार दवा शेयर करने या दूसरा ग्रुप बनाने पर 30 दिन का मुफ़्त ट्रायल, बिना कार्ड के। Premium दवा टैब के नीचे दवा रिकॉर्ड भी जोड़ता है: पिछले 30 या 90 दिनों की हर खुराक PDF के रूप में, डॉक्टर या देखभाल करने वाले के लिए शेयर या प्रिंट करने को।</div></div>
+        </details>
+      </section>
+      <section class="clause" id="shopping">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">11</span><span>मिलकर शॉपिंग लिस्ट बनाएं</span></h2>
+          <a class="permalink" href="#shopping" aria-label="इस हिस्से का लिंक: मिलकर शॉपिंग लिस्ट बनाएं"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=PO3_JwrLc_8"><span class="icon" aria-hidden="true">&#61886;</span><span>मिलकर शॉपिंग लिस्ट · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>नीचे <strong>शॉपिंग</strong> पर टैप करें। पहली लिस्ट से पहले शॉपिंग बटन नहीं होता: <strong>सेटिंग</strong> में जाएं, फिर <strong>शॉपिंग लिस्ट खोलें</strong>, और <strong>शॉपिंग लिस्ट शुरू करें</strong> पर टैप करें। अगर आप किसी ग्रुप में हैं, तो लिस्ट तुरंत उसके साथ शेयर हो जाती है, ताकि घर का हर कोई सामान जोड़ सके।</p>
+          <ul>
+            <li>नीचे के बॉक्स में लिखें कि क्या चाहिए, या माइक्रोफ़ोन पर टैप करके बोलें। एक साथ कई भी जोड़ सकते हैं: <strong>दूध, अंडे, ब्रेड</strong>। मात्रा के लिए आगे संख्या लिखें: <strong>2 दूध</strong>।</li>
+            <li>दुकान में, सामान पर टैप करके उसे टिक करें। वह नीचे <strong>कार्ट में</strong> चला जाता है। हो जाने पर <strong>खाली करें</strong> पर टैप करें; <strong>पहले जैसा करें</strong> सब वापस ले आता है।</li>
+            <li>जो सामान आप अक्सर खरीदते हैं, वह बॉक्स के ठीक ऊपर दिखता है। दोबारा जोड़ने के लिए टैप करें।</li>
+            <li>सामान हटाने के लिए उसे स्वाइप करें, या मात्रा बदलने, नोट जोड़ने या हटाने के लिए <strong>⋯</strong> पर टैप करें।</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/21-shopping.png" alt="पूरे घर के लिए एक लिस्ट, जो दुकान में टिक होती है।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>पूरे घर के लिए एक लिस्ट, जो दुकान में टिक होती है।</figcaption>
+        </figure>
+          <p><strong>सबको एक ही लिस्ट दिखती है।</strong> जब ग्रुप का कोई सदस्य कुछ जोड़ता या टिक करता है, तो आपके फ़ोन पर भी बदल जाता है। लिस्ट बदलने के लिए लिस्ट के नाम पर टैप करें, और नाम बदलने, दूसरे ग्रुप से शेयर करने या सिर्फ़ अपने पास रखने के लिए पेंसिल पर।</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>एक शॉपिंग लिस्ट मुफ़्त है, शेयर हो या न हो।</strong> Premium से मिलती हैं ज़्यादा लिस्ट (हर दुकान के लिए एक), सेक्शन के हिसाब से छंटाई, और <strong>दुकान जा रहा हूं</strong>, जो आपके ग्रुप को बताता है कि आप रास्ते में हैं ताकि वे ज़रूरी सामान जोड़ सकें। लिस्ट के मालिक का Premium उन सभी के लिए काम करता है जिनके साथ लिस्ट शेयर है।</div></div>
+        </details>
+      </section>
+      <section class="clause" id="history">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">12</span><span>पूरे किए काम ढूंढें</span></h2>
+          <a class="permalink" href="#history" aria-label="इस हिस्से का लिंक: पूरे किए काम ढूंढें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=kIBuJt1ZNTo"><span class="icon" aria-hidden="true">&#61886;</span><span>पूरे किए काम ढूंढें · 30 सेकंड · YouTube</span></a></div>
+        <div class="callout callout-warn" role="note"><span class="icon" aria-hidden="true">&#61700;</span><div><strong>सब मिटाएं</strong> पूरा इतिहास एक बार में ख़ाली कर देता है। यह पहले पूछता है, क्योंकि इसे वापस नहीं लिया जा सकता।</div></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>नीचे <strong>सेटिंग</strong> पर टैप करें, फिर <strong>पूरे हुए टास्क</strong> पर। आपने जो भी पूरा किया या मिटाया है, सब यहां है, सबसे नया पहले, उस दिन और समय के साथ जब आपने किया।</p>
+          <ul>
+            <li>↺ टास्क को आपकी सूची में वापस डालता है।</li>
+            <li>🗑 उसे हमेशा के लिए हटा देता है।</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/08-history.png" alt="पूरे हुए टास्क, सबसे नए ऊपर।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>पूरे हुए टास्क, सबसे नए ऊपर।</figcaption>
+        </figure>
+        </details>
+      </section>
+      <section class="clause" id="group-page">
+        <p class="part-heading">भाग 2 — आप और दूसरे लोग</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">13</span><span>ग्रुप पेज खोलें</span></h2>
+          <a class="permalink" href="#group-page" aria-label="इस हिस्से का लिंक: ग्रुप पेज खोलें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">ऊपर बताई हर चीज़ पहले जैसी ही चलती है। यह भाग बस कुछ और जोड़ता है। ग्रुप कुछ लोगों का छोटा समूह होता है — आपका परिवार, या एक छोटी टीम — जो एक-दूसरे से काम करने को कह सकते हैं।</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>आपकी अपनी सूची निजी रहती है।</strong> ग्रुप में कोई और उसे कभी नहीं देख सकता। दूसरों को सिर्फ़ वे काम दिखते हैं जो आप ख़ास तौर पर उनसे करने को कहते हैं।</div></div>
+        <p>अपनी टास्क सूची के ऊपर <strong>अकेले मोड</strong> पर टैप करें (या ग्रुप में शामिल होने के बाद नीचे <strong>ग्रुप</strong> पर)। आपको दोनों में से बस एक बटन चाहिए:</p>
+        <ul>
+            <li><strong>ग्रुप बनाएं</strong> — आप पहले हैं। अगर ग्रुप आप शुरू कर रहे हैं तो यह चुनें।</li>
+            <li><strong>ग्रुप से जुड़ें</strong> — किसी ने पहले ही ग्रुप बना लिया है और आपको कोड दिया है।</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/09-group-solo.png" alt="ग्रुप बनने से पहले।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>ग्रुप बनने से पहले।</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="make-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">14</span><span>अपना ग्रुप बनाएं</span></h2>
+          <a class="permalink" href="#make-group" aria-label="इस हिस्से का लिंक: अपना ग्रुप बनाएं"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=8YSCJkmb6EA"><span class="icon" aria-hidden="true">&#61886;</span><span>अपना ग्रुप बनाएं · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <ul>
+            <li><strong>इसे नाम दें।</strong> कुछ भी जिसे आप पहचान लें।</li>
+            <li><strong>परिवार या टीम?</strong> एक चुनें। इससे सिर्फ़ अगली सूची के शब्द बदलते हैं।</li>
+            <li><strong>आपकी भूमिका।</strong> परिवार में पिता, माता, अभिभावक, बच्चा, अन्य होते हैं। टीम में लीडर और सदस्य।</li>
+            <li><strong>बनाएं</strong> पर टैप करें।</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/10-create-group.png" alt="ऊपर से नीचे, चार चीज़ें।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>ऊपर से नीचे, चार चीज़ें।</figcaption>
+        </figure>
+          <p>ग्रुप बन गया है, और अभी इसमें सिर्फ़ आप हैं।</p>
+        </details>
+      </section>
+      <section class="clause" id="invite-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">15</span><span>अपना कोड दें</span></h2>
+          <a class="permalink" href="#invite-code" aria-label="इस हिस्से का लिंक: अपना कोड दें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>अब आपके ग्रुप का एक <strong>कोड</strong> है — आठ अक्षर और अंक। इसी से कोई जुड़ता है, और इसके बिना कोई अंदर नहीं आ सकता।</p>
+        <p>इसे मैसेज या ईमेल से भेजने के लिए <strong>शेयर करें</strong> पर टैप करें। मैसेज में एक लिंक होता है जो Goodlist को सही जगह खोलता है: फ़ोन पर ऐप (या Google Play या App Store पर उसका पेज, अगर ऐप अभी नहीं है), या कंप्यूटर पर वेब। कोड ज़ोर से पढ़कर बताना भी उतना ही ठीक है।</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/11-invite-code.png" alt="आपके ग्रुप का आमंत्रण कोड।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>आपके ग्रुप का आमंत्रण कोड।</figcaption>
+        </figure>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>कोड में कभी शून्य, अक्षर O, एक या अक्षर I नहीं होता। ऐसा जान-बूझकर है, ताकि कोई इन्हें आपस में न उलझाए।</div></div>
+      </section>
+      <section class="clause" id="join-code">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">16</span><span>वे कोड डालते हैं</span></h2>
+          <a class="permalink" href="#join-code" aria-label="इस हिस्से का लिंक: वे कोड डालते हैं"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p class="lead">अगले दो चरण दूसरे व्यक्ति के फ़ोन पर होते हैं, आपके नहीं।</p>
+        <p>अगर वे आपका लिंक खोलते हैं, तो खाता बनते ही कोड अपने-आप भर जाता है। नहीं तो वे Goodlist इंस्टॉल करते हैं, अपना खाता बनाते हैं, फिर <strong>ग्रुप</strong> पर, फिर <strong>ग्रुप से जुड़ें</strong> पर टैप करते हैं। वे आपका दिया कोड डालते हैं और जारी रखें पर टैप करते हैं।</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/12-join-code.png" alt="उनके फ़ोन पर, आपके नहीं।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>उनके फ़ोन पर, आपके नहीं।</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="join-role">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">17</span><span>वे अपनी भूमिका चुनते हैं</span></h2>
+          <a class="permalink" href="#join-role" aria-label="इस हिस्से का लिंक: वे अपनी भूमिका चुनते हैं"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>ऐप उन्हें ग्रुप का नाम दिखाता है ताकि उन्हें पता रहे कि ग्रुप सही है। वे अपनी भूमिका चुनते हैं और <strong>जुड़ें</strong> पर टैप करते हैं।</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/13-join-role.png" alt="हर व्यक्ति अपनी भूमिका ख़ुद चुनता है।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>हर व्यक्ति अपनी भूमिका ख़ुद चुनता है।</figcaption>
+        </figure>
+        <p>अब आप एक ही ग्रुप में हैं, और ग्रुप पेज पर आप दोनों एक-दूसरे का नाम देखेंगे।</p>
+      </section>
+      <section class="clause" id="two-tabs">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">18</span><span>अब आपकी सूची के दो हिस्से हैं</span></h2>
+          <a class="permalink" href="#two-tabs" aria-label="इस हिस्से का लिंक: अब आपकी सूची के दो हिस्से हैं"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>टास्क</strong> पर वापस जाएं। अब ऊपर दो शब्द हैं।</p>
+        <ul>
+            <li><strong>निजी</strong> — आपकी अपनी सूची, बिलकुल पहले जैसी। अब भी निजी, अब भी सिर्फ़ आपकी।</li>
+            <li><strong>अनुरोध</strong> — वे काम जो आपने और आपके ग्रुप ने एक-दूसरे से करने को कहे हैं।</li>
+          </ul>
+        <p>सबसे ऊपर का नाम भी बदल गया है: अकेले मोड की जगह अब आपके ग्रुप का नाम दिखता है।</p>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/14-requested-tab.png" alt="वही टाइप करने वाला बॉक्स, नए शब्द।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>वही टाइप करने वाला बॉक्स, नए शब्द।</figcaption>
+        </figure>
+      </section>
+      <section class="clause" id="ask-someone">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">19</span><span>किसी से कोई काम करने को कहें</span></h2>
+          <a class="permalink" href="#ask-someone" aria-label="इस हिस्से का लिंक: किसी से कोई काम करने को कहें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=s_j8GbrABfA"><span class="icon" aria-hidden="true">&#61886;</span><span>परिवार को काम की सूची भेजें · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p><strong>अनुरोध</strong> पर टैप करें, लिखें कि आप उनसे क्या करवाना चाहते हैं, और हरे तीर पर टैप करें।</p>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/15-request-sent.png" alt="“Alex के लिए” का मतलब है आपने Alex से कहा।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>“Alex के लिए” का मतलब है आपने Alex से कहा।</figcaption>
+        </figure>
+          <p>पहले की तरह, नोट या तारीख़ जोड़ने के लिए उस पर टैप करें। इरादा बदल गया? उसे खोलें और <strong>अनुरोध रद्द करें</strong> पर टैप करें।</p>
+          <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div><strong>आपके ग्रुप में एक से ज़्यादा और लोग हैं?</strong> टाइप करने वाले बॉक्स के ऊपर नामों की एक पंक्ति आती है। पहले किसी नाम पर टैप करें, फिर लिखें — इसी से ऐप समझता है कि आप किसकी बात कर रहे हैं।</div></div>
+        </details>
+      </section>
+      <section class="clause" id="what-they-see">
+        <div class="clause-head">
+          <h2 class="clause-title"><span class="clause-num">20</span><span>उन्हें क्या दिखता है</span></h2>
+          <a class="permalink" href="#what-they-see" aria-label="इस हिस्से का लिंक: उन्हें क्या दिखता है"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>दूसरे व्यक्ति के फ़ोन पर वही टास्क ऐसा दिखता है:</p>
+        <ul>
+            <li>टास्क बटन पर एक <strong>लाल अंक</strong> आता है — उनके कितने नए अनुरोध हैं। देखते ही वह गायब हो जाता है।</li>
+            <li>टास्क पर आपका नाम और <strong>से</strong> लिखा होता है, ताकि उन्हें पता रहे किसने कहा।</li>
+            <li>काम पूरा होने पर वे गोले पर निशान लगाते हैं।</li>
+          </ul>
+        <figure class="device">
+          <img src="/goodlist/user-guide/images/16-their-inbox.png" alt="एक लाल 2, और यह किससे आया।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>एक लाल 2, और यह किससे आया।</figcaption>
+        </figure>
+        <p>जैसे ही वे निशान लगाते हैं, टास्क आपकी अनुरोध सूची से हटकर आप दोनों के इतिहास में चला जाता है। आपको कुछ रीफ़्रेश नहीं करना पड़ता।</p>
+      </section>
+      <section class="clause" id="nice-to-know">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>जानना अच्छा है</span></h2>
+          <a class="permalink" href="#nice-to-know" aria-label="इस हिस्से का लिंक: जानना अच्छा है"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c8MUmjd2uz0"><span class="icon" aria-hidden="true">&#61886;</span><span>ऑफ़लाइन भी चलता है · 30 सेकंड · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=WZykmM9_vFA"><span class="icon" aria-hidden="true">&#61886;</span><span>थीम और भाषाएं · 30 सेकंड · YouTube</span></a><a class="chip-link" href="https://www.youtube.com/watch?v=vXxS_p-aVgk"><span class="icon" aria-hidden="true">&#61886;</span><span>होम स्क्रीन विजेट · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>इनमें से कुछ भी ज़रूरी नहीं है। जब चाहें, यह यहां है।</p>
+          <ul>
+            <li><strong>दिखने वाला नाम</strong> वह है जो आपके ग्रुप के दूसरे लोग देखते हैं। इसे सेटिंग में बदलें और सेव करें पर टैप करें।</li>
+            <li><strong>थीम</strong> पूरे ऐप के रंग, आकार और फ़ॉन्ट बदल देती है — बत्तीस थीम हैं, हर एक का अपना छोटा एनिमेटेड मैस्कॉट, और इनमें से तीन Premium के साथ मिलती हैं। सबको एक साथ देखने के लिए सेटिंग में इस पर टैप करें, और जो देखने में अच्छी लगे, वह चुनें।</li>
+            <li><strong>भाषा</strong> आपके फ़ोन की भाषा अपनाती है, जब तक आप बारह में से कोई एक न चुनें। अरबी दाएं से बाएं लिखी जाती है, इसलिए उसे चुनने पर ऐप हर स्क्रीन को पलटने के लिए एक बार रीस्टार्ट होता है।</li>
+            <li><strong>निजता का स्विच</strong> तय करता है कि आपका देश “Goodlist कहां इस्तेमाल होता है” वाले आंकड़ों में गिना जाए या नहीं। यह आपके फ़ोन के टाइम ज़ोन का इस्तेमाल करता है, कभी आपकी असली लोकेशन का नहीं।</li>
+            <li><strong>Premium</strong> आपका प्लान दिखाता है। प्लान बदलने के लिए इस पर टैप करें: मासिक से सालाना या लाइफ़टाइम पर जा सकते हैं, और सालाना से लाइफ़टाइम पर। लाइफ़टाइम कभी रिन्यू या ख़त्म नहीं होता, लेकिन अगर आप मासिक या सालाना भुगतान कर रहे थे, तो उसे Google Play या App Store में, जहाँ आपने सब्सक्राइब किया था, रद्द करें ताकि रिन्यू होना बंद हो। अगर Premium आपको तोहफ़े में मिला है, तो यह यहां किसी और प्लान की तरह दिखता है, और तय समय वाला तोहफ़ा अपने आप ख़त्म हो जाता है। Premium काम वाली स्क्रीन पर स्मार्ट सूचियाँ, अलार्म से पहले सूचना (पहले से याद दिलाएँ), मेरे आँकड़े और तीन अतिरिक्त थीम भी जोड़ता है — जो मुफ़्त था, वह मुफ़्त ही रहेगा। यह ग्रुप के दोहराए जाने वाले काम, विजेट पर हो गया और ले ली बटन, दवा रिकॉर्ड और आपके फ़ोन से अलार्म साउंड भी जोड़ता है।</li>
+            <li><strong>होम स्क्रीन पर विजेट</strong> (Android)। होम स्क्रीन की किसी खाली जगह को दबाकर रखें, विजेट पर टैप करें, Goodlist ढूँढें और उसका विजेट स्क्रीन पर खींच लाएँ। इसमें आज के काम और आज की दवाएं दिखती हैं। किसी काम को खोलने के लिए उस पर टैप करें। Premium के साथ हर पंक्ति में हो गया या ले ली बटन भी होता है, जो Goodlist खोले बिना काम करता है।</li>
+          </ul>
+          <figure class="device">
+          <img src="/goodlist/user-guide/images/17-settings.png" alt="सेटिंग: आपका नाम, रंग, निजता।" width="1266" height="2532" loading="lazy" decoding="async">
+          <figcaption>सेटिंग: आपका नाम, रंग, निजता।</figcaption>
+        </figure>
+          <ul>
+            <li><strong>नया वर्शन?</strong> iPhone पर, जब App Store पर Goodlist का नया वर्शन होता है, तो एक संदेश <strong>अपडेट करें</strong> दिखाता है, और सेटिंग → मदद में <strong>अपडेट उपलब्ध है</strong> दिखता है। दोनों App Store खोलते हैं। Android पर, Google Play ऐप के अंदर ही अपडेट देता है, फिर तैयार होने पर <strong>रीस्टार्ट करें</strong>।</li>
+            <li><strong>Goodlist पसंद आ रहा है?</strong> सेटिंग में <strong>Goodlist को रेट करें</strong> लिंक है जो आपको Google Play या App Store पर इसके पेज तक ले जाता है। वहां रेटिंग देने से दूसरों को इसे ढूंढने में मदद मिलती है।</li>
+            <li><strong>दोस्त को बताएँ, या कंप्यूटर पर इस्तेमाल करें।</strong> फ़ोन पर सेटिंग में <strong>किसी दोस्त को बताएँ</strong> है, जो किसी को Goodlist का लिंक भेजता है, और <strong>Goodlist को वेब पर इस्तेमाल करें</strong>, जो वही ऐप ब्राउज़र में खोलता है — अपनी सूचियाँ देखने के लिए कंप्यूटर पर वहाँ साइन इन करें।</li>
+            <li><strong>इंटरनेट नहीं है? चलते रहें।</strong> हमेशा की तरह टास्क जोड़ें और उन पर निशान लगाएं। एक छोटा संदेश बताता है कि आप ऑफ़लाइन हैं, और सिग्नल लौटते ही सब कुछ सेव हो जाता है।</li>
+            <li><strong>दो ग्रुप, इससे ज़्यादा नहीं।</strong> एक परिवार का ग्रुप और एक काम की टीम, बस यही सीमा है।</li>
+            <li><strong>कौन क्या मिटा सकता है।</strong> टास्क सिर्फ़ वही मिटा सकता है जिसने उसे बनाया। अगर किसी ने आपसे कोई काम करने को कहा है, तो आप उसे पूरा या अधूरा कर सकते हैं, पर फेंक नहीं सकते — वह उनका है।</li>
+            <li><strong>ग्रुप का प्रभारी कौन है।</strong> जिसने उसे बनाया। वह व्यक्ति उसका नाम बदल सकता है, किसी को हटा सकता है, या मालिक बनाएं से ज़िम्मेदारी सौंप सकता है। बाकी सब बस ग्रुप छोड़ सकते हैं।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-smart-lists">
+        <p class="part-heading">Goodlist Premium</p>
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: स्मार्ट सूचियाँ</span></h2>
+          <a class="permalink" href="#premium-smart-lists" aria-label="इस हिस्से का लिंक: Premium: स्मार्ट सूचियाँ"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=gxI-4A3CMH0"><span class="icon" aria-hidden="true">&#61886;</span><span>स्मार्ट सूचियाँ · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>स्मार्ट सूचियाँ आपके टास्क अपने आप छाँट देती हैं, ताकि आप एक बार में एक तरह के टास्क देख सकें।</p>
+          <ul>
+            <li>टास्क स्क्रीन पर, अपने टास्क के ऊपर वाली पंक्ति में किसी सूची पर टैप करें: समय निकल गया, अगले 7 दिन, अलार्म वाले या बिना तारीख।</li>
+            <li>सभी टास्क फिर से देखने के लिए सभी पर टैप करें।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-remind-before">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: पहले से याद दिलाएँ</span></h2>
+          <a class="permalink" href="#premium-remind-before" aria-label="इस हिस्से का लिंक: Premium: पहले से याद दिलाएँ"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=oNOWbQutzXg"><span class="icon" aria-hidden="true">&#61886;</span><span>अलार्म से पहले सूचना · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>किसी टास्क का अलार्म बजने से पहले एक हल्की सूचना, ताकि आपको तैयार होने का समय मिले।</p>
+          <ul>
+            <li>सेटिंग खोलें और अलार्म वाले हिस्से में पहले से याद दिलाएँ ढूँढें।</li>
+            <li>10 मिनट, 1 घंटा या 1 दिन पहले चुनें। यह अलार्म वाले हर टास्क पर लागू होता है। बंद करने के लिए बंद चुनें।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-my-stats">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: मेरे आँकड़े</span></h2>
+          <a class="permalink" href="#premium-my-stats" aria-label="इस हिस्से का लिंक: Premium: मेरे आँकड़े"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=HftUM09YhJI"><span class="icon" aria-hidden="true">&#61886;</span><span>मेरे आँकड़े · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>मेरे आँकड़े बताते हैं कि आप कैसा कर रहे हैं: हर हफ़्ते पूरे हुए टास्क, लगातार दिनों की आपकी लड़ी, आप कितनी बार समय पर काम पूरा करते हैं और आपका सबसे अच्छा दिन।</p>
+          <ul>
+            <li>सेटिंग खोलें और मदद वाले हिस्से में मेरे आँकड़े पर टैप करें। पूरे हुए टास्क में भी इसका लिंक है।</li>
+            <li>सिर्फ़ वही टास्क गिने जाते हैं जो आपने खुद पूरे किए, और आँकड़े आपके फ़ोन पर ही निकाले जाते हैं।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-themes">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: अतिरिक्त थीम</span></h2>
+          <a class="permalink" href="#premium-themes" aria-label="इस हिस्से का लिंक: Premium: अतिरिक्त थीम"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=RZdurhUlnTE"><span class="icon" aria-hidden="true">&#61886;</span><span>तीन अतिरिक्त थीम · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>Premium के साथ तीन अतिरिक्त थीम मिलती हैं: आधी रात का सागर, सूर्यास्त नारंगी और रोज़ क्वार्ट्ज़।</p>
+          <ul>
+            <li>सेटिंग खोलें और थीम पर टैप करें।</li>
+            <li>इस्तेमाल करने के लिए तीनों में से किसी एक पर टैप करें। आप जब चाहें किसी दूसरी थीम पर जा सकते हैं।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-repeat-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: ग्रुप के लिए दोहराए जाने वाले काम</span></h2>
+          <a class="permalink" href="#premium-repeat-group" aria-label="इस हिस्से का लिंक: Premium: ग्रुप के लिए दोहराए जाने वाले काम"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=mlezZje6VvE"><span class="icon" aria-hidden="true">&#61886;</span><span>ग्रुप के लिए दोहराए जाने वाले काम · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>अपने ग्रुप में किसी से बार-बार कोई काम करने को कहें, जैसे “हर मंगलवार कूड़ा बाहर रखना”, और सिर्फ़ एक बार कहें।</p>
+          <ul>
+            <li>हमेशा की तरह अनुरोध बनाएँ: व्यक्ति चुनें और तारीख दें।</li>
+            <li>दोहराएं पर टैप करें और चुनें कि कितनी बार। हर बार वह उसी व्यक्ति को, उसी ग्रुप में जाता है। Premium सिर्फ़ अनुरोध करने वाले को चाहिए।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-widget-buttons">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: विजेट पर हो गया और ले ली (Android)</span></h2>
+          <a class="permalink" href="#premium-widget-buttons" aria-label="इस हिस्से का लिंक: Premium: विजेट पर हो गया और ले ली (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=sPf7oBnRywk"><span class="icon" aria-hidden="true">&#61886;</span><span>विजेट पर हो गया और ले ली · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>होम स्क्रीन पर Goodlist विजेट की हर पंक्ति में अपना बटन होता है, ताकि आप ऐप खोले बिना काम पूरे कर सकें।</p>
+          <ul>
+            <li>पहले विजेट जोड़ें: होम स्क्रीन पर किसी खाली जगह को दबाकर रखें, विजेट पर टैप करें, Goodlist ढूँढें और उसे स्क्रीन पर खींचें।</li>
+            <li>किसी टास्क के पास हो गया, या किसी दवा के पास ले ली पर टैप करें। यह तुरंत सेव हो जाता है।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-med-record">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: दवा रिकॉर्ड</span></h2>
+          <a class="permalink" href="#premium-med-record" aria-label="इस हिस्से का लिंक: Premium: दवा रिकॉर्ड"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=T0fzJuynn8Y"><span class="icon" aria-hidden="true">&#61886;</span><span>डॉक्टर के लिए दवा रिकॉर्ड · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>हर खुराक का साफ़ रिकॉर्ड, ले ली, छोड़ी या छूट गई, जिसे आप डॉक्टर या देखभाल करने वाले को दिखा सकें।</p>
+          <ul>
+            <li>दवाएं टैब खोलें, सबसे नीचे तक स्क्रॉल करें और दवा रिकॉर्ड पर टैप करें।</li>
+            <li>पिछले 30 या 90 दिन चुनें, फिर PDF के रूप में शेयर करें या प्रिंट करें पर टैप करें। यह आपके फ़ोन पर बनता है, और जब तक आप न चुनें, कुछ भी कहीं नहीं भेजा जाता।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-reminders-import">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: रिमाइंडर से इम्पोर्ट करें (iPhone)</span></h2>
+          <a class="permalink" href="#premium-reminders-import" aria-label="इस हिस्से का लिंक: Premium: रिमाइंडर से इम्पोर्ट करें (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Apple रिमाइंडर में जो रिमाइंडर अभी बाकी हैं, उन्हें अपने टास्क के रूप में Goodlist में कॉपी करें।</p>
+        <ul>
+            <li>सेटिंग खोलें और रिमाइंडर से इम्पोर्ट करें ढूँढें।</li>
+            <li>जिन लिस्ट को लाना है, उन्हें चुनें। रिमाइंडर आप अगले चरण में चुनेंगे।</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-custom-sounds">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: अपनी अलार्म की आवाज़ें (Android)</span></h2>
+          <a class="permalink" href="#premium-custom-sounds" aria-label="इस हिस्से का लिंक: Premium: अपनी अलार्म की आवाज़ें (Android)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=c6MRKw97zgc"><span class="icon" aria-hidden="true">&#61886;</span><span>आपके अपने अलार्म साउंड · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>अलार्म और दवा के रिमाइंडर के लिए अपने फ़ोन की कोई भी आवाज़ इस्तेमाल करें।</p>
+          <ul>
+            <li>सेटिंग खोलें और अलार्म की आवाज़ें ढूँढें।</li>
+            <li>आपके फ़ोन से… पर टैप करें और कोई आवाज़ चुनें। दवाओं और टास्क की आवाज़ अलग-अलग हो सकती है।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-shopping-lists">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: ज़्यादा शॉपिंग लिस्ट</span></h2>
+          <a class="permalink" href="#premium-shopping-lists" aria-label="इस हिस्से का लिंक: Premium: ज़्यादा शॉपिंग लिस्ट"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=o2uowFu9EWo"><span class="icon" aria-hidden="true">&#61886;</span><span>हर दुकान के लिए शॉपिंग लिस्ट · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>हर दुकान के लिए अलग लिस्ट रखें — किराना, दवा की दुकान, हार्डवेयर — हर एक ग्रुप के साथ शेयर या सिर्फ़ आपके लिए।</p>
+          <ul>
+            <li>शॉपिंग में सबसे ऊपर लिस्ट के नाम पर टैप करें, फिर नई लिस्ट।</li>
+            <li>आपकी पहली लिस्ट हमेशा मुफ़्त है। Premium ख़त्म होने पर बाकी लिस्ट पढ़ी जा सकती हैं, और आप उन्हें डिलीट भी कर सकते हैं।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-aisle-sort">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: सेक्शन के हिसाब से</span></h2>
+          <a class="permalink" href="#premium-aisle-sort" aria-label="इस हिस्से का लिंक: Premium: सेक्शन के हिसाब से"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=6lo0055Tsyc"><span class="icon" aria-hidden="true">&#61886;</span><span>सेक्शन के हिसाब से · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>सामान अपने-आप सेक्शन के हिसाब से लग जाता है — फल-सब्ज़ी, डेयरी, फ्रोज़न वगैरह — उसी क्रम में जिसमें आप दुकान में घूमते हैं।</p>
+          <ul>
+            <li>चालू या बंद करने के लिए लिस्ट के नाम के नीचे सेक्शन के हिसाब से पर टैप करें।</li>
+            <li>कोई सामान ग़लत सेक्शन में है? ⋯ पर टैप करके सही चुनें। लिस्ट इसे याद रखती है, सबके लिए।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-siri-tasks">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: Siri से टास्क जोड़ें (iPhone)</span></h2>
+          <a class="permalink" href="#premium-siri-tasks" aria-label="इस हिस्से का लिंक: Premium: Siri से टास्क जोड़ें (iPhone)"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p>Goodlist खोले बिना टास्क जोड़ें: Siri से कहें, और वह आपके टास्क में जुड़ जाएगा।</p>
+        <ul>
+            <li>Siri से कहें: “Goodlist में टास्क जोड़ो”। फिर Siri पूछेगा कि टास्क क्या है। एक शब्द या वाक्य में बताएं, और वह आपके टास्क में जुड़ जाएगा।</li>
+            <li>सेटिंग खोलें और Siri ढूँढें, ताकि सारे वाक्य देख सकें या Shortcuts ऐप में अपना वाक्य बना सकें।</li>
+          </ul>
+      </section>
+      <section class="clause" id="premium-second-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: दूसरा ग्रुप</span></h2>
+          <a class="permalink" href="#premium-second-group" aria-label="इस हिस्से का लिंक: Premium: दूसरा ग्रुप"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=Bee04IwUK5M"><span class="icon" aria-hidden="true">&#61886;</span><span>दूसरा ग्रुप · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>दो ग्रुप रखें, जैसे एक परिवार के लिए और एक टीम के लिए।</p>
+          <ul>
+            <li>ग्रुप टैब खोलें और ग्रुप बनाएं पर टैप करें।</li>
+            <li>उसे एक नाम दें, फिर उसका आमंत्रण कोड उन लोगों के साथ शेयर करें जिन्हें आप उसमें चाहते हैं।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-editable">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: ग्रुप हमेशा बदले जा सकें</span></h2>
+          <a class="permalink" href="#premium-editable" aria-label="इस हिस्से का लिंक: Premium: ग्रुप हमेशा बदले जा सकें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=YuJ2acJKneo"><span class="icon" aria-hidden="true">&#61886;</span><span>बदलने लायक बने रहने वाले ग्रुप · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>Premium के साथ, आपका हर ग्रुप पूरी तरह बदला जा सकता है: सदस्य एक-दूसरे से काम कह सकते हैं, और आप उसका नाम बदल सकते हैं और नए सदस्य जोड़ सकते हैं।</p>
+          <ul>
+            <li>आपका पहला ग्रुप हमेशा बदला जा सकता है, Premium हो या न हो।</li>
+            <li>अगर दूसरा ग्रुप रहते हुए Premium खत्म हो जाए, तो वह ग्रुप सिर्फ़ पढ़ने लायक हो जाता है: सब लोग सब कुछ देख सकते हैं, पर जब तक आप फिर से सदस्यता न लें, कुछ भी बदला नहीं जा सकता।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-grow-group">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: बड़े ग्रुप</span></h2>
+          <a class="permalink" href="#premium-grow-group" aria-label="इस हिस्से का लिंक: Premium: बड़े ग्रुप"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=IxU0oqX94D4"><span class="icon" aria-hidden="true">&#61886;</span><span>बड़े ग्रुप · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>मुफ़्त प्लान में एक ग्रुप में 5 सदस्य हो सकते हैं। Premium के साथ आपका ग्रुप 20 तक बढ़ सकता है।</p>
+          <ul>
+            <li>हमेशा की तरह और लोगों को बुलाएँ: ग्रुप टैब में अपने ग्रुप का आमंत्रण कोड शेयर करें।</li>
+            <li>Premium सिर्फ़ ग्रुप के मालिक को चाहिए।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-share-medicine">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: दवा शेयर करें</span></h2>
+          <a class="permalink" href="#premium-share-medicine" aria-label="इस हिस्से का लिंक: Premium: दवा शेयर करें"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=EzZG_tQ0jeU"><span class="icon" aria-hidden="true">&#61886;</span><span>परिवार के साथ दवा शेयर करें · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>परिवार को देखने दें कि आपने दवा ली या नहीं। वे आज की हर खुराक को ले ली, छोड़ी या छूट गई के रूप में देखते हैं, और अगर एक घंटे में कोई खुराक दर्ज न हो तो उन्हें सूचना मिलती है।</p>
+          <ul>
+            <li>दवा जोड़ते या बदलते समय परिवार के साथ शेयर करें पर टैप करें। Goodlist एक परिवार ग्रुप बनाता है और भेजने के लिए आमंत्रण खोलता है।</li>
+            <li>पहले से किसी ग्रुप में हैं? उसे कौन देख सकता है में चुनें। वे दवा देख सकते हैं, पर कुछ बदल नहीं सकते।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-store-run">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: दुकान जा रहा हूं</span></h2>
+          <a class="permalink" href="#premium-store-run" aria-label="इस हिस्से का लिंक: Premium: दुकान जा रहा हूं"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=66Fm36MXAmQ"><span class="icon" aria-hidden="true">&#61886;</span><span>“दुकान जा रहा हूं” · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>अपने ग्रुप को बताएं कि आप रास्ते में हैं, ताकि वे आपके पहुंचने से पहले ज़रूरी सामान जोड़ दें।</p>
+          <ul>
+            <li>शेयर की गई लिस्ट में दुकान जा रहा हूं पर टैप करें। ग्रुप के बाकी सभी को सूचना मिलती है।</li>
+            <li>यह हर लिस्ट के लिए 30 मिनट में एक बार जाता है, और कोई भी लिस्ट की सेटिंग में ये अलर्ट बंद कर सकता है।</li>
+            <li>अगर लिस्ट के मालिक के पास Premium है, तो जिनके साथ लिस्ट शेयर है वे सभी इसका इस्तेमाल कर सकते हैं।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="premium-members-never-pay">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>Premium: सदस्य कभी पैसे नहीं देते</span></h2>
+          <a class="permalink" href="#premium-members-never-pay" aria-label="इस हिस्से का लिंक: Premium: सदस्य कभी पैसे नहीं देते"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <div class="guide-watch"><a class="chip-link" href="https://www.youtube.com/watch?v=UttKdTveep0"><span class="icon" aria-hidden="true">&#61886;</span><span>सदस्य कभी भुगतान नहीं करते · 30 सेकंड · YouTube</span></a></div>
+        <details class="guide-steps">
+          <summary><span class="icon" aria-hidden="true">&#61744;</span> कदम-दर-कदम पढ़ें</summary>
+          <p>Premium हर मालिक के लिए है, हर व्यक्ति के लिए नहीं: सिर्फ़ ग्रुप के मालिक को इसकी ज़रूरत है।</p>
+          <ul>
+            <li>आप जिन्हें बुलाते हैं, वे मुफ़्त में जुड़ते हैं। उन्हें कुछ नहीं खरीदना पड़ता।</li>
+            <li>बड़ा ग्रुप, दूसरा ग्रुप और बदला जा सकने वाला ग्रुप, सब मालिक के Premium से आते हैं।</li>
+          </ul>
+        </details>
+      </section>
+      <section class="clause" id="something-wrong">
+        <div class="clause-head">
+          <h2 class="clause-title"><span>अगर कुछ गड़बड़ हो</span></h2>
+          <a class="permalink" href="#something-wrong" aria-label="इस हिस्से का लिंक: अगर कुछ गड़बड़ हो"><span class="icon" aria-hidden="true">&#61838;</span></a>
+        </div>
+        <p><strong>लिखा आता है कि आमंत्रण कोड अमान्य है।</strong> हर अक्षर जांचें और धीरे-धीरे फिर से लिखें। कोड में कभी शून्य या अक्षर O नहीं होता। फिर भी काम न करे, तो नई कॉपी मांगें।</p>
+        <p><strong>लिखा आता है कि ग्रुप भर गया है।</strong> मुफ़्त प्लान पर ग्रुप में 5 सदस्य हो सकते हैं, या मालिक के पास Premium हो तो 20 तक। मालिक से जगह बनाने या अपग्रेड करने को कहें, फिर वही कोड दोबारा आज़माएं।</p>
+        <p><strong>गलती से गोले पर टैप हो गया।</strong> फिर से टैप करें और वह वापस आ जाएगा। अगर आप पेज से निकल चुके हैं, तो सेटिंग → पूरे हुए टास्क पर जाएं और ↺ पर टैप करें।</p>
+        <p><strong>आपको किसी दोस्त के टास्क नहीं दिखते।</strong> यह सही है — आपको दिखने भी नहीं चाहिए। आपको सिर्फ़ वे काम दिखते हैं जो किसी ने ख़ास तौर पर आपसे करने को कहे हैं।</p>
+        <p><strong>अनुरोध टैब नहीं दिख रहा।</strong> यह तभी आता है जब आप किसी ग्रुप में हों। ग्रुप पर जाएं और कोई ग्रुप बनाएं या उससे जुड़ें।</p>
+        <p><strong>माइक्रोफ़ोन बटन नहीं है।</strong> हर फ़ोन और हर वेब ब्राउज़र सुन नहीं सकता। जब आपका नहीं सुन सकता, तो Goodlist ऐसा बटन दिखाने के बजाय जो काम न करे, बटन छिपा देता है — बाकी सब बिलकुल सामान्य चलता है, और आप हमेशा टाइप कर सकते हैं।</p>
+        <p><strong>कोई अलार्म या दवा रिमाइंडर नहीं आया।</strong> पहले जांचें कि साइलेंट मोड बंद है (सेटिंग)। फिर कैलेंडर खोलें: अगर कोई चीज़ अलार्म रोक रही है, तो ऊपर एक बॉक्स बताता है, उसे ठीक करने के बटन के साथ (अलार्म की अनुमति दें, सटीक अलार्म की अनुमति दें, या सेटिंग खोलें)। Goodlist को सूचनाएं भेजने की अनुमति चाहिए — और Android पर “अलार्म और रिमाइंडर” चालू होना चाहिए ताकि यह कुछ मिनट देर से नहीं, ठीक मिनट पर बजे। अगर उस समय फ़ोन बंद था या गहरी नींद में था, तो भी रिमाइंडर में देर हो सकती है।</p>
+        <p><strong>आप अपना खाता नहीं मिटा पा रहे।</strong> अगर आप ऐसे ग्रुप के मालिक हैं जिसमें अब भी दूसरे लोग हैं, तो Goodlist आपको रोकता है — वरना आप उनका ग्रुप छीन लेंगे। मालिक बनाएं से ग्रुप सौंप दें, या पहले बाकी सदस्यों को हटाएं।</p>
+        <div class="callout" role="note"><span class="icon" aria-hidden="true">&#61831;</span><div>Goodlist में लगभग कुछ भी स्थायी नहीं है। जिस पर भी निशान लगाएं, वह हटाया जा सकता है, और जो भी मिटाएं, उसे पूरे हुए टास्क से वापस लाया जा सकता है।</div></div>
+      </section>
+    </article>
+  </div>
+  <section id="download" tabindex="-1" class="closing page-closing" aria-labelledby="closing-heading"><div class="wrap">
+    <h2 id="closing-heading">Goodlist आज़माना चाहेंगे?</h2>
+    <div class="install">
+      <a class="button store-button" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.goodlist.app&amp;hl=hi_IN&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding%26utm_campaign%3Dguide_page">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.61 15.15C16.15 15.15 15.77 14.78 15.77 14.32S16.15 13.5 16.61 13.5H16.61C17.07 13.5 17.45 13.86 17.45 14.32C17.45 14.78 17.07 15.15 16.61 15.15M7.41 15.15C6.95 15.15 6.57 14.78 6.57 14.32C6.57 13.86 6.95 13.5 7.41 13.5H7.41C7.87 13.5 8.24 13.86 8.24 14.32C8.24 14.78 7.87 15.15 7.41 15.15M16.91 10.14L18.58 7.26C18.67 7.09 18.61 6.88 18.45 6.79C18.28 6.69 18.07 6.75 18 6.92L16.29 9.83C14.95 9.22 13.5 8.9 12 8.91C10.47 8.91 9 9.24 7.73 9.82L6.04 6.91C5.95 6.74 5.74 6.68 5.57 6.78C5.4 6.87 5.35 7.08 5.44 7.25L7.1 10.13C4.25 11.69 2.29 14.58 2 18H22C21.72 14.59 19.77 11.7 16.91 10.14H16.91Z"/></svg>
+        <span class="store-text"><span class="store-name">Google Play</span> <span class="store-lead">पर पाएं</span></span>
+      </a>
+      <a class="button store-button" data-store="app-store" href="https://apps.apple.com/app/id6833021175">
+        <svg class="store-mark" viewBox="2 2 20 20" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.1,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,17 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C10.1,6.86 11.32,7.75 12.11,7.75C12.89,7.75 14.37,6.68 15.92,6.84C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/></svg>
+        <span class="store-text"><span class="store-name">App Store</span> <span class="store-lead">से डाउनलोड करें</span></span>
+      </a>
+    </div>
+    <p class="closing-note">किसी कदम पर अटक गए? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a> पर ईमेल करें, हम मदद करेंगे।</p>
+  </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <div class="footer-main">
+      <a class="brand" href="/goodlist/hi/" translate="no"><img src="/goodlist/assets/favicon.png" width="38" height="38" alt="">Goodlist</a>
+      <nav aria-label="मदद और कानूनी जानकारी">
+        <a href="/goodlist/hi/guide/" aria-current="page">गाइड</a>
+        <a href="/goodlist/hi/legal/privacy/">निजता</a>
+        <a href="/goodlist/hi/legal/terms/">शर्तें</a>
+        <a href="/goodlist/hi/legal/delete-account/">खाता मिटाएं</a>
+        <a href="https://goodlist.au/press/" lang="en" hreflang="en">Press &amp; media</a>
+      </nav>
+    </div>
+    <nav class="languages" aria-label="भाषाएं">
+      <a href="/goodlist/guide/" lang="en" hreflang="en">English</a>
+      <a href="/goodlist/zh-hans/guide/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="/goodlist/es/guide/" lang="es" hreflang="es">Español</a>
+      <a href="/goodlist/ar/guide/" lang="ar" hreflang="ar">العربية</a>
+      <a href="/goodlist/fr/guide/" lang="fr" hreflang="fr">Français</a>
+      <a href="/goodlist/pt-br/guide/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="/goodlist/ru/guide/" lang="ru" hreflang="ru">Русский</a>
+      <a href="/goodlist/id/guide/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      <a href="/goodlist/de/guide/" lang="de" hreflang="de">Deutsch</a>
+      <a href="/goodlist/ja/guide/" lang="ja" hreflang="ja">日本語</a>
+      <a href="/goodlist/fil/guide/" lang="fil" hreflang="fil">Filipino</a>
+    </nav>
+    <p>Goodlist — कोई सवाल? <a href="mailto:jericrealubit@gmail.com">jericrealubit@gmail.com</a></p>
+    <p class="trademarks" lang="en" dir="ltr">Google Play and the Google Play logo are trademarks of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
+  </div></footer>
+</body>
+</html>
